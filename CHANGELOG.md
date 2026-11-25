@@ -1,8 +1,22 @@
 # CHANGELOG
 
+## v0.7.0
+
+Para o beta 1.12 do sistema WTF (v1.11.90-beta). No sistema v1.11.0 os itens novos são ignorados, mas alguns textos já descrevem a automação do 1.12 (Luva de Campo, Sangrocha, Tático).
+
+### Novidades
+
+- Defesa de Aliado do Soldado descrita como aura; tradução dos efeitos Ossos Radiantes (despido) e Irresistível
+- Tradução dos novos reabastecedores Microbateria, Nanomunição, Omnibateria e Cubo de Energia
+- Tradução dos efeitos de visão Visão no Escuro (Óculos de Visão no Escuro), Visão em Pouca Luz (Óculos do Crepúsculo, Alterar o Eu) e Espectro Ampliado (Óleo Octarino)
+- Tradução do efeito Regenera (Regenera, extras de PdM)
+- Tradução dos novos poderes do Propósito Eterno da Arma (Vastlands Guidebook, pasta Traço Arma) a partir do texto do livro: Sentir Lealdade, Sol Viridiano, Purificação Cáustica, Fios Vivos, Cortar o Céu e Curto-Circuito Ha-Ka-Ba
+- Poderes do Vastlands Guidebook com o texto do livro: linhas de Perigoso em Nihil Est! e na Cristalização de Stoyevod (com sua história), Maldição dos Dois Pés Esquerdos, esfera de 10m da Bola de Fogo, alvo de Nihil Est! e pequenos ajustes de texto
+- Textos dos novos gatilhos (Sobrecarregador Sensorial, Varinha-Arma Zunkwaffel, Imolibizar Pessoa, Tático, Resistomorfo, Estilhaçar, Cadáver-relógio, Mordemorte, Mártir, Revenante em Espera, Fome da Morte, Eu Sou Legião, Metabolismo Vampírico), efeito Aura Ardente; Luva de Campo, Sangrocha e Tático sem o aviso de ligar o efeito à mão; abates contados sozinhos
+
 ## v0.6.0
 
-Para o sistema WTF v1.11.0 e o beta 1.12.
+Para o sistema WTF v1.11.0.
 
 ### Novidades
 
@@ -16,16 +30,6 @@ Para o sistema WTF v1.11.0 e o beta 1.12.
 - Tradução dos contadores de uso dos traços com usos limitados (uma vez por turno, rodada, cena, dia ou sessão)
 - Tradução do gatilho de Ur-Arma e dos efeitos de Lança Arzax, Bastão de Urânio de Quarenta Libras e Espinho do Prazer
 - Meus Ossos Gravados avisa que a perda de resistência não é automatizada
-
-### Para o beta 1.12 (v1.11.90-beta)
-
-- Defesa de Aliado do Soldado descrita como aura; tradução dos efeitos Ossos Radiantes (despido) e Irresistível
-- Tradução dos novos reabastecedores Microbateria, Nanomunição, Omnibateria e Cubo de Energia
-- Tradução dos efeitos de visão Visão no Escuro (Óculos de Visão no Escuro), Visão em Pouca Luz (Óculos do Crepúsculo, Alterar o Eu) e Espectro Ampliado (Óleo Octarino)
-- Tradução do efeito Regenera (Regenera, extras de PdM)
-- Tradução dos novos poderes do Propósito Eterno da Arma (Vastlands Guidebook, pasta Traço Arma) a partir do texto do livro: Sentir Lealdade, Sol Viridiano, Purificação Cáustica, Fios Vivos, Cortar o Céu e Curto-Circuito Ha-Ka-Ba
-- Poderes do Vastlands Guidebook com o texto do livro: linhas de Perigoso em Nihil Est! e na Cristalização de Stoyevod (com sua história), Maldição dos Dois Pés Esquerdos, esfera de 10m da Bola de Fogo, alvo de Nihil Est! e pequenos ajustes de texto
-- Textos dos novos gatilhos (Sobrecarregador Sensorial, Varinha-Arma Zunkwaffel, Imolibizar Pessoa, Tático, Resistomorfo, Estilhaçar, Cadáver-relógio, Mordemorte, Mártir, Revenante em Espera, Fome da Morte, Eu Sou Legião, Metabolismo Vampírico), efeito Aura Ardente; Luva de Campo, Sangrocha e Tático sem o aviso de ligar o efeito à mão; abates contados sozinhos
 
 ## v0.5.0
 
