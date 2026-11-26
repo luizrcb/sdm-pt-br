@@ -1,6 +1,7 @@
 {
   "label": "Criaturas",
   "mapping": {
+    "items": {"path": "items", "converter": "itemCollection"},
     "biography": "system.biography",
     "tokenName": "prototypeToken.name",
     "effects": {
@@ -39,6 +40,1137 @@
             "description": "<p>Efeito ativo para atores que pesam um décimo (1 mochila) de um humano padrão (1 saca ou 10 mochilas).</p>"
           }
         }
+    },
+    "Broken Shell": {
+      "name": "Casca Quebrada",
+      "tokenName": "Casca Quebrada",
+      "biography": "<p>O que resta de um pós-mortal abatido, ainda se arrastando de volta à luta.</p>",
+      "items": {
+        "Deathless": {
+          "name": "Imorredouro",
+          "description": "<p>Carne morta não sente dor nem medo: não pode ficar amedrontada. A maioria é imune a dano crítico (o Mediador decide).</p>"
+        },
+        "Rises Again": {
+          "name": "Ergue-se de Novo",
+          "description": "<p>Há 1 chance em 6 de um pós-mortal abatido voltar à luta como uma Casca Quebrada (Nível 1, Vida 4, dano 1d4).</p>",
+          "triggers": {
+            "1-in-6: returns as a Broken Shell": "1 em 6: volta como uma Casca Quebrada"
+          }
+        },
+        "Diesel Heart": {
+          "name": "Coração a Diesel",
+          "description": "<p>Combustão interna para ter força. Ao morrer, explode: nível × d6 de dano em todos por perto.</p>",
+          "triggers": {
+            "Explodes: level × d6 to all nearby": "Explode: nível × d6 em todos por perto"
+          }
+        },
+        "Hive Link": {
+          "name": "Elo de Colmeia",
+          "description": "<p>Escravo de uma mente de controle, perigoso em grupo: aliados perto dele ganham +1 de bônus (vários elos não se somam).</p>",
+          "effects": {
+            "Hive Link": {
+              "name": "Elo de Colmeia"
+            }
+          }
+        },
+        "Infectious Bite": {
+          "name": "Mordida Infecciosa",
+          "description": "<p>Arma natural. Na verdade um vome apodrecido: um ferimento dela infecta o alvo (envenenado, salvaguarda).</p>",
+          "triggers": {
+            "Infects the target (poisoned, save)": "Infecta o alvo (envenenado, salvaguarda)"
+          }
+        },
+        "Smoldering Touch": {
+          "name": "Toque Fumegante",
+          "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>"
+        },
+        "Chaos Skeleton": {
+          "name": "Esqueleto do Caos",
+          "description": "<p>Só restam os ossos. Não sangra, não respira nem come, e veneno não significa nada para ele.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Bone Spikes": {
+          "name": "Espinhos de Osso",
+          "description": "<p>Ossos estranhos irrompem da pele como espinhos. Ele ataca com eles.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Corrosive Secretion": {
+          "name": "Secreção Corrosiva",
+          "description": "<p>Seu toque secreta um fluido que come roupas e metal. Com dano máximo a armadura do alvo corrói: −1 de defesa até ser consertada.</p><p><em>Das tabelas de corrupção.</em></p>",
+          "triggers": {
+            "Armor corrodes: −1 defense": "A armadura corrói: −1 de defesa"
+          },
+          "effects": {
+            "Corroded": {
+              "name": "Corroído",
+              "description": "<p>Colocado no alvo pelo gatilho de rolagem deste ataque (desligado aqui para não afetar quem o porta).</p>"
+            }
+          }
+        },
+        "Secondary Brain": {
+          "name": "Cérebro Secundário",
+          "description": "<p>Um segundo cérebro pensa sozinho: não pode ser encantado nem controlado enquanto os dois concordarem.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Shock Lash": {
+          "name": "Chicote de Choque",
+          "description": "<p>Arma natural de alcance. Um 20 natural atordoa o alvo.</p>",
+          "triggers": {
+            "Stuns the target": "Atordoa o alvo"
+          }
+        },
+        "Teamwork": {
+          "name": "Trabalho em Equipe",
+          "description": "<p>+2 de bônus e defesa ao lado de um aliado.</p><p>(ligue o efeito <em>Ao lado de um aliado</em> enquanto valer)</p>",
+          "effects": {
+            "Next to an ally": {
+              "name": "Ao lado de um aliado",
+              "description": "<p>Ligue enquanto estiver ao lado de um aliado.</p>"
+            }
+          }
+        }
+      }
+    },
+    "Post-Mortal": {
+      "name": "Pós-Mortal",
+      "tokenName": "Pós-Mortal",
+      "biography": "<p>Sempre há alguém tentando enganar a morte. A casca em decomposição de uma criatura outrora viva, animada por magias estranhas. Rangendo, gemendo, arrastando-se; desajeitado e descuidado. Quer: impulsos do cérebro réptil ou as ordens de seu criador. Ética: nenhuma agora. Tesouro: 1 em 6 tem implantes que valem €50.</p>",
+      "items": {
+        "Deathless": {
+          "name": "Imorredouro",
+          "description": "<p>Carne morta não sente dor nem medo: não pode ficar amedrontada. A maioria é imune a dano crítico (o Mediador decide).</p>"
+        },
+        "Rises Again": {
+          "name": "Ergue-se de Novo",
+          "description": "<p>Há 1 chance em 6 de um pós-mortal abatido voltar à luta como uma Casca Quebrada (Nível 1, Vida 4, dano 1d4).</p>",
+          "triggers": {
+            "1-in-6: returns as a Broken Shell": "1 em 6: volta como uma Casca Quebrada"
+          }
+        },
+        "Diesel Heart": {
+          "name": "Coração a Diesel",
+          "description": "<p>Combustão interna para ter força. Ao morrer, explode: nível × d6 de dano em todos por perto.</p>",
+          "triggers": {
+            "Explodes: level × d6 to all nearby": "Explode: nível × d6 em todos por perto"
+          }
+        },
+        "Hive Link": {
+          "name": "Elo de Colmeia",
+          "description": "<p>Escravo de uma mente de controle, perigoso em grupo: aliados perto dele ganham +1 de bônus (vários elos não se somam).</p>",
+          "effects": {
+            "Hive Link": {
+              "name": "Elo de Colmeia"
+            }
+          }
+        },
+        "Infectious Bite": {
+          "name": "Mordida Infecciosa",
+          "description": "<p>Arma natural. Na verdade um vome apodrecido: um ferimento dela infecta o alvo (envenenado, salvaguarda).</p>",
+          "triggers": {
+            "Infects the target (poisoned, save)": "Infecta o alvo (envenenado, salvaguarda)"
+          }
+        },
+        "Smoldering Touch": {
+          "name": "Toque Fumegante",
+          "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>"
+        },
+        "Chaos Skeleton": {
+          "name": "Esqueleto do Caos",
+          "description": "<p>Só restam os ossos. Não sangra, não respira nem come, e veneno não significa nada para ele.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Bone Spikes": {
+          "name": "Espinhos de Osso",
+          "description": "<p>Ossos estranhos irrompem da pele como espinhos. Ele ataca com eles.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Corrosive Secretion": {
+          "name": "Secreção Corrosiva",
+          "description": "<p>Seu toque secreta um fluido que come roupas e metal. Com dano máximo a armadura do alvo corrói: −1 de defesa até ser consertada.</p><p><em>Das tabelas de corrupção.</em></p>",
+          "triggers": {
+            "Armor corrodes: −1 defense": "A armadura corrói: −1 de defesa"
+          },
+          "effects": {
+            "Corroded": {
+              "name": "Corroído",
+              "description": "<p>Colocado no alvo pelo gatilho de rolagem deste ataque (desligado aqui para não afetar quem o porta).</p>"
+            }
+          }
+        },
+        "Secondary Brain": {
+          "name": "Cérebro Secundário",
+          "description": "<p>Um segundo cérebro pensa sozinho: não pode ser encantado nem controlado enquanto os dois concordarem.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Shock Lash": {
+          "name": "Chicote de Choque",
+          "description": "<p>Arma natural de alcance. Um 20 natural atordoa o alvo.</p>",
+          "triggers": {
+            "Stuns the target": "Atordoa o alvo"
+          }
+        },
+        "Teamwork": {
+          "name": "Trabalho em Equipe",
+          "description": "<p>+2 de bônus e defesa ao lado de um aliado.</p><p>(ligue o efeito <em>Ao lado de um aliado</em> enquanto valer)</p>",
+          "effects": {
+            "Next to an ally": {
+              "name": "Ao lado de um aliado",
+              "description": "<p>Ligue enquanto estiver ao lado de um aliado.</p>"
+            }
+          }
+        }
+      }
+    },
+    "Post-Mortal Ancestor": {
+      "name": "Pós-Mortal Ancestral",
+      "tokenName": "Pós-Mortal Ancestral",
+      "biography": "<p>Reverenciado por seu clã. Inteligente: fala, planeja e luta ao lado dos seus. Sempre há alguém tentando enganar a morte. A casca em decomposição de uma criatura outrora viva, animada por magias estranhas. Rangendo, gemendo, arrastando-se; desajeitado e descuidado. Quer: impulsos do cérebro réptil ou as ordens de seu criador. Ética: nenhuma agora. Tesouro: 1 em 6 tem implantes que valem €50.</p>",
+      "items": {
+        "Deathless": {
+          "name": "Imorredouro",
+          "description": "<p>Carne morta não sente dor nem medo: não pode ficar amedrontada. A maioria é imune a dano crítico (o Mediador decide).</p>"
+        },
+        "Rises Again": {
+          "name": "Ergue-se de Novo",
+          "description": "<p>Há 1 chance em 6 de um pós-mortal abatido voltar à luta como uma Casca Quebrada (Nível 1, Vida 4, dano 1d4).</p>",
+          "triggers": {
+            "1-in-6: returns as a Broken Shell": "1 em 6: volta como uma Casca Quebrada"
+          }
+        },
+        "Diesel Heart": {
+          "name": "Coração a Diesel",
+          "description": "<p>Combustão interna para ter força. Ao morrer, explode: nível × d6 de dano em todos por perto.</p>",
+          "triggers": {
+            "Explodes: level × d6 to all nearby": "Explode: nível × d6 em todos por perto"
+          }
+        },
+        "Hive Link": {
+          "name": "Elo de Colmeia",
+          "description": "<p>Escravo de uma mente de controle, perigoso em grupo: aliados perto dele ganham +1 de bônus (vários elos não se somam).</p>",
+          "effects": {
+            "Hive Link": {
+              "name": "Elo de Colmeia"
+            }
+          }
+        },
+        "Infectious Bite": {
+          "name": "Mordida Infecciosa",
+          "description": "<p>Arma natural. Na verdade um vome apodrecido: um ferimento dela infecta o alvo (envenenado, salvaguarda).</p>",
+          "triggers": {
+            "Infects the target (poisoned, save)": "Infecta o alvo (envenenado, salvaguarda)"
+          }
+        },
+        "Smoldering Touch": {
+          "name": "Toque Fumegante",
+          "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>"
+        },
+        "Chaos Skeleton": {
+          "name": "Esqueleto do Caos",
+          "description": "<p>Só restam os ossos. Não sangra, não respira nem come, e veneno não significa nada para ele.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Bone Spikes": {
+          "name": "Espinhos de Osso",
+          "description": "<p>Ossos estranhos irrompem da pele como espinhos. Ele ataca com eles.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Corrosive Secretion": {
+          "name": "Secreção Corrosiva",
+          "description": "<p>Seu toque secreta um fluido que come roupas e metal. Com dano máximo a armadura do alvo corrói: −1 de defesa até ser consertada.</p><p><em>Das tabelas de corrupção.</em></p>",
+          "triggers": {
+            "Armor corrodes: −1 defense": "A armadura corrói: −1 de defesa"
+          },
+          "effects": {
+            "Corroded": {
+              "name": "Corroído",
+              "description": "<p>Colocado no alvo pelo gatilho de rolagem deste ataque (desligado aqui para não afetar quem o porta).</p>"
+            }
+          }
+        },
+        "Secondary Brain": {
+          "name": "Cérebro Secundário",
+          "description": "<p>Um segundo cérebro pensa sozinho: não pode ser encantado nem controlado enquanto os dois concordarem.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Shock Lash": {
+          "name": "Chicote de Choque",
+          "description": "<p>Arma natural de alcance. Um 20 natural atordoa o alvo.</p>",
+          "triggers": {
+            "Stuns the target": "Atordoa o alvo"
+          }
+        },
+        "Teamwork": {
+          "name": "Trabalho em Equipe",
+          "description": "<p>+2 de bônus e defesa ao lado de um aliado.</p><p>(ligue o efeito <em>Ao lado de um aliado</em> enquanto valer)</p>",
+          "effects": {
+            "Next to an ally": {
+              "name": "Ao lado de um aliado",
+              "description": "<p>Ligue enquanto estiver ao lado de um aliado.</p>"
+            }
+          }
+        }
+      }
+    },
+    "Post-Mortal Boneworked": {
+      "name": "Pós-Mortal Ossoforjado",
+      "tokenName": "Pós-Mortal Ossoforjado",
+      "biography": "<p>Só tendão, osso e runas cintilantes. Rápido. Sempre há alguém tentando enganar a morte. A casca em decomposição de uma criatura outrora viva, animada por magias estranhas. Rangendo, gemendo, arrastando-se; desajeitado e descuidado. Quer: impulsos do cérebro réptil ou as ordens de seu criador. Ética: nenhuma agora. Tesouro: 1 em 6 tem implantes que valem €50.</p>",
+      "items": {
+        "Deathless": {
+          "name": "Imorredouro",
+          "description": "<p>Carne morta não sente dor nem medo: não pode ficar amedrontada. A maioria é imune a dano crítico (o Mediador decide).</p>"
+        },
+        "Rises Again": {
+          "name": "Ergue-se de Novo",
+          "description": "<p>Há 1 chance em 6 de um pós-mortal abatido voltar à luta como uma Casca Quebrada (Nível 1, Vida 4, dano 1d4).</p>",
+          "triggers": {
+            "1-in-6: returns as a Broken Shell": "1 em 6: volta como uma Casca Quebrada"
+          }
+        },
+        "Diesel Heart": {
+          "name": "Coração a Diesel",
+          "description": "<p>Combustão interna para ter força. Ao morrer, explode: nível × d6 de dano em todos por perto.</p>",
+          "triggers": {
+            "Explodes: level × d6 to all nearby": "Explode: nível × d6 em todos por perto"
+          }
+        },
+        "Hive Link": {
+          "name": "Elo de Colmeia",
+          "description": "<p>Escravo de uma mente de controle, perigoso em grupo: aliados perto dele ganham +1 de bônus (vários elos não se somam).</p>",
+          "effects": {
+            "Hive Link": {
+              "name": "Elo de Colmeia"
+            }
+          }
+        },
+        "Infectious Bite": {
+          "name": "Mordida Infecciosa",
+          "description": "<p>Arma natural. Na verdade um vome apodrecido: um ferimento dela infecta o alvo (envenenado, salvaguarda).</p>",
+          "triggers": {
+            "Infects the target (poisoned, save)": "Infecta o alvo (envenenado, salvaguarda)"
+          }
+        },
+        "Smoldering Touch": {
+          "name": "Toque Fumegante",
+          "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>"
+        },
+        "Chaos Skeleton": {
+          "name": "Esqueleto do Caos",
+          "description": "<p>Só restam os ossos. Não sangra, não respira nem come, e veneno não significa nada para ele.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Bone Spikes": {
+          "name": "Espinhos de Osso",
+          "description": "<p>Ossos estranhos irrompem da pele como espinhos. Ele ataca com eles.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Corrosive Secretion": {
+          "name": "Secreção Corrosiva",
+          "description": "<p>Seu toque secreta um fluido que come roupas e metal. Com dano máximo a armadura do alvo corrói: −1 de defesa até ser consertada.</p><p><em>Das tabelas de corrupção.</em></p>",
+          "triggers": {
+            "Armor corrodes: −1 defense": "A armadura corrói: −1 de defesa"
+          },
+          "effects": {
+            "Corroded": {
+              "name": "Corroído",
+              "description": "<p>Colocado no alvo pelo gatilho de rolagem deste ataque (desligado aqui para não afetar quem o porta).</p>"
+            }
+          }
+        },
+        "Secondary Brain": {
+          "name": "Cérebro Secundário",
+          "description": "<p>Um segundo cérebro pensa sozinho: não pode ser encantado nem controlado enquanto os dois concordarem.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Shock Lash": {
+          "name": "Chicote de Choque",
+          "description": "<p>Arma natural de alcance. Um 20 natural atordoa o alvo.</p>",
+          "triggers": {
+            "Stuns the target": "Atordoa o alvo"
+          }
+        },
+        "Teamwork": {
+          "name": "Trabalho em Equipe",
+          "description": "<p>+2 de bônus e defesa ao lado de um aliado.</p><p>(ligue o efeito <em>Ao lado de um aliado</em> enquanto valer)</p>",
+          "effects": {
+            "Next to an ally": {
+              "name": "Ao lado de um aliado",
+              "description": "<p>Ligue enquanto estiver ao lado de um aliado.</p>"
+            }
+          }
+        }
+      }
+    },
+    "Post-Mortal Dieseler": {
+      "name": "Pós-Mortal a Diesel",
+      "tokenName": "Pós-Mortal a Diesel",
+      "biography": "<p>Combustão interna para ter força. Explosivo. Sempre há alguém tentando enganar a morte. A casca em decomposição de uma criatura outrora viva, animada por magias estranhas. Rangendo, gemendo, arrastando-se; desajeitado e descuidado. Quer: impulsos do cérebro réptil ou as ordens de seu criador. Ética: nenhuma agora. Tesouro: 1 em 6 tem implantes que valem €50.</p>",
+      "items": {
+        "Deathless": {
+          "name": "Imorredouro",
+          "description": "<p>Carne morta não sente dor nem medo: não pode ficar amedrontada. A maioria é imune a dano crítico (o Mediador decide).</p>"
+        },
+        "Rises Again": {
+          "name": "Ergue-se de Novo",
+          "description": "<p>Há 1 chance em 6 de um pós-mortal abatido voltar à luta como uma Casca Quebrada (Nível 1, Vida 4, dano 1d4).</p>",
+          "triggers": {
+            "1-in-6: returns as a Broken Shell": "1 em 6: volta como uma Casca Quebrada"
+          }
+        },
+        "Diesel Heart": {
+          "name": "Coração a Diesel",
+          "description": "<p>Combustão interna para ter força. Ao morrer, explode: nível × d6 de dano em todos por perto.</p>",
+          "triggers": {
+            "Explodes: level × d6 to all nearby": "Explode: nível × d6 em todos por perto"
+          }
+        },
+        "Hive Link": {
+          "name": "Elo de Colmeia",
+          "description": "<p>Escravo de uma mente de controle, perigoso em grupo: aliados perto dele ganham +1 de bônus (vários elos não se somam).</p>",
+          "effects": {
+            "Hive Link": {
+              "name": "Elo de Colmeia"
+            }
+          }
+        },
+        "Infectious Bite": {
+          "name": "Mordida Infecciosa",
+          "description": "<p>Arma natural. Na verdade um vome apodrecido: um ferimento dela infecta o alvo (envenenado, salvaguarda).</p>",
+          "triggers": {
+            "Infects the target (poisoned, save)": "Infecta o alvo (envenenado, salvaguarda)"
+          }
+        },
+        "Smoldering Touch": {
+          "name": "Toque Fumegante",
+          "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>"
+        },
+        "Chaos Skeleton": {
+          "name": "Esqueleto do Caos",
+          "description": "<p>Só restam os ossos. Não sangra, não respira nem come, e veneno não significa nada para ele.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Bone Spikes": {
+          "name": "Espinhos de Osso",
+          "description": "<p>Ossos estranhos irrompem da pele como espinhos. Ele ataca com eles.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Corrosive Secretion": {
+          "name": "Secreção Corrosiva",
+          "description": "<p>Seu toque secreta um fluido que come roupas e metal. Com dano máximo a armadura do alvo corrói: −1 de defesa até ser consertada.</p><p><em>Das tabelas de corrupção.</em></p>",
+          "triggers": {
+            "Armor corrodes: −1 defense": "A armadura corrói: −1 de defesa"
+          },
+          "effects": {
+            "Corroded": {
+              "name": "Corroído",
+              "description": "<p>Colocado no alvo pelo gatilho de rolagem deste ataque (desligado aqui para não afetar quem o porta).</p>"
+            }
+          }
+        },
+        "Secondary Brain": {
+          "name": "Cérebro Secundário",
+          "description": "<p>Um segundo cérebro pensa sozinho: não pode ser encantado nem controlado enquanto os dois concordarem.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Shock Lash": {
+          "name": "Chicote de Choque",
+          "description": "<p>Arma natural de alcance. Um 20 natural atordoa o alvo.</p>",
+          "triggers": {
+            "Stuns the target": "Atordoa o alvo"
+          }
+        },
+        "Teamwork": {
+          "name": "Trabalho em Equipe",
+          "description": "<p>+2 de bônus e defesa ao lado de um aliado.</p><p>(ligue o efeito <em>Ao lado de um aliado</em> enquanto valer)</p>",
+          "effects": {
+            "Next to an ally": {
+              "name": "Ao lado de um aliado",
+              "description": "<p>Ligue enquanto estiver ao lado de um aliado.</p>"
+            }
+          }
+        }
+      }
+    },
+    "Grateful Undead": {
+      "name": "Morto-Vivo Grato",
+      "tokenName": "Morto-Vivo Grato",
+      "biography": "<p>Busca sustento e calor. Amigável. Sempre há alguém tentando enganar a morte. A casca em decomposição de uma criatura outrora viva, animada por magias estranhas. Rangendo, gemendo, arrastando-se; desajeitado e descuidado. Quer: impulsos do cérebro réptil ou as ordens de seu criador. Ética: nenhuma agora. Tesouro: 1 em 6 tem implantes que valem €50.</p>",
+      "items": {
+        "Deathless": {
+          "name": "Imorredouro",
+          "description": "<p>Carne morta não sente dor nem medo: não pode ficar amedrontada. A maioria é imune a dano crítico (o Mediador decide).</p>"
+        },
+        "Rises Again": {
+          "name": "Ergue-se de Novo",
+          "description": "<p>Há 1 chance em 6 de um pós-mortal abatido voltar à luta como uma Casca Quebrada (Nível 1, Vida 4, dano 1d4).</p>",
+          "triggers": {
+            "1-in-6: returns as a Broken Shell": "1 em 6: volta como uma Casca Quebrada"
+          }
+        },
+        "Diesel Heart": {
+          "name": "Coração a Diesel",
+          "description": "<p>Combustão interna para ter força. Ao morrer, explode: nível × d6 de dano em todos por perto.</p>",
+          "triggers": {
+            "Explodes: level × d6 to all nearby": "Explode: nível × d6 em todos por perto"
+          }
+        },
+        "Hive Link": {
+          "name": "Elo de Colmeia",
+          "description": "<p>Escravo de uma mente de controle, perigoso em grupo: aliados perto dele ganham +1 de bônus (vários elos não se somam).</p>",
+          "effects": {
+            "Hive Link": {
+              "name": "Elo de Colmeia"
+            }
+          }
+        },
+        "Infectious Bite": {
+          "name": "Mordida Infecciosa",
+          "description": "<p>Arma natural. Na verdade um vome apodrecido: um ferimento dela infecta o alvo (envenenado, salvaguarda).</p>",
+          "triggers": {
+            "Infects the target (poisoned, save)": "Infecta o alvo (envenenado, salvaguarda)"
+          }
+        },
+        "Smoldering Touch": {
+          "name": "Toque Fumegante",
+          "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>"
+        },
+        "Chaos Skeleton": {
+          "name": "Esqueleto do Caos",
+          "description": "<p>Só restam os ossos. Não sangra, não respira nem come, e veneno não significa nada para ele.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Bone Spikes": {
+          "name": "Espinhos de Osso",
+          "description": "<p>Ossos estranhos irrompem da pele como espinhos. Ele ataca com eles.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Corrosive Secretion": {
+          "name": "Secreção Corrosiva",
+          "description": "<p>Seu toque secreta um fluido que come roupas e metal. Com dano máximo a armadura do alvo corrói: −1 de defesa até ser consertada.</p><p><em>Das tabelas de corrupção.</em></p>",
+          "triggers": {
+            "Armor corrodes: −1 defense": "A armadura corrói: −1 de defesa"
+          },
+          "effects": {
+            "Corroded": {
+              "name": "Corroído",
+              "description": "<p>Colocado no alvo pelo gatilho de rolagem deste ataque (desligado aqui para não afetar quem o porta).</p>"
+            }
+          }
+        },
+        "Secondary Brain": {
+          "name": "Cérebro Secundário",
+          "description": "<p>Um segundo cérebro pensa sozinho: não pode ser encantado nem controlado enquanto os dois concordarem.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Shock Lash": {
+          "name": "Chicote de Choque",
+          "description": "<p>Arma natural de alcance. Um 20 natural atordoa o alvo.</p>",
+          "triggers": {
+            "Stuns the target": "Atordoa o alvo"
+          }
+        },
+        "Teamwork": {
+          "name": "Trabalho em Equipe",
+          "description": "<p>+2 de bônus e defesa ao lado de um aliado.</p><p>(ligue o efeito <em>Ao lado de um aliado</em> enquanto valer)</p>",
+          "effects": {
+            "Next to an ally": {
+              "name": "Ao lado de um aliado",
+              "description": "<p>Ligue enquanto estiver ao lado de um aliado.</p>"
+            }
+          }
+        }
+      }
+    },
+    "Post-Mortal Hive-Corpse": {
+      "name": "Pós-Mortal Cadáver-Colmeia",
+      "tokenName": "Pós-Mortal Cadáver-Colmeia",
+      "biography": "<p>Escravo de uma mente de controle. Perigoso em grupo. Sempre há alguém tentando enganar a morte. A casca em decomposição de uma criatura outrora viva, animada por magias estranhas. Rangendo, gemendo, arrastando-se; desajeitado e descuidado. Quer: impulsos do cérebro réptil ou as ordens de seu criador. Ética: nenhuma agora. Tesouro: 1 em 6 tem implantes que valem €50.</p>",
+      "items": {
+        "Deathless": {
+          "name": "Imorredouro",
+          "description": "<p>Carne morta não sente dor nem medo: não pode ficar amedrontada. A maioria é imune a dano crítico (o Mediador decide).</p>"
+        },
+        "Rises Again": {
+          "name": "Ergue-se de Novo",
+          "description": "<p>Há 1 chance em 6 de um pós-mortal abatido voltar à luta como uma Casca Quebrada (Nível 1, Vida 4, dano 1d4).</p>",
+          "triggers": {
+            "1-in-6: returns as a Broken Shell": "1 em 6: volta como uma Casca Quebrada"
+          }
+        },
+        "Diesel Heart": {
+          "name": "Coração a Diesel",
+          "description": "<p>Combustão interna para ter força. Ao morrer, explode: nível × d6 de dano em todos por perto.</p>",
+          "triggers": {
+            "Explodes: level × d6 to all nearby": "Explode: nível × d6 em todos por perto"
+          }
+        },
+        "Hive Link": {
+          "name": "Elo de Colmeia",
+          "description": "<p>Escravo de uma mente de controle, perigoso em grupo: aliados perto dele ganham +1 de bônus (vários elos não se somam).</p>",
+          "effects": {
+            "Hive Link": {
+              "name": "Elo de Colmeia"
+            }
+          }
+        },
+        "Infectious Bite": {
+          "name": "Mordida Infecciosa",
+          "description": "<p>Arma natural. Na verdade um vome apodrecido: um ferimento dela infecta o alvo (envenenado, salvaguarda).</p>",
+          "triggers": {
+            "Infects the target (poisoned, save)": "Infecta o alvo (envenenado, salvaguarda)"
+          }
+        },
+        "Smoldering Touch": {
+          "name": "Toque Fumegante",
+          "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>"
+        },
+        "Chaos Skeleton": {
+          "name": "Esqueleto do Caos",
+          "description": "<p>Só restam os ossos. Não sangra, não respira nem come, e veneno não significa nada para ele.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Bone Spikes": {
+          "name": "Espinhos de Osso",
+          "description": "<p>Ossos estranhos irrompem da pele como espinhos. Ele ataca com eles.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Corrosive Secretion": {
+          "name": "Secreção Corrosiva",
+          "description": "<p>Seu toque secreta um fluido que come roupas e metal. Com dano máximo a armadura do alvo corrói: −1 de defesa até ser consertada.</p><p><em>Das tabelas de corrupção.</em></p>",
+          "triggers": {
+            "Armor corrodes: −1 defense": "A armadura corrói: −1 de defesa"
+          },
+          "effects": {
+            "Corroded": {
+              "name": "Corroído",
+              "description": "<p>Colocado no alvo pelo gatilho de rolagem deste ataque (desligado aqui para não afetar quem o porta).</p>"
+            }
+          }
+        },
+        "Secondary Brain": {
+          "name": "Cérebro Secundário",
+          "description": "<p>Um segundo cérebro pensa sozinho: não pode ser encantado nem controlado enquanto os dois concordarem.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Shock Lash": {
+          "name": "Chicote de Choque",
+          "description": "<p>Arma natural de alcance. Um 20 natural atordoa o alvo.</p>",
+          "triggers": {
+            "Stuns the target": "Atordoa o alvo"
+          }
+        },
+        "Teamwork": {
+          "name": "Trabalho em Equipe",
+          "description": "<p>+2 de bônus e defesa ao lado de um aliado.</p><p>(ligue o efeito <em>Ao lado de um aliado</em> enquanto valer)</p>",
+          "effects": {
+            "Next to an ally": {
+              "name": "Ao lado de um aliado",
+              "description": "<p>Ligue enquanto estiver ao lado de um aliado.</p>"
+            }
+          }
+        }
+      }
+    },
+    "Post-Mortal Infectious": {
+      "name": "Pós-Mortal Infeccioso",
+      "tokenName": "Pós-Mortal Infeccioso",
+      "biography": "<p>Na verdade um vome apodrecido! Cuidado com a mordida! Sempre há alguém tentando enganar a morte. A casca em decomposição de uma criatura outrora viva, animada por magias estranhas. Rangendo, gemendo, arrastando-se; desajeitado e descuidado. Quer: impulsos do cérebro réptil ou as ordens de seu criador. Ética: nenhuma agora. Tesouro: 1 em 6 tem implantes que valem €50.</p>",
+      "items": {
+        "Deathless": {
+          "name": "Imorredouro",
+          "description": "<p>Carne morta não sente dor nem medo: não pode ficar amedrontada. A maioria é imune a dano crítico (o Mediador decide).</p>"
+        },
+        "Rises Again": {
+          "name": "Ergue-se de Novo",
+          "description": "<p>Há 1 chance em 6 de um pós-mortal abatido voltar à luta como uma Casca Quebrada (Nível 1, Vida 4, dano 1d4).</p>",
+          "triggers": {
+            "1-in-6: returns as a Broken Shell": "1 em 6: volta como uma Casca Quebrada"
+          }
+        },
+        "Diesel Heart": {
+          "name": "Coração a Diesel",
+          "description": "<p>Combustão interna para ter força. Ao morrer, explode: nível × d6 de dano em todos por perto.</p>",
+          "triggers": {
+            "Explodes: level × d6 to all nearby": "Explode: nível × d6 em todos por perto"
+          }
+        },
+        "Hive Link": {
+          "name": "Elo de Colmeia",
+          "description": "<p>Escravo de uma mente de controle, perigoso em grupo: aliados perto dele ganham +1 de bônus (vários elos não se somam).</p>",
+          "effects": {
+            "Hive Link": {
+              "name": "Elo de Colmeia"
+            }
+          }
+        },
+        "Infectious Bite": {
+          "name": "Mordida Infecciosa",
+          "description": "<p>Arma natural. Na verdade um vome apodrecido: um ferimento dela infecta o alvo (envenenado, salvaguarda).</p>",
+          "triggers": {
+            "Infects the target (poisoned, save)": "Infecta o alvo (envenenado, salvaguarda)"
+          }
+        },
+        "Smoldering Touch": {
+          "name": "Toque Fumegante",
+          "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>"
+        },
+        "Chaos Skeleton": {
+          "name": "Esqueleto do Caos",
+          "description": "<p>Só restam os ossos. Não sangra, não respira nem come, e veneno não significa nada para ele.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Bone Spikes": {
+          "name": "Espinhos de Osso",
+          "description": "<p>Ossos estranhos irrompem da pele como espinhos. Ele ataca com eles.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Corrosive Secretion": {
+          "name": "Secreção Corrosiva",
+          "description": "<p>Seu toque secreta um fluido que come roupas e metal. Com dano máximo a armadura do alvo corrói: −1 de defesa até ser consertada.</p><p><em>Das tabelas de corrupção.</em></p>",
+          "triggers": {
+            "Armor corrodes: −1 defense": "A armadura corrói: −1 de defesa"
+          },
+          "effects": {
+            "Corroded": {
+              "name": "Corroído",
+              "description": "<p>Colocado no alvo pelo gatilho de rolagem deste ataque (desligado aqui para não afetar quem o porta).</p>"
+            }
+          }
+        },
+        "Secondary Brain": {
+          "name": "Cérebro Secundário",
+          "description": "<p>Um segundo cérebro pensa sozinho: não pode ser encantado nem controlado enquanto os dois concordarem.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Shock Lash": {
+          "name": "Chicote de Choque",
+          "description": "<p>Arma natural de alcance. Um 20 natural atordoa o alvo.</p>",
+          "triggers": {
+            "Stuns the target": "Atordoa o alvo"
+          }
+        },
+        "Teamwork": {
+          "name": "Trabalho em Equipe",
+          "description": "<p>+2 de bônus e defesa ao lado de um aliado.</p><p>(ligue o efeito <em>Ao lado de um aliado</em> enquanto valer)</p>",
+          "effects": {
+            "Next to an ally": {
+              "name": "Ao lado de um aliado",
+              "description": "<p>Ligue enquanto estiver ao lado de um aliado.</p>"
+            }
+          }
+        }
+      }
+    },
+    "Post-Mortal Oozing": {
+      "name": "Pós-Mortal Gosmento",
+      "tokenName": "Pós-Mortal Gosmento",
+      "biography": "<p>Animado por uma gosma de nanos doentes. Cáustico. Sempre há alguém tentando enganar a morte. A casca em decomposição de uma criatura outrora viva, animada por magias estranhas. Rangendo, gemendo, arrastando-se; desajeitado e descuidado. Quer: impulsos do cérebro réptil ou as ordens de seu criador. Ética: nenhuma agora. Tesouro: 1 em 6 tem implantes que valem €50.</p>",
+      "items": {
+        "Deathless": {
+          "name": "Imorredouro",
+          "description": "<p>Carne morta não sente dor nem medo: não pode ficar amedrontada. A maioria é imune a dano crítico (o Mediador decide).</p>"
+        },
+        "Rises Again": {
+          "name": "Ergue-se de Novo",
+          "description": "<p>Há 1 chance em 6 de um pós-mortal abatido voltar à luta como uma Casca Quebrada (Nível 1, Vida 4, dano 1d4).</p>",
+          "triggers": {
+            "1-in-6: returns as a Broken Shell": "1 em 6: volta como uma Casca Quebrada"
+          }
+        },
+        "Diesel Heart": {
+          "name": "Coração a Diesel",
+          "description": "<p>Combustão interna para ter força. Ao morrer, explode: nível × d6 de dano em todos por perto.</p>",
+          "triggers": {
+            "Explodes: level × d6 to all nearby": "Explode: nível × d6 em todos por perto"
+          }
+        },
+        "Hive Link": {
+          "name": "Elo de Colmeia",
+          "description": "<p>Escravo de uma mente de controle, perigoso em grupo: aliados perto dele ganham +1 de bônus (vários elos não se somam).</p>",
+          "effects": {
+            "Hive Link": {
+              "name": "Elo de Colmeia"
+            }
+          }
+        },
+        "Infectious Bite": {
+          "name": "Mordida Infecciosa",
+          "description": "<p>Arma natural. Na verdade um vome apodrecido: um ferimento dela infecta o alvo (envenenado, salvaguarda).</p>",
+          "triggers": {
+            "Infects the target (poisoned, save)": "Infecta o alvo (envenenado, salvaguarda)"
+          }
+        },
+        "Smoldering Touch": {
+          "name": "Toque Fumegante",
+          "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>"
+        },
+        "Chaos Skeleton": {
+          "name": "Esqueleto do Caos",
+          "description": "<p>Só restam os ossos. Não sangra, não respira nem come, e veneno não significa nada para ele.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Bone Spikes": {
+          "name": "Espinhos de Osso",
+          "description": "<p>Ossos estranhos irrompem da pele como espinhos. Ele ataca com eles.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Corrosive Secretion": {
+          "name": "Secreção Corrosiva",
+          "description": "<p>Seu toque secreta um fluido que come roupas e metal. Com dano máximo a armadura do alvo corrói: −1 de defesa até ser consertada.</p><p><em>Das tabelas de corrupção.</em></p>",
+          "triggers": {
+            "Armor corrodes: −1 defense": "A armadura corrói: −1 de defesa"
+          },
+          "effects": {
+            "Corroded": {
+              "name": "Corroído",
+              "description": "<p>Colocado no alvo pelo gatilho de rolagem deste ataque (desligado aqui para não afetar quem o porta).</p>"
+            }
+          }
+        },
+        "Secondary Brain": {
+          "name": "Cérebro Secundário",
+          "description": "<p>Um segundo cérebro pensa sozinho: não pode ser encantado nem controlado enquanto os dois concordarem.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Shock Lash": {
+          "name": "Chicote de Choque",
+          "description": "<p>Arma natural de alcance. Um 20 natural atordoa o alvo.</p>",
+          "triggers": {
+            "Stuns the target": "Atordoa o alvo"
+          }
+        },
+        "Teamwork": {
+          "name": "Trabalho em Equipe",
+          "description": "<p>+2 de bônus e defesa ao lado de um aliado.</p><p>(ligue o efeito <em>Ao lado de um aliado</em> enquanto valer)</p>",
+          "effects": {
+            "Next to an ally": {
+              "name": "Ao lado de um aliado",
+              "description": "<p>Ligue enquanto estiver ao lado de um aliado.</p>"
+            }
+          }
+        }
+      }
+    },
+    "Post-Mortal Smoker": {
+      "name": "Pós-Mortal Defumado",
+      "tokenName": "Pós-Mortal Defumado",
+      "biography": "<p>Cuidadosamente seco e preservado. Inflamável. Sempre há alguém tentando enganar a morte. A casca em decomposição de uma criatura outrora viva, animada por magias estranhas. Rangendo, gemendo, arrastando-se; desajeitado e descuidado. Quer: impulsos do cérebro réptil ou as ordens de seu criador. Ética: nenhuma agora. Tesouro: 1 em 6 tem implantes que valem €50.</p>",
+      "items": {
+        "Deathless": {
+          "name": "Imorredouro",
+          "description": "<p>Carne morta não sente dor nem medo: não pode ficar amedrontada. A maioria é imune a dano crítico (o Mediador decide).</p>"
+        },
+        "Rises Again": {
+          "name": "Ergue-se de Novo",
+          "description": "<p>Há 1 chance em 6 de um pós-mortal abatido voltar à luta como uma Casca Quebrada (Nível 1, Vida 4, dano 1d4).</p>",
+          "triggers": {
+            "1-in-6: returns as a Broken Shell": "1 em 6: volta como uma Casca Quebrada"
+          }
+        },
+        "Diesel Heart": {
+          "name": "Coração a Diesel",
+          "description": "<p>Combustão interna para ter força. Ao morrer, explode: nível × d6 de dano em todos por perto.</p>",
+          "triggers": {
+            "Explodes: level × d6 to all nearby": "Explode: nível × d6 em todos por perto"
+          }
+        },
+        "Hive Link": {
+          "name": "Elo de Colmeia",
+          "description": "<p>Escravo de uma mente de controle, perigoso em grupo: aliados perto dele ganham +1 de bônus (vários elos não se somam).</p>",
+          "effects": {
+            "Hive Link": {
+              "name": "Elo de Colmeia"
+            }
+          }
+        },
+        "Infectious Bite": {
+          "name": "Mordida Infecciosa",
+          "description": "<p>Arma natural. Na verdade um vome apodrecido: um ferimento dela infecta o alvo (envenenado, salvaguarda).</p>",
+          "triggers": {
+            "Infects the target (poisoned, save)": "Infecta o alvo (envenenado, salvaguarda)"
+          }
+        },
+        "Smoldering Touch": {
+          "name": "Toque Fumegante",
+          "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>"
+        },
+        "Chaos Skeleton": {
+          "name": "Esqueleto do Caos",
+          "description": "<p>Só restam os ossos. Não sangra, não respira nem come, e veneno não significa nada para ele.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Bone Spikes": {
+          "name": "Espinhos de Osso",
+          "description": "<p>Ossos estranhos irrompem da pele como espinhos. Ele ataca com eles.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Corrosive Secretion": {
+          "name": "Secreção Corrosiva",
+          "description": "<p>Seu toque secreta um fluido que come roupas e metal. Com dano máximo a armadura do alvo corrói: −1 de defesa até ser consertada.</p><p><em>Das tabelas de corrupção.</em></p>",
+          "triggers": {
+            "Armor corrodes: −1 defense": "A armadura corrói: −1 de defesa"
+          },
+          "effects": {
+            "Corroded": {
+              "name": "Corroído",
+              "description": "<p>Colocado no alvo pelo gatilho de rolagem deste ataque (desligado aqui para não afetar quem o porta).</p>"
+            }
+          }
+        },
+        "Secondary Brain": {
+          "name": "Cérebro Secundário",
+          "description": "<p>Um segundo cérebro pensa sozinho: não pode ser encantado nem controlado enquanto os dois concordarem.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Shock Lash": {
+          "name": "Chicote de Choque",
+          "description": "<p>Arma natural de alcance. Um 20 natural atordoa o alvo.</p>",
+          "triggers": {
+            "Stuns the target": "Atordoa o alvo"
+          }
+        },
+        "Teamwork": {
+          "name": "Trabalho em Equipe",
+          "description": "<p>+2 de bônus e defesa ao lado de um aliado.</p><p>(ligue o efeito <em>Ao lado de um aliado</em> enquanto valer)</p>",
+          "effects": {
+            "Next to an ally": {
+              "name": "Ao lado de um aliado",
+              "description": "<p>Ligue enquanto estiver ao lado de um aliado.</p>"
+            }
+          }
+        }
+      }
+    },
+    "Post-Mortal Vessel": {
+      "name": "Pós-Mortal Receptáculo",
+      "tokenName": "Pós-Mortal Receptáculo",
+      "biography": "<p>Carrega um backup completo de personalidade. Precisa de um hospedeiro. Sempre há alguém tentando enganar a morte. A casca em decomposição de uma criatura outrora viva, animada por magias estranhas. Rangendo, gemendo, arrastando-se; desajeitado e descuidado. Quer: impulsos do cérebro réptil ou as ordens de seu criador. Ética: nenhuma agora. Tesouro: 1 em 6 tem implantes que valem €50.</p>",
+      "items": {
+        "Deathless": {
+          "name": "Imorredouro",
+          "description": "<p>Carne morta não sente dor nem medo: não pode ficar amedrontada. A maioria é imune a dano crítico (o Mediador decide).</p>"
+        },
+        "Rises Again": {
+          "name": "Ergue-se de Novo",
+          "description": "<p>Há 1 chance em 6 de um pós-mortal abatido voltar à luta como uma Casca Quebrada (Nível 1, Vida 4, dano 1d4).</p>",
+          "triggers": {
+            "1-in-6: returns as a Broken Shell": "1 em 6: volta como uma Casca Quebrada"
+          }
+        },
+        "Diesel Heart": {
+          "name": "Coração a Diesel",
+          "description": "<p>Combustão interna para ter força. Ao morrer, explode: nível × d6 de dano em todos por perto.</p>",
+          "triggers": {
+            "Explodes: level × d6 to all nearby": "Explode: nível × d6 em todos por perto"
+          }
+        },
+        "Hive Link": {
+          "name": "Elo de Colmeia",
+          "description": "<p>Escravo de uma mente de controle, perigoso em grupo: aliados perto dele ganham +1 de bônus (vários elos não se somam).</p>",
+          "effects": {
+            "Hive Link": {
+              "name": "Elo de Colmeia"
+            }
+          }
+        },
+        "Infectious Bite": {
+          "name": "Mordida Infecciosa",
+          "description": "<p>Arma natural. Na verdade um vome apodrecido: um ferimento dela infecta o alvo (envenenado, salvaguarda).</p>",
+          "triggers": {
+            "Infects the target (poisoned, save)": "Infecta o alvo (envenenado, salvaguarda)"
+          }
+        },
+        "Smoldering Touch": {
+          "name": "Toque Fumegante",
+          "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>"
+        },
+        "Chaos Skeleton": {
+          "name": "Esqueleto do Caos",
+          "description": "<p>Só restam os ossos. Não sangra, não respira nem come, e veneno não significa nada para ele.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Bone Spikes": {
+          "name": "Espinhos de Osso",
+          "description": "<p>Ossos estranhos irrompem da pele como espinhos. Ele ataca com eles.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Corrosive Secretion": {
+          "name": "Secreção Corrosiva",
+          "description": "<p>Seu toque secreta um fluido que come roupas e metal. Com dano máximo a armadura do alvo corrói: −1 de defesa até ser consertada.</p><p><em>Das tabelas de corrupção.</em></p>",
+          "triggers": {
+            "Armor corrodes: −1 defense": "A armadura corrói: −1 de defesa"
+          },
+          "effects": {
+            "Corroded": {
+              "name": "Corroído",
+              "description": "<p>Colocado no alvo pelo gatilho de rolagem deste ataque (desligado aqui para não afetar quem o porta).</p>"
+            }
+          }
+        },
+        "Secondary Brain": {
+          "name": "Cérebro Secundário",
+          "description": "<p>Um segundo cérebro pensa sozinho: não pode ser encantado nem controlado enquanto os dois concordarem.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Shock Lash": {
+          "name": "Chicote de Choque",
+          "description": "<p>Arma natural de alcance. Um 20 natural atordoa o alvo.</p>",
+          "triggers": {
+            "Stuns the target": "Atordoa o alvo"
+          }
+        },
+        "Teamwork": {
+          "name": "Trabalho em Equipe",
+          "description": "<p>+2 de bônus e defesa ao lado de um aliado.</p><p>(ligue o efeito <em>Ao lado de um aliado</em> enquanto valer)</p>",
+          "effects": {
+            "Next to an ally": {
+              "name": "Ao lado de um aliado",
+              "description": "<p>Ligue enquanto estiver ao lado de um aliado.</p>"
+            }
+          }
+        }
+      }
+    },
+    "Wire-Ghoul": {
+      "name": "Carniçal-de-Fio",
+      "tokenName": "Carniçal-de-Fio",
+      "biography": "<p>Animado por máquinas, tem garras eletrificadas. Sempre há alguém tentando enganar a morte. A casca em decomposição de uma criatura outrora viva, animada por magias estranhas. Rangendo, gemendo, arrastando-se; desajeitado e descuidado. Quer: impulsos do cérebro réptil ou as ordens de seu criador. Ética: nenhuma agora. Tesouro: 1 em 6 tem implantes que valem €50.</p>",
+      "items": {
+        "Deathless": {
+          "name": "Imorredouro",
+          "description": "<p>Carne morta não sente dor nem medo: não pode ficar amedrontada. A maioria é imune a dano crítico (o Mediador decide).</p>"
+        },
+        "Rises Again": {
+          "name": "Ergue-se de Novo",
+          "description": "<p>Há 1 chance em 6 de um pós-mortal abatido voltar à luta como uma Casca Quebrada (Nível 1, Vida 4, dano 1d4).</p>",
+          "triggers": {
+            "1-in-6: returns as a Broken Shell": "1 em 6: volta como uma Casca Quebrada"
+          }
+        },
+        "Diesel Heart": {
+          "name": "Coração a Diesel",
+          "description": "<p>Combustão interna para ter força. Ao morrer, explode: nível × d6 de dano em todos por perto.</p>",
+          "triggers": {
+            "Explodes: level × d6 to all nearby": "Explode: nível × d6 em todos por perto"
+          }
+        },
+        "Hive Link": {
+          "name": "Elo de Colmeia",
+          "description": "<p>Escravo de uma mente de controle, perigoso em grupo: aliados perto dele ganham +1 de bônus (vários elos não se somam).</p>",
+          "effects": {
+            "Hive Link": {
+              "name": "Elo de Colmeia"
+            }
+          }
+        },
+        "Infectious Bite": {
+          "name": "Mordida Infecciosa",
+          "description": "<p>Arma natural. Na verdade um vome apodrecido: um ferimento dela infecta o alvo (envenenado, salvaguarda).</p>",
+          "triggers": {
+            "Infects the target (poisoned, save)": "Infecta o alvo (envenenado, salvaguarda)"
+          }
+        },
+        "Smoldering Touch": {
+          "name": "Toque Fumegante",
+          "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>"
+        },
+        "Chaos Skeleton": {
+          "name": "Esqueleto do Caos",
+          "description": "<p>Só restam os ossos. Não sangra, não respira nem come, e veneno não significa nada para ele.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Bone Spikes": {
+          "name": "Espinhos de Osso",
+          "description": "<p>Ossos estranhos irrompem da pele como espinhos. Ele ataca com eles.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Corrosive Secretion": {
+          "name": "Secreção Corrosiva",
+          "description": "<p>Seu toque secreta um fluido que come roupas e metal. Com dano máximo a armadura do alvo corrói: −1 de defesa até ser consertada.</p><p><em>Das tabelas de corrupção.</em></p>",
+          "triggers": {
+            "Armor corrodes: −1 defense": "A armadura corrói: −1 de defesa"
+          },
+          "effects": {
+            "Corroded": {
+              "name": "Corroído",
+              "description": "<p>Colocado no alvo pelo gatilho de rolagem deste ataque (desligado aqui para não afetar quem o porta).</p>"
+            }
+          }
+        },
+        "Secondary Brain": {
+          "name": "Cérebro Secundário",
+          "description": "<p>Um segundo cérebro pensa sozinho: não pode ser encantado nem controlado enquanto os dois concordarem.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Shock Lash": {
+          "name": "Chicote de Choque",
+          "description": "<p>Arma natural de alcance. Um 20 natural atordoa o alvo.</p>",
+          "triggers": {
+            "Stuns the target": "Atordoa o alvo"
+          }
+        },
+        "Teamwork": {
+          "name": "Trabalho em Equipe",
+          "description": "<p>+2 de bônus e defesa ao lado de um aliado.</p><p>(ligue o efeito <em>Ao lado de um aliado</em> enquanto valer)</p>",
+          "effects": {
+            "Next to an ally": {
+              "name": "Ao lado de um aliado",
+              "description": "<p>Ligue enquanto estiver ao lado de um aliado.</p>"
+            }
+          }
+        }
+      }
+    },
+    "Raised Dead": {
+      "name": "Morto Erguido",
+      "tokenName": "Morto Erguido",
+      "biography": "<p>Uma alma chamada de volta e presa ao seu cadáver por um ritual de 6 horas: uma abominação morta-viva e uma paródia da vida. Morto há mais de 24 horas, só restam ecos de sua personalidade e memórias (Ba). Luta por quem o ergueu e nunca foge.</p>",
+      "items": {
+        "Deathless": {
+          "name": "Imorredouro",
+          "description": "<p>Carne morta não sente dor nem medo: não pode ficar amedrontada. A maioria é imune a dano crítico (o Mediador decide).</p>"
+        },
+        "Rises Again": {
+          "name": "Ergue-se de Novo",
+          "description": "<p>Há 1 chance em 6 de um pós-mortal abatido voltar à luta como uma Casca Quebrada (Nível 1, Vida 4, dano 1d4).</p>",
+          "triggers": {
+            "1-in-6: returns as a Broken Shell": "1 em 6: volta como uma Casca Quebrada"
+          }
+        },
+        "Diesel Heart": {
+          "name": "Coração a Diesel",
+          "description": "<p>Combustão interna para ter força. Ao morrer, explode: nível × d6 de dano em todos por perto.</p>",
+          "triggers": {
+            "Explodes: level × d6 to all nearby": "Explode: nível × d6 em todos por perto"
+          }
+        },
+        "Hive Link": {
+          "name": "Elo de Colmeia",
+          "description": "<p>Escravo de uma mente de controle, perigoso em grupo: aliados perto dele ganham +1 de bônus (vários elos não se somam).</p>",
+          "effects": {
+            "Hive Link": {
+              "name": "Elo de Colmeia"
+            }
+          }
+        },
+        "Infectious Bite": {
+          "name": "Mordida Infecciosa",
+          "description": "<p>Arma natural. Na verdade um vome apodrecido: um ferimento dela infecta o alvo (envenenado, salvaguarda).</p>",
+          "triggers": {
+            "Infects the target (poisoned, save)": "Infecta o alvo (envenenado, salvaguarda)"
+          }
+        },
+        "Smoldering Touch": {
+          "name": "Toque Fumegante",
+          "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>"
+        },
+        "Chaos Skeleton": {
+          "name": "Esqueleto do Caos",
+          "description": "<p>Só restam os ossos. Não sangra, não respira nem come, e veneno não significa nada para ele.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Bone Spikes": {
+          "name": "Espinhos de Osso",
+          "description": "<p>Ossos estranhos irrompem da pele como espinhos. Ele ataca com eles.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Corrosive Secretion": {
+          "name": "Secreção Corrosiva",
+          "description": "<p>Seu toque secreta um fluido que come roupas e metal. Com dano máximo a armadura do alvo corrói: −1 de defesa até ser consertada.</p><p><em>Das tabelas de corrupção.</em></p>",
+          "triggers": {
+            "Armor corrodes: −1 defense": "A armadura corrói: −1 de defesa"
+          },
+          "effects": {
+            "Corroded": {
+              "name": "Corroído",
+              "description": "<p>Colocado no alvo pelo gatilho de rolagem deste ataque (desligado aqui para não afetar quem o porta).</p>"
+            }
+          }
+        },
+        "Secondary Brain": {
+          "name": "Cérebro Secundário",
+          "description": "<p>Um segundo cérebro pensa sozinho: não pode ser encantado nem controlado enquanto os dois concordarem.</p><p><em>Das tabelas de corrupção.</em></p>"
+        },
+        "Shock Lash": {
+          "name": "Chicote de Choque",
+          "description": "<p>Arma natural de alcance. Um 20 natural atordoa o alvo.</p>",
+          "triggers": {
+            "Stuns the target": "Atordoa o alvo"
+          }
+        },
+        "Teamwork": {
+          "name": "Trabalho em Equipe",
+          "description": "<p>+2 de bônus e defesa ao lado de um aliado.</p><p>(ligue o efeito <em>Ao lado de um aliado</em> enquanto valer)</p>",
+          "effects": {
+            "Next to an ally": {
+              "name": "Ao lado de um aliado",
+              "description": "<p>Ligue enquanto estiver ao lado de um aliado.</p>"
+            }
+          }
+        }
+      }
     }
   }
 }

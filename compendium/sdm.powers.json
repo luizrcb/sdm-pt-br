@@ -46,6 +46,7 @@
     },
     "Animate Corpse": {
       "name": "Animar Cadáver",
+      "triggers": {"The targeted corpse rises as a post-mortal (none targeted: a post-mortal)": "O cadáver alvejado se ergue como pós-mortal (nenhum alvejado: um pós-mortal)", "Overcharged: a specialized post-mortal (d10)": "Sobrecarregado: um pós-mortal especializado (d10)"},
       "description": "<p><em>Pós-Mortalidade Artificial</em></p><p>Desperte a Casca. Em 1 hora, um cadáver-alvo de tamanho humano razoavelmente intacto se ergue como um zumbi pós-mortal.</p><p>O cadáver é animado por um fragmento de alma e resíduos de personalidade. Ele obedece ordens simples dadas pelo mago, mas deve ser relembrado a cada 6 horas (ou com mais frequência em um ambiente caótico).</p><p>O mago pode controlar um número de pós-mortais igual ao seu Nível sem risco de rebelião.</p>",
       "range": "toque",
       "target": "cadáver",
@@ -255,6 +256,8 @@
     },
     "Imbue Edge": {
       "name": "Imbuir Lâmina",
+      "effects": {"Imbued Edge": {"name": "Fio Imbuído", "description": "<p>+2 de dano; fere espíritos, daemons e outros intangíveis. Sobrecarregado: num acerto crítico, o alvo faz salvaguarda ou morre.</p>"}},
+      "triggers": {"Imbues the touched weapon for 6 hours (+2 damage, harms intangibles)": "Imbui a arma tocada por 6 horas (+2 de dano, fere intangíveis)"},
       "description": "<p><em>Lança Fatiadora de Seka, Vorpalizar</em></p><p>O mago sussurra para uma arma, imbuindo-a de astúcia, luxúria e humor. Ela causa +2 de dano e pode ferir espíritos, daemons e outros seres intangíveis pela duração da magia.</p>",
       "range": "toque",
       "target": "arma cortante",
@@ -392,6 +395,7 @@
     },
     "Raise Dead": {
       "name": "Ressuscitar Morto",
+      "triggers": {"The targeted corpse rises, bound to the wizard (none targeted: a raised dead)": "O cadáver alvejado se ergue, preso ao mago (nenhum alvejado: um morto erguido)"},
       "description": "<p><em>A Sétima Abominação, A Hakaba Sombria</em></p><p>Após um ritual de 6 horas, o mago chama de volta a alma de uma criatura e a prende ao seu cadáver, criando uma abominação desmorta e uma paródia da vida. Se a criatura está morta há mais de 24 horas, apenas ecos de sua personalidade e memórias (Ba) permanecem. Esta magia deve ser sobrecarregada para chamar de volta a alma de qualquer criatura de valor e potência.</p>",
       "range": "toque",
       "target": "cadáver",

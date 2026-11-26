@@ -650,6 +650,10 @@
     "Yellowlander": {
       "name": "Safraniano",
       "description": "<p>Tabela aleatória criada a partir do conteúdo da pasta Safraniano.</p>"
+    },
+    "Post-Mortal Subtypes": {
+      "name": "Subtipos de Pós-Mortal",
+      "description": "<p>Animar Cadáver: qual pós-mortal se ergue (d10).</p>"
     }
   }
 }

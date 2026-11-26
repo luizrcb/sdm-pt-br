@@ -267,6 +267,44 @@
     "Undying": {
       "name": "Imorrível",
       "description": "<p>Imorrível, mas não incorruptível. A menos que o corpo seja destruído, levanta de novo em algumas horas.</p><p><em>Das tabelas de corrupção.</em></p>"
+    },
+    "Deathless": {
+      "name": "Imorredouro",
+      "description": "<p>Carne morta não sente dor nem medo: não pode ficar amedrontada. A maioria é imune a dano crítico (o Mediador decide).</p>"
+    },
+    "Rises Again": {
+      "name": "Ergue-se de Novo",
+      "description": "<p>Há 1 chance em 6 de um pós-mortal abatido voltar à luta como uma Casca Quebrada (Nível 1, Vida 4, dano 1d4).</p>",
+      "triggers": {
+        "1-in-6: returns as a Broken Shell": "1 em 6: volta como uma Casca Quebrada"
+      }
+    },
+    "Diesel Heart": {
+      "name": "Coração a Diesel",
+      "description": "<p>Combustão interna para ter força. Ao morrer, explode: nível × d6 de dano em todos por perto.</p>",
+      "triggers": {
+        "Explodes: level × d6 to all nearby": "Explode: nível × d6 em todos por perto"
+      }
+    },
+    "Hive Link": {
+      "name": "Elo de Colmeia",
+      "description": "<p>Escravo de uma mente de controle, perigoso em grupo: aliados perto dele ganham +1 de bônus (vários elos não se somam).</p>",
+      "effects": {
+        "Hive Link": {
+          "name": "Elo de Colmeia"
+        }
+      }
+    },
+    "Infectious Bite": {
+      "name": "Mordida Infecciosa",
+      "description": "<p>Arma natural. Na verdade um vome apodrecido: um ferimento dela infecta o alvo (envenenado, salvaguarda).</p>",
+      "triggers": {
+        "Infects the target (poisoned, save)": "Infecta o alvo (envenenado, salvaguarda)"
+      }
+    },
+    "Smoldering Touch": {
+      "name": "Toque Fumegante",
+      "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>"
     }
   }
 }

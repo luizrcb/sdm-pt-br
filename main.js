@@ -70,6 +70,29 @@ Hooks.on("init", () => {
 
         return collection;
       },
+      // Items embedded in an actor (a creature's attacks and traits): { "Item name": { name, description, triggers, effects } }
+      itemCollection: function (collection, translations) {
+        if (!Array.isArray(collection) || !translations) return collection;
+        return collection.map((item) => {
+          const translation = translations[item.name];
+          if (!translation) return item;
+          const copy = foundry.utils.deepClone(item);
+          if (translation.name) copy.name = translation.name;
+          if (translation.description && copy.system) copy.system.description = translation.description;
+          if (translation.triggers && Array.isArray(copy.system?.triggers)) {
+            copy.system.triggers = copy.system.triggers.map((trigger) =>
+              translation.triggers[trigger.text] !== undefined ? { ...trigger, text: translation.triggers[trigger.text] } : trigger,
+            );
+          }
+          if (translation.effects && Array.isArray(copy.effects)) {
+            for (const effect of copy.effects) {
+              const effectTranslation = translation.effects[effect.name] ?? translation.effects[effect._id];
+              if (effectTranslation) Object.assign(effect, effectTranslation);
+            }
+          }
+          return copy;
+        });
+      },
       // WTF counters (system.counters): { key: "translated label" }
       counterLabels: (counters, translation) => {
         if (!counters || !translation) return counters;

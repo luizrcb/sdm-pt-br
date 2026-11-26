@@ -13,6 +13,9 @@ Para o beta 1.12 do sistema WTF (v1.11.90-beta). No sistema v1.11.0 os itens nov
 - Tradução dos novos poderes do Propósito Eterno da Arma (Vastlands Guidebook, pasta Traço Arma) a partir do texto do livro: Sentir Lealdade, Sol Viridiano, Purificação Cáustica, Fios Vivos, Cortar o Céu e Curto-Circuito Ha-Ka-Ba
 - Poderes do Vastlands Guidebook com o texto do livro: linhas de Perigoso em Nihil Est! e na Cristalização de Stoyevod (com sua história), Maldição dos Dois Pés Esquerdos, esfera de 10m da Bola de Fogo, alvo de Nihil Est! e pequenos ajustes de texto
 - Textos dos novos gatilhos (Sobrecarregador Sensorial, Varinha-Arma Zunkwaffel, Imolibizar Pessoa, Tático, Resistomorfo, Estilhaçar, Cadáver-relógio, Mordemorte, Mártir, Revenante em Espera, Fome da Morte, Eu Sou Legião, Metabolismo Vampírico), efeito Aura Ardente; Luva de Campo, Sangrocha e Tático sem o aviso de ligar o efeito à mão; abates contados sozinhos
+- Tradução dos novos PdMs Pós-Mortal, seus 10 subtipos (tabela Subtipos de Pós-Mortal), Casca Quebrada e Morto Erguido, com os itens de cada um (novo conversor `itemCollection` para itens dentro de atores)
+- Tradução dos novos extras de PdM Imorredouro, Ergue-se de Novo, Coração a Diesel, Elo de Colmeia, Mordida Infecciosa e Toque Fumegante
+- Gatilhos de Animar Cadáver, Ressuscitar Morto e Imbuir Lâmina (com o efeito Fio Imbuído); Incapacitante: o segundo golpe agora é automático (textos dos gatilhos, conversor `triggerTexts` nos efeitos)
 
 ## v0.6.0
 

@@ -11,6 +11,7 @@
     "Ride Mods": "Mods de Montaria e Veículo"
   },
   "mapping": {
+    "triggers": {"path": "system.triggers", "converter": "triggerTexts"},
     "changes": {
       "path": "system.changes",
       "converter": "activeEffectChanges"
@@ -213,9 +214,10 @@
     },
     "(3) - Crippling": {
       "name": "(3) - Incapacitante",
-      "description": "<p>O alvo fica lento (salvaguarda). O segundo golpe imobiliza por 1d6 rodadas (salvaguarda). Isso não é automatizado.</p><p><strong>Custo do Mod</strong>: €200</p>",
+      "triggers": {"Slowed (save)": "Lento (salvaguarda)", "Second strike: immobilized for 1d6 rounds (save)": "Segundo golpe: imobilizado por 1d6 rodadas (salvaguarda)"},
+      "description": "<p>O alvo fica lento (salvaguarda). O segundo golpe imobiliza por 1d6 rodadas (salvaguarda).</p><p><strong>Custo do Mod</strong>: €200</p>",
       "changes": {
-        "system.description": "<p>O alvo fica lento (salvaguarda). O segundo golpe imobiliza por 1d6 rodadas (salvaguarda). Isso não é automatizado.</p>"
+        "system.description": "<p>O alvo fica lento (salvaguarda). O segundo golpe imobiliza por 1d6 rodadas (salvaguarda).</p>"
       }
     },
     "(4.0) - Draining (Temporary Life)": {
