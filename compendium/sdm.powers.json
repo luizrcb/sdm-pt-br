@@ -46,7 +46,7 @@
     },
     "Animate Corpse": {
       "name": "Animar Cadáver",
-      "triggers": {"The targeted corpse rises as a post-mortal (none targeted: a post-mortal)": "O cadáver alvejado se ergue como pós-mortal (nenhum alvejado: um pós-mortal)", "Overcharged: a specialized post-mortal (d10)": "Sobrecarregado: um pós-mortal especializado (d10)"},
+      "triggers": {"The targeted corpse rises as a post-mortal zombie (none targeted: one appears)": "O cadáver alvejado se ergue como zumbi pós-mortal (nenhum alvejado: um aparece)", "Overcharged, higher level: a post-mortal of level 2, or the wizard’s level if higher": "Sobrecarregado, nível maior: um pós-mortal de nível 2, ou do nível do mago se for maior", "Overcharged, specialized: a post-mortal from the subtypes table (d10)": "Sobrecarregado, especializado: um pós-mortal da tabela de subtipos (d10)"},
       "description": "<p><em>Pós-Mortalidade Artificial</em></p><p>Desperte a Casca. Em 1 hora, um cadáver-alvo de tamanho humano razoavelmente intacto se ergue como um zumbi pós-mortal.</p><p>O cadáver é animado por um fragmento de alma e resíduos de personalidade. Ele obedece ordens simples dadas pelo mago, mas deve ser relembrado a cada 6 horas (ou com mais frequência em um ambiente caótico).</p><p>O mago pode controlar um número de pós-mortais igual ao seu Nível sem risco de rebelião.</p>",
       "range": "toque",
       "target": "cadáver",
