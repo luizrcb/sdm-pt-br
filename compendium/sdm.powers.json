@@ -609,6 +609,22 @@
       "target": "um",
       "duration": "instantâneo",
       "overcharge": "<p>Gera ‘humanos’ fotossintéticos (N2).</p>"
+    },
+    "Verdant Collapse": {
+      "name": "Colapso Verdejante",
+      "description": "<p><em>O chão se abre numa linha verde.</em> Uma linha de uma quadra de largura, média; quem estiver dentro sofre 2d6 e fica contido por um round. Dura dois rounds; sobrecarregado, fica grande e rola 4d6.</p>",
+      "range": "médio",
+      "target": "uma linha",
+      "duration": "2 rodadas",
+      "overcharge": "<p>Linha grande; 4d6.</p>"
+    },
+    "Sunset Engine": {
+      "name": "Motor do Ocaso",
+      "description": "<p><em>Um pequeno sol em cone.</em> Inimigos salvam (agilidade, difícil) ou sofrem 3d6; um sucesso reduz pela metade. Dura um round e brilha; sobrecarregado, o cone fica médio e alcança 7 unidades.</p>",
+      "range": "médio",
+      "target": "um cone",
+      "duration": "1 rodada",
+      "overcharge": "<p>Cone médio; 5d6.</p>"
     }
   }
 }

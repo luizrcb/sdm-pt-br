@@ -250,6 +250,54 @@
     "Water Pills": {
       "name": "Pílulas de Água",
       "description": "<p>Purifica o suprimento de água de um dia. Mata insetos. Remove algumas toxinas.</p>"
+    },
+    "The Borrowed Face": {
+      "name": "O Rosto Emprestado",
+      "description": "<p>Uma máscara de rosto de ave que lembra o voo. Quando preparada, permite assumir a forma Rosto Emprestado: vida, defesa, ataque, dano, velocidade e visão de um pássaro cruel. Seu equipamento fica de lado; os usos são lembrados entre as formas.</p>",
+      "effects": {
+        "Borrowed Face": {
+          "name": "Rosto Emprestado"
+        }
+      }
+    },
+    "Pulse Kite": {
+      "name": "Pipa de Pulso",
+      "description": "<p>Uma pipa condutora que descarrega: salvaguarda difícil ou atordoado. Tem duas cargas; cada uso gasta uma, e elas voltam dois rounds depois da última.</p>",
+      "counters": {
+        "charge": "Carga"
+      }
+    },
+    "Miasma of the Unwell": {
+      "name": "Miasma dos Enfermos",
+      "description": "<p>Um pote de ar ruim. Enquanto tiver cargas, inimigos próximos perdem 1 de defesa e sofrem 1d4 por round; também afeta você e ignora paredes. Gasta uma carga por round.</p>",
+      "effects": {
+        "Bad Air": {
+          "name": "Ar Ruim"
+        }
+      }
+    },
+    "Horn of the Patient Herd": {
+      "name": "Chifre da Manada Paciente",
+      "description": "<p>Um chifre que chama dois pássaros carniceiros por três rounds, até quatro de uma vez. São colocados à mão, do seu lado, e partem quando você cai.</p>"
+    },
+    "Reliquary of the Risen Choir": {
+      "name": "Relicário do Coro Erguido",
+      "description": "<p>Um relicário que dobra uma vez ao ser aberto. Role 1d6; então um pós-mortal de nível 2 surge da tabela, ligado a você. Pode erguer um corpo caído no lugar.</p>",
+      "triggers": {
+        "A post-mortal of level 2 rises, bound to you": "Um pós-mortal de nível 2 surge, ligado a você"
+      }
+    },
+    "Chatterbox Idol": {
+      "name": "Ídolo Tagarela",
+      "description": "<p>Um pequeno ídolo que fala quando anda. Animado, é uma criatura de som vivo: sem vínculo, luta com o próprio dano e volta ao normal quando o combate acaba.</p>"
+    },
+    "Gloaming Lantern": {
+      "name": "Lanterna do Crepúsculo",
+      "description": "<p>Uma lanterna para as horas intermediárias. Queima uma unidade cada vez que sua luz se apaga; deixada no mapa, marca o caminho.</p>"
+    },
+    "Candle of the Quiet Hour": {
+      "name": "Vela da Hora Quieta",
+      "description": "<p>Uma vela que acende por uma hora quando usada, então se apaga e é gasta. Sua chama pequena basta para uma hora quieta.</p>"
     }
   }
 }

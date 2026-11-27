@@ -1126,6 +1126,24 @@
     "6. Wired": {
       "name": "6. Ligado",
       "description": "<p>Seu corpo é modificado para secretar estimulantes e depressoras sob demanda. Como uma ação livre, gaste 1 de vida para obter um bônus de +2 nas rolagens de iniciativa, 2 de vida para ganhar uma ação bônus, ou 3 de vida para recuperar um ponto de atributo.</p><p><em>(Estes bônus não são automatizados)</em></p>"
+    },
+    "Molt of the Second Skin": {
+      "name": "Muda da Segunda Pele",
+      "description": "<p>Liberte-se da própria pele e saia como algo com garras. Assuma a forma Segunda Pele: +1 de força e agilidade, dois itens de garra e 1d6 de vida temporária. Seu equipamento fica de lado, e a forma termina quando essa vida acabar.</p>",
+      "effects": {
+        "Second Skin": {
+          "name": "Segunda Pele"
+        }
+      }
+    },
+    "Warden's Pall": {
+      "name": "Manto do Vigia",
+      "description": "<p>Um manto frio paira a duas quadras de você. Inimigos dentro perdem 2 de defesa; o manto mais forte vence. Só em combate, e ilumina você com um brilho violeta.</p>",
+      "effects": {
+        "Warden's Pall": {
+          "name": "Manto do Vigia"
+        }
+      }
     }
   }
 }

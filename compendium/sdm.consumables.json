@@ -259,6 +259,41 @@
     "Power Cube": {
       "name": "Cubo de Energia",
       "description": "<p>Reabastece qualquer máquina.</p>"
+    },
+    "Grave-Oil": {
+      "name": "Óleo de Túmulo",
+      "description": "<p>Um óleo negro que lembra os mortos. Passe numa arma: por uma hora ela causa +2 de dano.</p>",
+      "effects": {
+        "Grave-Oil": {
+          "name": "Óleo de Túmulo"
+        }
+      }
+    },
+    "Ward-Salt Paste": {
+      "name": "Pasta de Sal de Égide",
+      "description": "<p>Sal e cinza de santo num pote de barro. Esfregue na armadura: por seis horas o valor de armadura sobe 2. Não acumula consigo mesmo.</p>",
+      "effects": {
+        "Ward-Salt": {
+          "name": "Sal de Égide"
+        }
+      }
+    },
+    "Panacea Flush": {
+      "name": "Lavagem Panaceia",
+      "description": "<p>Uma lavagem amarga que expurga outros consumíveis e limpa veneno e náusea. Restaura 1d4 de vida; role na tabela de Motivo para a lembrança que traz de volta.</p>"
+    },
+    "Adrenal Spike": {
+      "name": "Espinho Adrenal",
+      "description": "<p>Uma agulha de gel adrenal. Crave em si: sofra 1d4 de dano, cure 1d4 e ganhe 1 dado de herói. Não é consumida.</p>"
+    },
+    "Halo of the Standing Saint": {
+      "name": "Auréola do Santo Erguido",
+      "description": "<p>Um gole de óleo luminoso. Uma auréola segue você enquanto durar: aliados dentro ganham +1 de defesa, e a auréola ilumina o caminho.</p>",
+      "effects": {
+        "Halo": {
+          "name": "Auréola"
+        }
+      }
     }
   }
 }

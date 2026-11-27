@@ -352,6 +352,44 @@
     "Wrench Hammer": {
       "name": "Martelo-Chave Inglesa",
       "description": "<p>Ferramenta da casta dos mantenedores para portas divinas e escotilhas sagradas. Hoje, uma insígnia do ofício sacerdotal.</p>"
+    },
+    "Gravitic Winch": {
+      "name": "Guincho Gravítico",
+      "description": "<p>Um arpão de guincho que puxa demais. Cada acerto gasta uma volta de tensão; quando a última se vai, ele escapa e derruba você. A tensão volta após três dos seus turnos, ou com um descanso.</p>",
+      "counters": {
+        "tension": "Tensão"
+      },
+      "triggers": {
+        "Spend a turn of tension": "Gasta uma volta de tensão",
+        "It slips: you are prone": "Escapa: você cai"
+      }
+    },
+    "Kindly Flame Projector": {
+      "name": "Projetor de Chama Bondosa",
+      "description": "<p>Um projetor veicular que ergue uma parede de fogo brando. Uma linha de uma quadra de largura por três rounds; quem estiver dentro salva (agilidade, difícil) ou sofre 1d6 e queima por dois rounds. Ilumina o alcance da parede.</p>"
+    },
+    "Chorus Bell Shotgun": {
+      "name": "Espingarda Sino-Coral",
+      "description": "<p>Uma espingarda de boca de sino. No ataque, a explosão espalha metade do dano da arma num cone pequeno a partir de você, atingindo só inimigos.</p>"
+    },
+    "Trench Sweeper": {
+      "name": "Varredor de Trincheira",
+      "description": "<p>Uma espingarda baixa que continua através do primeiro alvo. O espalhamento segue numa linha atrás do alvo, com o dano da arma, atingindo só inimigos.</p>"
+    },
+    "Sable Kite": {
+      "name": "Pipa Sombria",
+      "description": "<p>Uma pipa negra que caça sozinha. Animada, é uma criatura de sombra sem vínculo e luta com o dano da pipa.</p>"
+    },
+    "Cinder Brand": {
+      "name": "Ferro de Brasa",
+      "description": "<p>Um ferro que come as próprias cargas. Empodere-o (1 carga) para ×2 de dano e um passo de dado (até d8) por três rounds.</p>"
+    },
+    "Anvil of the Last Word": {
+      "name": "Bigorna da Última Palavra",
+      "description": "<p>Um martelo que guarda a força para um golpe. Empodere-o com uma rolagem de uso: o próximo ataque causa 2d6 em vez do dano normal; um 1 natural o desgasta.</p>",
+      "triggers": {
+        "A clumsy swing notches it": "Um golpe desajeitado o desgasta"
+      }
     }
   }
 }
