@@ -262,7 +262,7 @@
     },
     "Pulse Kite": {
       "name": "Pipa de Pulso",
-      "description": "<p>Uma pipa condutora que descarrega: salvaguarda difícil ou atordoado. Tem duas cargas; cada uso gasta uma, e elas voltam dois rounds depois da última.</p>",
+      "description": "<p>Uma pipa condutora que explode num círculo pequeno. Cada inimigo dentro faz uma salvaguarda difícil ou fica atordoado por 1 round. Duas cargas; elas voltam dois rounds após um uso.</p>",
       "counters": {
         "charge": "Carga"
       }
