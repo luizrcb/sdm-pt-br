@@ -1,6 +1,7 @@
 {
   "label": "Dispositivos",
   "folders": {
+    "Extra": "Extras",
     "Climbing & Mobility": "Escalada e Mobilidade",
     "Stealth & Disguise": "Furtividade e Disfarce",
     "Security & Infiltration": "Segurança e Infiltração",
@@ -298,6 +299,490 @@
     "Candle of the Quiet Hour": {
       "name": "Vela da Hora Quieta",
       "description": "<p>Uma vela que acende por uma hora quando usada, então se apaga e é gasta. Sua chama pequena basta para uma hora quieta.</p>"
+    },
+    "Acid Bulb": {
+      "name": "Bulbo Ácido",
+      "description": "<p>Um bulbo de barro com ácido verde, armado para quebrar sob uma bota. Coloque-o: quem entrar salva (Rapidez) ou sofre 1d6 e fica corroído por três rounds.</p>"
+    },
+    "Adrenal Node": {
+      "name": "Nódulo Adrenal",
+      "description": "<p>Uma cápsula do pânico de outra pessoa, ligada à espinha.</p>",
+      "effects": {
+        "Adrenal Node": {
+          "name": "Nódulo Adrenal"
+        }
+      }
+    },
+    "All-Seeing Eye": {
+      "name": "Olho que Tudo Vê",
+      "description": "<p>Um aglomerado de lentes que sempre olha para o que não está lá.</p>",
+      "effects": {
+        "All-Seeing Eye": {
+          "name": "Olho que Tudo Vê"
+        }
+      }
+    },
+    "Amber with a Dream": {
+      "name": "Âmbar com um Sonho",
+      "description": "<p>Uma conta de âmbar com uma luz lenta dentro. O sonho de alguém, ainda acontecendo.</p>"
+    },
+    "Ammolite Shard": {
+      "name": "Fragmento de Amolita",
+      "description": "<p>Uma concha arco-íris do período dos moluscos do vazio. Vale mais do que pesa.</p>"
+    },
+    "Bale of Pendle Silk": {
+      "name": "Fardo de Seda Pendle",
+      "description": "<p>Seda de aranha, limpa e forte. A aranha não está incluída.</p>"
+    },
+    "Bandolier": {
+      "name": "Cartucheira",
+      "description": "<p>Alças e bolsinhos; mantém três coisas pequenas onde a mão já sabe ir.</p>"
+    },
+    "Barbed Pit": {
+      "name": "Fosso de Farpas",
+      "description": "<p>Um fosso raso, e as farpas são o ponto. Coloque-o: quem entrar salva (Rapidez, fácil) ou sofre 1d6 e fica caído.</p>"
+    },
+    "Barrel of Corpsolene": {
+      "name": "Barril de Corpsoleno",
+      "description": "<p>Combustível padrão, cheiro padrão. O rótulo é uma prece.</p>"
+    },
+    "Belt Pouch": {
+      "name": "Bolsa de Cinto",
+      "description": "<p>Uma bolsa no cinto, para o que você quer ao alcance da mão e fora do bolso.</p>"
+    },
+    "Bone Weave": {
+      "name": "Trama Óssea",
+      "description": "<p>Seus ossos, escavados e preenchidos com uma treliça branca. Dói quando chove.</p>",
+      "effects": {
+        "Bone Weave": {
+          "name": "Trama Óssea"
+        }
+      }
+    },
+    "Bone Whistle": {
+      "name": "Apito de Osso",
+      "description": "<p>Um apito talhado do dedo de um servo. Sopre e o servo morto mais próximo responde, por três rounds.</p>"
+    },
+    "Bottle Ooze": {
+      "name": "Lodo de Garrafa",
+      "description": "<p>Um mascote que cabe no bolso e come o que você derrama.</p><p>@UUID[Compendium.sdm.creatures.Actor.X2PetAct06800000]{Lodo de Garrafa}</p>"
+    },
+    "Brass Bell": {
+      "name": "Sino de Latão",
+      "description": "<p>Um pequeno sino de latão com a língua rachada. Faz descer um querubim dos céus antigos, por pouco tempo.</p>"
+    },
+    "Calipers & Measuring Rods": {
+      "name": "Compassos e Varas de Medir",
+      "description": "<p>Mandíbulas de latão e uma régua dobrável. Um naturalista com isso briga por um milímetro por uma semana.</p>"
+    },
+    "Canvas Backpack": {
+      "name": "Mochila de Lona",
+      "description": "<p>Lona encerada e três correias. Leva o que um cavaleiro precisa e um pouco do que ele não precisa.</p>"
+    },
+    "Chameleon Drone": {
+      "name": "Drone Camaleão",
+      "description": "<p>Um besouro do tamanho de uma mão, criado para olhar. Vai onde você seria visto.</p>"
+    },
+    "Chitin Plating": {
+      "name": "Placas de Quitina",
+      "description": "<p>Placas crescidas enxertadas sobre as costelas. O cirurgião cantarolava enquanto as encaixava.</p>",
+      "effects": {
+        "Chitin Plating": {
+          "name": "Placas de Quitina"
+        }
+      }
+    },
+    "Coin Pouch": {
+      "name": "Bolsa de Moedas",
+      "description": "<p>Pequena, macia e sempre mais leve do que parece.</p>"
+    },
+    "Crate of Corpse-Starch": {
+      "name": "Caixote de Amido de Cadáver",
+      "description": "<p>Farinha cinzenta das tinas de renderização. Alimenta um acampamento por uma semana e ninguém pergunta.</p>"
+    },
+    "Creeping Rot": {
+      "name": "Podridão Rastejante",
+      "description": "<p>Anéis cinzentos florescem sob a pele e as juntas amolecem. Não dói. Isso é o pior.</p>",
+      "effects": {
+        "Creeping Rot": {
+          "name": "Podridão Rastejante"
+        }
+      }
+    },
+    "Cut Vidy Crystal": {
+      "name": "Cristal Vidy Lapidado",
+      "description": "<p>Um dedo de cristal azul que guarda a imagem parada de um cômodo.</p>"
+    },
+    "Deathsight Monocle": {
+      "name": "Monóculo da Morte",
+      "description": "<p>Uma lente polida do olho de um pós-mortal. Os mortos são mais fáceis de ver que os vivos.</p>",
+      "effects": {
+        "Deathsight Monocle": {
+          "name": "Monóculo da Morte"
+        }
+      }
+    },
+    "Dream Machine": {
+      "name": "Máquina de Sonhos",
+      "description": "<p>Um capacete de latão e uma manivela. Dá um sonho e cobra uma memória.</p>"
+    },
+    "Dream Worm": {
+      "name": "Verme do Sonho",
+      "description": "<p>Um fio de alguma coisa no sono. Você acorda com o gosto dele e um pensamento a menos.</p>",
+      "effects": {
+        "Dream Worm": {
+          "name": "Verme do Sonho"
+        }
+      }
+    },
+    "Ego Collar": {
+      "name": "Coleira do Ego",
+      "description": "<p>Um anel de ferro frio e silêncio. Segura o eu para dentro e o mundo um pouco mais longe.</p>",
+      "effects": {
+        "Ego Collar": {
+          "name": "Coleira do Ego"
+        }
+      }
+    },
+    "Ego Fluke": {
+      "name": "Parasita do Ego",
+      "description": "<p>Um pequeno passageiro na vontade. Não quer muito; quer ser quem decide.</p>",
+      "effects": {
+        "Ego Fluke": {
+          "name": "Parasita do Ego"
+        }
+      }
+    },
+    "Empathy Link": {
+      "name": "Elo Empático",
+      "description": "<p>Uma trança de nervo e fio usada sobre a clavícula. Quem está perto de você sente o mundo um pouco em conjunto.</p>",
+      "effects": {
+        "Empathy Link": {
+          "name": "Elo Empático"
+        }
+      }
+    },
+    "Far-Talker": {
+      "name": "Falante-Longe",
+      "description": "<p>Uma caixa falante com garganta de cristal. Leva sua voz a um dia de caminhada, se o tempo ajudar.</p>"
+    },
+    "Field Kitchen": {
+      "name": "Cozinha de Campo",
+      "description": "<p>Um fogareiro dobrável, três panelas e uma concha. Moral é uma refeição quente num lugar frio.</p>"
+    },
+    "Field Lab": {
+      "name": "Laboratório de Campo",
+      "description": "<p>Uma bancada dobrável, vidro, queimadores e um pote de bisturis. Cheira a formol e ambição.</p>"
+    },
+    "Field Shelter": {
+      "name": "Abrigo de Campo",
+      "description": "<p>Uma barraca com piso e buraco para fogareiro. Mantém a chuva fora e a noite a um braço de distância.</p>"
+    },
+    "Footlocker": {
+      "name": "Baú de Pé",
+      "description": "<p>Tábuas fortes, boa fechadura e uma memória ruim do dono anterior.</p>"
+    },
+    "Gilded Ancestor Mask": {
+      "name": "Máscara Dourada de Ancestral",
+      "description": "<p>Um rosto morto em folha de ouro. A família quer de volta; o comprador não pergunta por quê.</p>"
+    },
+    "Glass Fever": {
+      "name": "Febre de Vidro",
+      "description": "<p>O sangue corre com um pó fino e brilhante. Toda salvaguarda é um cara ou coroa que você vê acontecer dentro de si.</p>",
+      "effects": {
+        "Glass Fever": {
+          "name": "Febre de Vidro"
+        }
+      }
+    },
+    "Grave Itch": {
+      "name": "Coceira do Túmulo",
+      "description": "<p>Começa como coceira e vira um jeito de falar. As pessoas recuam sem saber por quê.</p>",
+      "effects": {
+        "Grave Itch": {
+          "name": "Coceira do Túmulo"
+        }
+      }
+    },
+    "Gravitic Snare": {
+      "name": "Armadilha Gravítica",
+      "description": "<p>Uma pequena placa gravítica fincada no chão; puxa tudo o que atravessa. Coloque-a: quem entrar salva (Resistência) ou sofre 1d4 e fica lento por três rounds.</p>"
+    },
+    "Hive Jar": {
+      "name": "Jarro de Enxame",
+      "description": "<p>Um jarro tampado de asas furiosas. Quebre-o e o enxame trabalha para você por dois rounds, se concordar.</p>"
+    },
+    "Hollow Lungs": {
+      "name": "Pulmões Ocos",
+      "description": "<p>Cada respiração precisa ser procurada. O corpo esquece de dar a próxima.</p>",
+      "effects": {
+        "Hollow Lungs": {
+          "name": "Pulmões Ocos"
+        }
+      }
+    },
+    "Homunculus": {
+      "name": "Homúnculo",
+      "description": "<p>Uma pessoinha pequena e leal, de fabricação sua. Faz perguntas.</p><p>@UUID[Compendium.sdm.creatures.Actor.X2PetAct06900000]{Homúnculo}</p>"
+    },
+    "Infrared Eye": {
+      "name": "Olho Infravermelho",
+      "description": "<p>Um olho trocado por uma esfera de vidro úmida que vê calor. Coisas frias parecem buracos.</p>",
+      "effects": {
+        "Infrared Eye": {
+          "name": "Olho Infravermelho"
+        }
+      }
+    },
+    "Ink Madness": {
+      "name": "Loucura de Tinta",
+      "description": "<p>Os nomes das coisas se soltam. A mente ainda os conhece; só não consegue dizer qual é qual.</p>",
+      "effects": {
+        "Ink Madness": {
+          "name": "Loucura de Tinta"
+        }
+      }
+    },
+    "Kennel Whistle": {
+      "name": "Apito de Canil",
+      "description": "<p>Um apito de cães que ainda significa algo para os cães. Chama dois cães dos ermos por três rounds.</p>"
+    },
+    "Latrine Kit": {
+      "name": "Kit de Latrina",
+      "description": "<p>Uma pá, um rolo de lona e um saco de cal. O equipamento menos glamouroso dos Vastlands.</p>"
+    },
+    "Long Ago Mine": {
+      "name": "Mina do Há Muito Tempo",
+      "description": "<p>Um punho de metal velho sob uma placa de pressão. Ainda lembra da sua guerra. Coloque-a: quem entrar salva (Rapidez) ou sofre 2d6 (metade se passar).</p>"
+    },
+    "Lumographer": {
+      "name": "Lumógrafo",
+      "description": "<p>Uma caixa preta que guarda a imagem do que estava à frente. O filme sempre acaba.</p>"
+    },
+    "Memory Cartridge": {
+      "name": "Cartucho de Memória",
+      "description": "<p>A tarde de alguém, prensada em cristal. Equipado, empresta a paciência de quem viveu a tarde.</p>",
+      "effects": {
+        "Memory Cartridge": {
+          "name": "Cartucho de Memória"
+        }
+      }
+    },
+    "Memory Spur": {
+      "name": "Esporão de Memória",
+      "description": "<p>Uma lasca de cristal na têmpora. Lembra o que você estava prestes a esquecer.</p>",
+      "effects": {
+        "Memory Spur": {
+          "name": "Esporão de Memória"
+        }
+      }
+    },
+    "Mesh Sack": {
+      "name": "Saco de Tela",
+      "description": "<p>Tela de arame trançada: tudo lá dentro visível, nada lá dentro seco.</p>"
+    },
+    "Mood Lamp": {
+      "name": "Lâmpada de Humor",
+      "description": "<p>Um globo de vidro com uma luz lenta dentro. Faz um cômodo concordar sobre um sentimento.</p>"
+    },
+    "Moon Pearl": {
+      "name": "Pérola da Lua",
+      "description": "<p>Uma pérola do tamanho de um olho, fria como um porão. Faz as lâmpadas se inclinarem para ela.</p>"
+    },
+    "Muscle Lattice": {
+      "name": "Malha Muscular",
+      "description": "<p>Fibra tecida por entre o músculo. Dá para se ouvir erguendo peso.</p>",
+      "effects": {
+        "Muscle Lattice": {
+          "name": "Malha Muscular"
+        }
+      }
+    },
+    "Needle Snare": {
+      "name": "Armadilha de Agulha",
+      "description": "<p>Um fio frouxo e uma mola; a agulha foi mergulhada em algo velho. Coloque-a: quem entrar salva (Rapidez) ou sofre 1d4 e fica envenenado por dois rounds.</p>"
+    },
+    "Noösphere Jack": {
+      "name": "Tomada Noosférica",
+      "description": "<p>Uma porta atrás da orelha, quente ao toque. Guarda um poder a mais do que sua cabeça foi feita para manter.</p>",
+      "effects": {
+        "Noösphere Jack": {
+          "name": "Tomada Noosférica"
+        }
+      }
+    },
+    "Noosphere Goggles": {
+      "name": "Óculos Noosféricos",
+      "description": "<p>Lentes grossas com uma película de prata. O mundo mostra as costuras e as coisas que vivem nelas.</p>",
+      "effects": {
+        "Noosphere Goggles": {
+          "name": "Óculos Noosféricos"
+        }
+      }
+    },
+    "Noosphere Terminal": {
+      "name": "Terminal Noosférico",
+      "description": "<p>Uma laje de vidro escuro que zumbe quando a noosfera está perto. Responde com a voz de um funcionário morto.</p>"
+    },
+    "Observation Blind": {
+      "name": "Abrigo de Observação",
+      "description": "<p>Lona e galhos cortados. De dentro, tudo parece um arbusto; de fora, nada parece.</p>"
+    },
+    "Pheromone Gland": {
+      "name": "Glândula de Feromônios",
+      "description": "<p>Uma glândula atrás do maxilar, afinada para acalmar e comandar. Cheira a pão quente e a medo antigo.</p>",
+      "effects": {
+        "Pheromone Gland": {
+          "name": "Glândula de Feromônios"
+        }
+      }
+    },
+    "Pre-Fall Fresco Panel": {
+      "name": "Painel de Afresco Pré-Queda",
+      "description": "<p>Uma laje de uma parede que um dia mostrou um jardim. A tinta ainda é viva onde a luz nunca chegou.</p>"
+    },
+    "Preservation Fluid": {
+      "name": "Fluido de Conservação",
+      "description": "<p>Um álcool amargo com nome de santo no rótulo. Mantém um espécime honesto por um ano.</p>"
+    },
+    "Propaganda Speaker": {
+      "name": "Alto-falante de Propaganda",
+      "description": "<p>Uma trombeta com uma voz gravada dentro. Diz a coisa certa no volume errado.</p>"
+    },
+    "Rust Blood": {
+      "name": "Sangue de Ferrugem",
+      "description": "<p>O sangue tem gosto de ferro e a pele descasca como tinta velha. As armas acham as costuras.</p>",
+      "effects": {
+        "Rust Blood": {
+          "name": "Sangue de Ferrugem"
+        }
+      }
+    },
+    "Saddlebags": {
+      "name": "Alforjes",
+      "description": "<p>Duas bolsas e um canga. A besta carrega elas, e você carrega a besta.</p>"
+    },
+    "Sample Cooler": {
+      "name": "Caixa Térmica de Amostras",
+      "description": "<p>Uma caixa fria com vedação lascada. Mantém um tecido fresco por uma semana.</p>"
+    },
+    "Scent Map": {
+      "name": "Mapa de Cheiros",
+      "description": "<p>Um mapa entintado com cheiros. Siga o terceiro cheiro à esquerda.</p>"
+    },
+    "Second Skin Graft": {
+      "name": "Enxerto de Segunda Pele",
+      "description": "<p>Um couro cultivado em cuba sob a sua pele. Move-se meio compasso atrasado.</p>",
+      "effects": {
+        "Second Skin": {
+          "name": "Segunda Pele"
+        }
+      }
+    },
+    "Signal Beacon": {
+      "name": "Farol de Sinal",
+      "description": "<p>Um tubo curto de latão. Acenda e uma luz sobe por um minuto; todos que importam veem.</p>"
+    },
+    "Signal Mast": {
+      "name": "Mastro de Sinal",
+      "description": "<p>Um mastro, um espelho e uma bandeira. Visível a um dia de caminhada, se o sol concordar.</p>"
+    },
+    "Singing Glass Bowl": {
+      "name": "Tigela de Vidro Cantante",
+      "description": "<p>Uma tigela que zumbe quando a noosfera está perto. Nunca errou.</p>"
+    },
+    "Sketchbook & Pigments": {
+      "name": "Caderno de Esboços e Pigmentos",
+      "description": "<p>Papel que bebe tinta e seis potinhos de cor. O bestiário começa aqui.</p>"
+    },
+    "Specimen Cage": {
+      "name": "Gaiola de Espécimes",
+      "description": "<p>Arame e uma tampa articulada. O que estiver dentro tem opiniões sobre estar dentro.</p>"
+    },
+    "Specimen Jar": {
+      "name": "Jarra de Espécime",
+      "description": "<p>Vidro, cera e uma tira de etiqueta. Guarda uma criatura pequena ou um pedaço dela.</p>"
+    },
+    "Spine Port": {
+      "name": "Porto Espinhal",
+      "description": "<p>Um encaixe na nuca para uma arma que você ainda não achou. Até lá, firma o braço.</p>",
+      "effects": {
+        "Spine Port": {
+          "name": "Porto Espinhal"
+        }
+      }
+    },
+    "Spore Vent": {
+      "name": "Respiro de Esporos",
+      "description": "<p>Um respiradouro de poeira laranja tapado com barro. Pise, e ele respira. Coloque-o: quem entrar salva (Resistência) ou fica nauseado por três rounds.</p>"
+    },
+    "Sump Cat": {
+      "name": "Gato de Esgoto",
+      "description": "<p>Um companheiro em forma de gato, com péssimo humor e bom faro.</p><p>@UUID[Compendium.sdm.creatures.Actor.X2PetAct06700000]{Gato de Esgoto}</p>"
+    },
+    "Survey Kit": {
+      "name": "Kit de Levantamento",
+      "description": "<p>Giz, estacas, uma linha e uma régua de latão. Torna um lugar conhecível, canto por canto.</p>"
+    },
+    "Surveyor's Satchel": {
+      "name": "Bolsa de Topógrafo",
+      "description": "<p>Achatada, de lados rígidos, com alça comprida o bastante para sair da frente da bússola.</p>"
+    },
+    "Synesthesia Hood": {
+      "name": "Capuz Sinestésico",
+      "description": "<p>Um capuz de nervo tecido. Som vira cor; mentira vira gosto.</p>",
+      "effects": {
+        "Synesthesia Hood": {
+          "name": "Capuz Sinestésico"
+        }
+      }
+    },
+    "Tagging Darts": {
+      "name": "Dardos de Marcação",
+      "description": "<p>Um punhado de dardos brilhantes, cada um com uma etiqueta numerada. A criatura fica com a etiqueta; você com o número.</p>"
+    },
+    "Toolbench": {
+      "name": "Bancada de Ferramentas",
+      "description": "<p>Uma bancada que dobra em caixa, com um torno que nunca assenta direito.</p>"
+    },
+    "Tremor Ear": {
+      "name": "Ouvido de Tremor",
+      "description": "<p>Um copo de osso encostado ao chão. Tudo que anda faz uma forma.</p>",
+      "effects": {
+        "Tremor Ear": {
+          "name": "Ouvido de Tremor"
+        }
+      }
+    },
+    "Truth Lens": {
+      "name": "Lente da Verdade",
+      "description": "<p>Lê os pequenos músculos em volta da boca. Você ainda tem que decidir o que é verdade.</p>",
+      "effects": {
+        "Truth Lens": {
+          "name": "Lente da Verdade"
+        }
+      }
+    },
+    "Vidy Orb": {
+      "name": "Orbe Vidy",
+      "description": "<p>Uma esfera do tamanho de uma palma que mostra o que outra orbe vidy aponta. O sinal é local, e o local é estranho.</p>"
+    },
+    "Void Bloom": {
+      "name": "Flor do Vazio",
+      "description": "<p>Um escuro oco sob o esterno, florescendo para fora. O calor entra e não volta.</p>",
+      "effects": {
+        "Void Bloom": {
+          "name": "Flor do Vazio"
+        }
+      }
+    },
+    "Watch Post": {
+      "name": "Posto de Vigia",
+      "description": "<p>Um banco dobrável, um mastro alto e uma boa lâmpada. Alguém fica acordado para os outros dormirem.</p>"
+    },
+    "Wiretap Kit": {
+      "name": "Kit de Escuta",
+      "description": "<p>Fio fino, um copo de escuta e um pouco de cera. Para ouvir o que contaram a uma parede.</p>"
     }
   }
 }

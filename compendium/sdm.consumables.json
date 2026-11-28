@@ -1,6 +1,7 @@
 {
   "label": "Consumíveis",
   "folders": {
+    "Extra": "Extras",
     "Foods": "Alimentos",
     "Drinks": "Bebidas",
     "Medicines": "Medicamentos",
@@ -284,7 +285,7 @@
     },
     "Adrenal Spike": {
       "name": "Espinho Adrenal",
-      "description": "<p>Uma agulha de gel adrenal. Crave em si: sofra 1d4 de dano, cure 1d4 e ganhe 1 dado de herói. Não é consumida.</p>"
+      "description": "<p>Uma agulha de gel adrenal. Crave em si: sofra 1d4 de dano, cure 1d4 e ganhe 1 dado de herói.</p>"
     },
     "Halo of the Standing Saint": {
       "name": "Auréola do Santo Erguido",
@@ -294,6 +295,38 @@
           "name": "Auréola"
         }
       }
+    },
+    "Black Lotus Extract": {
+      "name": "Extrato de Lótus Negra",
+      "description": "<p>Um xarope negro com gosto de tia gentil. Mire uma criatura: ela deve salvar (Aura, difícil) ou dormir por uma hora.</p>"
+    },
+    "Dream Capsule": {
+      "name": "Cápsula de Sonho",
+      "description": "<p>Engula e durma por uma hora. Acorda descansado e um pouco menos certo do próprio nome.</p>"
+    },
+    "Glassbite": {
+      "name": "Mordida de Vidro",
+      "description": "<p>Vidro moído e algo pior. Mire uma criatura: ela sofre 1d4 e salva (Resistência, fácil) ou fica envenenada por dez minutos.</p>"
+    },
+    "Grave Dust": {
+      "name": "Poeira de Túmulo",
+      "description": "<p>Varrição da mortalha de um pós-mortal. Coloque a nuvem pequena: quem estiver dentro salva (Resistência, fácil) ou fica nauseado por uma hora.</p>"
+    },
+    "Hallucination Projector": {
+      "name": "Projetor de Alucinações",
+      "description": "<p>Um projetor de mão carregado com a tarde ruim de outra pessoa. Coloque a nuvem pequena: quem estiver dentro salva (Aura) ou fica confuso por um round.</p>"
+    },
+    "Rustlung Spores": {
+      "name": "Esporos de Pulmão-Ferrugem",
+      "description": "<p>Uma baforada de esporos laranja de uma vagem rachada. Coloque a nuvem pequena: quem estiver dentro salva (Resistência) ou fica nauseado por uma hora.</p>"
+    },
+    "Sump Adder Venom": {
+      "name": "Veneno de Víbora de Esgoto",
+      "description": "<p>Extraído de uma víbora que vive nos canos do esgoto. Mire uma criatura: ela sofre 1d4 e deve salvar (Resistência) ou fica envenenada por uma hora.</p>"
+    },
+    "Viridian Creep": {
+      "name": "Rastejo Viridiano",
+      "description": "<p>Uma seiva verde e rastejante que entra no sangue e fica. Mire uma criatura: ela salva (Resistência, difícil) ou fica envenenada até ser curada.</p>"
     }
   }
 }

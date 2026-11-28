@@ -1,6 +1,7 @@
 {
   "label": "Armas",
   "folders": {
+    "Extra": "Extras",
     "Unarmed Attack": "Ataque Desarmado",
     "Traditional Melee Weapons": "Armas Corpo a Corpo Tradicionais",
     "Long Ago Melee Weapons": "Armas Corpo a Corpo do Há Muito Tempo",
@@ -355,11 +356,12 @@
     },
     "Gravitic Winch": {
       "name": "Guincho Gravítico",
-      "description": "<p>Um arpão de guincho que puxa demais. Cada acerto gasta uma volta de tensão; quando a última se vai, ele escapa e derruba você. A tensão volta após três dos seus turnos, ou com um descanso.</p>",
+      "description": "<p>Um arpão de guincho que puxa demais. Cada acerto arrasta o alvo para perto (lento por um round) e gasta uma volta de tensão; quando a última se vai, ele escapa e derruba você. A tensão volta após três dos seus turnos, ou com um descanso.</p>",
       "counters": {
         "tension": "Tensão"
       },
       "triggers": {
+        "The harpoon drags it in: slowed for a round": "O arpão o arrasta para perto: lento por um round",
         "Spend a turn of tension": "Gasta uma volta de tensão",
         "It slips: you are prone": "Escapa: você cai"
       }
@@ -382,7 +384,7 @@
     },
     "Cinder Brand": {
       "name": "Ferro de Brasa",
-      "description": "<p>Um ferro que come as próprias cargas. Empodere-o (1 carga) para ×2 de dano e um passo de dado (até d8) por três rounds.</p>"
+      "description": "<p>Um ferro que come as próprias cargas. Empodere-o (1 carga) para ×2 de dano e um passo de dado (até d10) por três rounds.</p>"
     },
     "Anvil of the Last Word": {
       "name": "Bigorna da Última Palavra",
@@ -390,6 +392,38 @@
       "triggers": {
         "A clumsy swing notches it": "Um golpe desajeitado o desgasta"
       }
+    },
+    "Capture Net": {
+      "name": "Rede de Captura",
+      "description": "<p>Uma rede lastreada num cabo enrolado. Jogue em algo que você queira vivo.</p>"
+    },
+    "Flash Bang": {
+      "name": "Granada de Clarão",
+      "description": "<p>Um casco de barro com pó branco e um pavio muito curto. Atinge cegando; todos por perto veem a pós-imagem por um tempo.</p>"
+    },
+    "Frag Grenade": {
+      "name": "Granada de Fragmentação",
+      "description": "<p>Um punho de invólucro velho recheado de ódio novo. Coloque a área pequena; quem estiver dentro salva (Rapidez) ou sofre 2d6 (metade se passar).</p>"
+    },
+    "Long Look Rifle": {
+      "name": "Rifle do Olhar Longo",
+      "description": "<p>Um rifle longo e paciente, com luneta cheia de poeira. Alcança o mapa inteiro e uma decisão ruim.</p>"
+    },
+    "Prayer Sniper": {
+      "name": "Atirador de Preces",
+      "description": "<p>Sussurra o alcance e o nome do alvo. Você só precisa concordar.</p>"
+    },
+    "Scrap Mortar": {
+      "name": "Morteiro de Sucata",
+      "description": "<p>Um tubo curto num suporte giratório. Jogue algo dentro, aponte para o horizonte e torça para ser o horizonte certo.</p>"
+    },
+    "Siege Cricket": {
+      "name": "Grilo de Cerco",
+      "description": "<p>Um aríete de mola montado em veículo que arremessa um punho de sucata. Chama-se grilo pelo som que faz antes de parar.</p>"
+    },
+    "Sleep Gas": {
+      "name": "Gás do Sono",
+      "description": "<p>Uma garrafa verde com a Hora de Dormir de outra pessoa. Atinge e põe o alvo para dormir (salvaguarda).</p>"
     }
   }
 }

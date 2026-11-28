@@ -1,5 +1,6 @@
 {
   "label": "Criaturas",
+  "folders": {"Extra": "Extras"},
   "mapping": {
     "items": {"path": "items", "converter": "itemCollection"},
     "biography": "system.biography",
@@ -1169,6 +1170,370 @@
               "description": "<p>Ligue enquanto estiver ao lado de um aliado.</p>"
             }
           }
+        }
+      }
+    },
+    "Ash Cultist": {
+      "name": "Cultista das Cinzas",
+      "biography": "Um peregrino dos jardins queimados, certo de que o mundo acaba com educação. Carrega um ferro de marcar e uma lista de nomes.",
+      "tokenName": "Cultista das Cinzas",
+      "items": {
+        "Fanatic": {
+          "name": "Fanático",
+          "description": "Moral 12 enquanto seu ferro ainda queima."
+        },
+        "Smoldering Blood": {
+          "name": "Sangue Fumegante",
+          "description": "Ao ser atingido, seu sangue queima: atacantes adjacentes sofrem 1 de dano."
+        }
+      }
+    },
+    "Bloating Scum": {
+      "name": "Lodo Inchado",
+      "biography": "Um tapete verde de espuma digestiva que rasteja em direção ao calor. Deixa ossos limpos e um cheiro ruim.",
+      "tokenName": "Lodo Inchado",
+      "items": {
+        "Amorphous": {
+          "name": "Amorfo",
+          "description": "Passa por qualquer fresta; não pode ser derrubado nem agarrado."
+        },
+        "Corrosive": {
+          "name": "Corrosivo",
+          "description": "Seu toque corrói armaduras e armas (salvaguarda ou um desgaste)."
+        }
+      }
+    },
+    "Bone Servitor": {
+      "name": "Servidor de Ossos",
+      "biography": "Um servo fabricado que nunca deixou de ser educado. Este espera uma ordem há seiscentos anos e aceitará a sua.",
+      "tokenName": "Servidor de Ossos",
+      "items": {
+        "Undying Orders": {
+          "name": "Ordens Imortais",
+          "description": "Não sente dor nem medo."
+        },
+        "Bone Plating": {
+          "name": "Blindagem Óssea",
+          "description": "+1 de defesa; não pode ser desarmado, só quebrado."
+        }
+      }
+    },
+    "Bottle Ooze": {
+      "name": "Lodo de Garrafa",
+      "biography": "Um lodo do tamanho de uma mão numa garrafa tampada. Aperta-se contra o vidro quando ouve sua voz.",
+      "tokenName": "Lodo de Garrafa"
+    },
+    "Brass Cherub": {
+      "name": "Querubim de Latão",
+      "biography": "Um pequeno juiz alado dos céus antigos, ainda emitindo sentenças. Sua misericórdia é uma morte muito rápida.",
+      "tokenName": "Querubim de Latão",
+      "items": {
+        "Wings": {
+          "name": "Asas",
+          "description": "Voa; fora do alcance de quem não voa."
+        },
+        "Judgment": {
+          "name": "Julgamento",
+          "description": "Profere um veredito sobre uma criatura (salvaguarda de Aura ou amedrontada pela cena)."
+        }
+      }
+    },
+    "Chitin Vole": {
+      "name": "Arganaz de Quitina",
+      "biography": "Um arganaz do tamanho de um cão, numa carapaça de quitina cultivada. Escava por ruínas e come o isolamento.",
+      "tokenName": "Arganaz de Quitina",
+      "items": {
+        "Armored Shell": {
+          "name": "Casco Blindado",
+          "description": "+2 de defesa; uma arma comum precisa de um bom golpe para morder."
+        },
+        "Burrow": {
+          "name": "Escavar",
+          "description": "Move-se sob escombros e solo; emerge em qualquer ponto ao alcance curto."
+        }
+      }
+    },
+    "Cormorous Skinbird": {
+      "name": "Ave de Pele Cormórea",
+      "biography": "Uma ave pesada, de pele oleosa, que nidifica em penhascos e tem gosto de combustível. Suas glândulas valem mais que a ave.",
+      "tokenName": "Ave de Pele Cormórea",
+      "items": {
+        "Flight": {
+          "name": "Voo",
+          "description": "Fora do alcance de quem não voa."
+        },
+        "Oil Glands": {
+          "name": "Glândulas de Óleo",
+          "description": "Colhidas, valem bom óleo de lamparina (€30); um acerto de fogo a incendeia."
+        }
+      }
+    },
+    "Dragon of Soil": {
+      "name": "Dragão do Solo",
+      "biography": "O dragão sobre o qual o Jardim foi construído, ou o contrário. Dorme sob um campo; o campo vai bem.",
+      "tokenName": "Dragão do Solo",
+      "items": {
+        "Breath of Soil": {
+          "name": "Sopro de Solo",
+          "description": "Cone: 2d6 e agarrado por dois rounds (salvaguarda de Rapidez reduz à metade)."
+        },
+        "Burrow": {
+          "name": "Escavar",
+          "description": "Move-se sob solo e terreno quebrado; emerge em qualquer ponto ao alcance curto."
+        },
+        "Ancient": {
+          "name": "Ancião",
+          "description": "Não sente medo; efeitos que o encantem ou comandem escorregam."
+        }
+      }
+    },
+    "Dreaming Cycad": {
+      "name": "Cícade Sonhadora",
+      "biography": "Uma cícade crescida em volta de um nó noosférico morto. Sonha em clima elétrico lento, e quem dorme perto sonha com ela.",
+      "tokenName": "Cícade Sonhadora",
+      "items": {
+        "Rooted": {
+          "name": "Enraizada",
+          "description": "Não pode ser movida; age pelas raízes e pelos sonhos."
+        },
+        "Dreaming": {
+          "name": "Sonho",
+          "description": "Criaturas dormindo perto salvam Aura ou compartilham seu sonho (o Mediador decide o que veem)."
+        }
+      }
+    },
+    "Homunculus": {
+      "name": "Homúnculo",
+      "biography": "Uma pessoinha cultivada num jarro, com um rosto emprestado. É leal, e está aprendendo.",
+      "tokenName": "Homúnculo"
+    },
+    "Junk Baron": {
+      "name": "Barão do Ferro-Velho",
+      "biography": "Um príncipe mercador dos pátios de salvamento, guardado pelo que vende. Sorri como uma fatura.",
+      "tokenName": "Barão do Ferro-Velho",
+      "items": {
+        "Bodyguard": {
+          "name": "Guarda-Costas",
+          "description": "Um ataque contra ele a cada round pode ser recebido por um guarda (o guarda está ao alcance)."
+        },
+        "Appraise": {
+          "name": "Avaliar",
+          "description": "Sabe quanto você pode pagar, e quanto seu equipamento vale para ele."
+        }
+      }
+    },
+    "Landcoral Sentinel": {
+      "name": "Sentinela de Coral",
+      "biography": "Um soldado da linha de coral, enraizado onde foi plantado. Não é rendido há um século e é muito rigoroso quanto a isso.",
+      "tokenName": "Sentinela de Coral",
+      "items": {
+        "Rooted": {
+          "name": "Enraizado",
+          "description": "Não pode ser movido, empurrado nem derrubado."
+        },
+        "Spike Volley": {
+          "name": "Salva de Espinhos",
+          "description": "A cada dois rounds: 1d6 para todos à frente, no alcance curto (salvaguarda de Rapidez reduz à metade)."
+        }
+      }
+    },
+    "Long Ago Automaton": {
+      "name": "Autômato do Há Muito Tempo",
+      "biography": "Uma máquina de guerra que sobreviveu à sua guerra, ao seu país e à sua língua. Ainda segue a última ordem: manter este terreno.",
+      "tokenName": "Autômato do Há Muito Tempo",
+      "items": {
+        "Armored": {
+          "name": "Blindado",
+          "description": "Defesa 16 contra armas comuns; não sente dor nem medo."
+        },
+        "Self-Repair": {
+          "name": "Autorreparo",
+          "description": "Recupera 1d6 de vida no início de cada um dos seus turnos."
+        }
+      }
+    },
+    "Mirror Stalker": {
+      "name": "Espreitador-Espelho",
+      "biography": "Um caçador que veste seu rosto mal. Pratica em poças.",
+      "tokenName": "Espreitador-Espelho",
+      "items": {
+        "Mimic": {
+          "name": "Mímica",
+          "description": "Usa um rosto e uma voz copiados; só um detalhe o entrega (salvaguarda de Aura para notar)."
+        },
+        "Mirror Step": {
+          "name": "Passo de Espelho",
+          "description": "Uma vez por cena, atravessa um reflexo até outro à vista."
+        }
+      }
+    },
+    "Pendle Spider": {
+      "name": "Aranha Pendle",
+      "biography": "Uma aranha pálida que pende de fios antigos e fia seda que vale uma fortuna. É paciente, e a seda é o motivo.",
+      "tokenName": "Aranha Pendle",
+      "items": {
+        "Pendle Silk": {
+          "name": "Seda Pendle",
+          "description": "Um acerto: salvaguarda de Rapidez ou fica agarrado na seda por dois rounds."
+        },
+        "Wall Walker": {
+          "name": "Andarilha de Paredes",
+          "description": "Anda em paredes e tetos; não pode ser derrubada."
+        }
+      }
+    },
+    "Phylake Warden": {
+      "name": "Guardião do Phylake",
+      "biography": "Quem assina os pedágios e as mortes. Nunca ergueu um portão pessoalmente.",
+      "tokenName": "Guardião do Phylake",
+      "items": {
+        "Aura of Authority": {
+          "name": "Aura de Autoridade",
+          "description": "Aliados perto dele ganham +1 de defesa."
+        },
+        "Warden's Arms": {
+          "name": "Armas do Guardião",
+          "description": "Dois ataques por round: uma lâmina e uma palavra."
+        }
+      }
+    },
+    "Pig Bat": {
+      "name": "Morcego-Porco",
+      "biography": "Um porco gordo e voador com asas de morcego e apetite de mercador. Empoleira-se nos beirais de arcologias mortas.",
+      "tokenName": "Morcego-Porco",
+      "items": {
+        "Flight": {
+          "name": "Voo",
+          "description": "Fora do alcance de quem não voa; pode carregar uma criatura pequena."
+        },
+        "Fat Reserve": {
+          "name": "Reserva de Gordura",
+          "description": "Recupera 1d6 de vida no início de cada um dos seus turnos depois de comer."
+        }
+      }
+    },
+    "Ramiferous Hexaraffe": {
+      "name": "Hexarrafa Ramífera",
+      "biography": "Um pastador de seis pescoços, blindado em placas dérmicas, que atravessa o mato como uma cerca andante. Não é agressiva; é apenas grande.",
+      "tokenName": "Hexarrafa Ramífera",
+      "items": {
+        "Long Reach": {
+          "name": "Alcance Longo",
+          "description": "Seus pescoços alcançam o curto; ataca por cima de uma cerca ou de uma fila de aliados."
+        },
+        "Trample": {
+          "name": "Atropelar",
+          "description": "Passa por criaturas menores: 1d8 e caído (salvaguarda de Rapidez evita)."
+        }
+      }
+    },
+    "Regolith Bandit": {
+      "name": "Bandido do Regolito",
+      "biography": "Um empreendedor de estrada com uma besta e um mapa ruim. Rouba o que as caravanas deixam cair; foge do que derruba caravanas.",
+      "tokenName": "Bandido do Regolito",
+      "items": {
+        "Ambusher": {
+          "name": "Emboscador",
+          "description": "Vantagem no primeiro ataque escondido; sempre sabe a saída."
+        },
+        "Desperate": {
+          "name": "Desesperado",
+          "description": "Luta até o fim só encurralado ou devendo dinheiro."
+        }
+      }
+    },
+    "Rust Wraith": {
+      "name": "Espectro de Ferrugem",
+      "biography": "O que a ferrugem lembra da pessoa que comeu. Quer o resto do traje.",
+      "tokenName": "Espectro de Ferrugem",
+      "items": {
+        "Incorporeal": {
+          "name": "Incorpóreo",
+          "description": "Armas causam metade do dano; atravessa metal."
+        },
+        "Rust": {
+          "name": "Ferrugem",
+          "description": "Um acerto corrói a armadura (salvaguarda ou o valor da armadura −1 até reparar)."
+        }
+      }
+    },
+    "Soil Ant Swarm": {
+      "name": "Enxame de Formigas do Solo",
+      "biography": "Um tapete de formigas do tamanho do polegar que cultiva o solo por onde passa. Não persegue; chega.",
+      "tokenName": "Enxame de Formigas do Solo",
+      "items": {
+        "Swarm": {
+          "name": "Enxame",
+          "description": "Armas causam metade do dano; condições de alvo único não fazem nada."
+        },
+        "Acidic Mandibles": {
+          "name": "Mandíbulas Ácidas",
+          "description": "Um acerto corrói armadura ou arma (salvaguarda ou um desgaste)."
+        }
+      }
+    },
+    "Soil Drake": {
+      "name": "Draco do Solo",
+      "biography": "Um dragão jovem do solo, todo apetite e tocas. Faz charadas só para se ouvir falar.",
+      "tokenName": "Draco do Solo",
+      "items": {
+        "Burrow": {
+          "name": "Escavar",
+          "description": "Move-se sob solo e terreno quebrado; emerge em qualquer ponto ao alcance curto."
+        },
+        "Soil Breath": {
+          "name": "Sopro de Solo",
+          "description": "Cone: 2d6 e agarrado por um round (salvaguarda de Rapidez reduz à metade e evita)."
+        }
+      }
+    },
+    "Substrate Demon": {
+      "name": "Demônio do Substrato",
+      "biography": "Uma coisa de baixo do substrato, vestindo um corpo que achou. Gostaria do seu; vai pedir com educação primeiro.",
+      "tokenName": "Demônio do Substrato",
+      "items": {
+        "Possession": {
+          "name": "Possessão",
+          "description": "Uma criatura que ele toca deve salvar Aura ou ser montada (o Mediador interpreta quem monta)."
+        },
+        "Fear Aura": {
+          "name": "Aura de Medo",
+          "description": "Criaturas perto dele salvam Aura ou ficam amedrontadas."
+        }
+      }
+    },
+    "Sump Cat": {
+      "name": "Gato de Esgoto",
+      "biography": "Um gato com juntas demais e nenhuma cor fixa. Come o que acha e julga o que não come.",
+      "tokenName": "Gato de Esgoto"
+    },
+    "Vintner Knight": {
+      "name": "Cavaleiro Vinhateiro",
+      "biography": "Um cavaleiro das adegas vermelhas, morto-vivo e impecável. Cobra sangue como dízimo e elogios como pagamento.",
+      "tokenName": "Cavaleiro Vinhateiro",
+      "items": {
+        "Bloodthirst": {
+          "name": "Sede de Sangue",
+          "description": "Recupera 1d6 quando derruba uma criatura."
+        },
+        "Undead": {
+          "name": "Morto-Vivo",
+          "description": "Não precisa respirar nem comer; não tem vida a perder além da própria não-vida."
+        }
+      }
+    },
+    "Waste Hound": {
+      "name": "Cão dos Ermos",
+      "biography": "Um cão que perdeu o pelo e manteve os dentes. Andam em três e lembram cada mão que um dia os alimentou.",
+      "tokenName": "Cão dos Ermos",
+      "items": {
+        "Pack Hunter": {
+          "name": "Caçador de Matilha",
+          "description": "Vantagem nos ataques enquanto outro cão estiver perto do alvo."
+        },
+        "Carrion Nose": {
+          "name": "Faro de Carniça",
+          "description": "Cheira os mortos e os moribundos; rastreia sangue por um dia sem rolagem."
         }
       }
     }
