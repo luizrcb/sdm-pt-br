@@ -1129,7 +1129,7 @@
     },
     "Molt of the Second Skin": {
       "name": "Muda da Segunda Pele",
-      "description": "<p>Liberte-se da própria pele e saia como algo com garras. Assuma a forma Segunda Pele: força e agilidade 2 + grau (3, 4, 5), garras com +grau de dano e 1d6 + grau de vida temporária. Seu equipamento fica de lado, e a forma termina quando essa vida acabar.</p>",
+      "description": "<p>Liberte-se da própria pele e saia como algo com garras. Assuma a forma Segunda Pele: força e rapidez 2 + grau (3, 4, 5), garras com +grau de dano e 1d6 + grau de vida temporária. Seu equipamento fica de lado, e a forma termina quando essa vida acabar.</p>",
       "effects": {
         "Second Skin": {
           "name": "Segunda Pele"

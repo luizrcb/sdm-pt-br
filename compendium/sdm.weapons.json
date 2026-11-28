@@ -368,7 +368,7 @@
     },
     "Kindly Flame Projector": {
       "name": "Projetor de Chama Bondosa",
-      "description": "<p>Um projetor veicular que ergue uma parede de fogo brando. Uma linha de uma quadra de largura por três rounds; quem estiver dentro salva (agilidade, difícil) ou sofre 1d6 e queima por dois rounds. Ilumina o alcance da parede.</p>"
+      "description": "<p>Um projetor veicular que ergue uma parede de fogo brando. Uma linha de uma quadra de largura por três rounds; quem estiver dentro salva (rapidez, difícil) ou sofre 1d6 e queima por dois rounds. Ilumina o alcance da parede.</p>"
     },
     "Chorus Bell Shotgun": {
       "name": "Espingarda Sino-Coral",
