@@ -302,7 +302,7 @@
     },
     "Acid Bulb": {
       "name": "Bulbo Ácido",
-      "description": "<p>Um bulbo de barro com ácido verde, armado para quebrar sob uma bota. Coloque-o: quem entrar salva (Rapidez) ou sofre 1d6 e fica corroído por três rounds.</p>"
+      "description": "<p>Um bulbo de barro com ácido verde, armado para quebrar sob uma bota. Coloque-o: quem entrar faz uma salvaguarda de Rapidez ou sofre 1d6 e fica corroído por três rounds.</p>"
     },
     "Adrenal Node": {
       "name": "Nódulo Adrenal",
@@ -340,7 +340,7 @@
     },
     "Barbed Pit": {
       "name": "Fosso de Farpas",
-      "description": "<p>Um fosso raso, e as farpas são o ponto. Coloque-o: quem entrar salva (Rapidez, fácil) ou sofre 1d6 e fica caído.</p>"
+      "description": "<p>Um fosso raso, e as farpas são o ponto. Coloque-o: quem entrar faz uma salvaguarda de Rapidez (fácil) ou sofre 1d6 e fica caído.</p>"
     },
     "Barrel of Corpsolene": {
       "name": "Barril de Corpsoleno",
@@ -506,7 +506,7 @@
     },
     "Gravitic Snare": {
       "name": "Armadilha Gravítica",
-      "description": "<p>Uma pequena placa gravítica fincada no chão; puxa tudo o que atravessa. Coloque-a: quem entrar salva (Resistência) ou sofre 1d4 e fica lento por três rounds.</p>"
+      "description": "<p>Uma pequena placa gravítica fincada no chão; puxa tudo o que atravessa. Coloque-a: quem entrar faz uma salvaguarda de Resistência ou sofre 1d4 e fica lento por três rounds.</p>"
     },
     "Hive Jar": {
       "name": "Jarro de Enxame",
@@ -553,7 +553,7 @@
     },
     "Long Ago Mine": {
       "name": "Mina do Há Muito Tempo",
-      "description": "<p>Um punho de metal velho sob uma placa de pressão. Ainda lembra da sua guerra. Coloque-a: quem entrar salva (Rapidez) ou sofre 2d6 (metade se passar).</p>"
+      "description": "<p>Um punho de metal velho sob uma placa de pressão. Ainda lembra da sua guerra. Coloque-a: quem entrar faz uma salvaguarda de Rapidez ou sofre 2d6 (metade se passar).</p>"
     },
     "Lumographer": {
       "name": "Lumógrafo",
@@ -600,7 +600,7 @@
     },
     "Needle Snare": {
       "name": "Armadilha de Agulha",
-      "description": "<p>Um fio frouxo e uma mola; a agulha foi mergulhada em algo velho. Coloque-a: quem entrar salva (Rapidez) ou sofre 1d4 e fica envenenado por dois rounds.</p>"
+      "description": "<p>Um fio frouxo e uma mola; a agulha foi mergulhada em algo velho. Coloque-a: quem entrar faz uma salvaguarda de Rapidez ou sofre 1d4 e fica envenenado por dois rounds.</p>"
     },
     "Noösphere Jack": {
       "name": "Tomada Noosférica",
@@ -714,7 +714,7 @@
     },
     "Spore Vent": {
       "name": "Respiro de Esporos",
-      "description": "<p>Um respiradouro de poeira laranja tapado com barro. Pise, e ele respira. Coloque-o: quem entrar salva (Resistência) ou fica nauseado por três rounds.</p>"
+      "description": "<p>Um respiradouro de poeira laranja tapado com barro. Pise, e ele respira. Coloque-o: quem entrar faz uma salvaguarda de Resistência ou fica nauseado por três rounds.</p>"
     },
     "Sump Cat": {
       "name": "Gato de Esgoto",

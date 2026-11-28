@@ -620,7 +620,7 @@
     },
     "Sunset Engine": {
       "name": "Motor do Ocaso",
-      "description": "<p><em>Um pequeno sol em cone.</em> Inimigos salvam (rapidez, difícil) ou sofrem 3d6; um sucesso reduz pela metade. Dura um round e brilha; sobrecarregado, o cone fica médio e alcança 7 unidades.</p>",
+      "description": "<p><em>Um pequeno sol em cone.</em> Inimigos fazem uma salvaguarda de Rapidez (difícil) ou sofrem 3d6; um sucesso reduz pela metade. Dura um round e brilha; sobrecarregado, o cone fica médio e alcança 7 unidades.</p>",
       "range": "médio",
       "target": "um cone",
       "duration": "1 rodada",

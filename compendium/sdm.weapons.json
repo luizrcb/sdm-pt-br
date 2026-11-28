@@ -368,7 +368,7 @@
     },
     "Kindly Flame Projector": {
       "name": "Projetor de Chama Bondosa",
-      "description": "<p>Um projetor veicular que ergue uma parede de fogo brando. Uma linha de uma quadra de largura por três rounds; quem estiver dentro salva (rapidez, difícil) ou sofre 1d6 e queima por dois rounds. Ilumina o alcance da parede.</p>"
+      "description": "<p>Um projetor veicular que ergue uma parede de fogo brando. Uma linha de uma quadra de largura por três rounds; quem estiver dentro faz uma salvaguarda de Rapidez (difícil) ou sofre 1d6 e queima por dois rounds. Ilumina o alcance da parede.</p>"
     },
     "Chorus Bell Shotgun": {
       "name": "Espingarda Sino-Coral",
@@ -403,7 +403,7 @@
     },
     "Frag Grenade": {
       "name": "Granada de Fragmentação",
-      "description": "<p>Um punho de invólucro velho recheado de ódio novo. Coloque a área pequena; quem estiver dentro salva (Rapidez) ou sofre 2d6 (metade se passar).</p>"
+      "description": "<p>Um punho de invólucro velho recheado de ódio novo. Coloque a área pequena; quem estiver dentro faz uma salvaguarda de Rapidez ou sofre 2d6 (metade se passar).</p>"
     },
     "Long Look Rifle": {
       "name": "Rifle do Olhar Longo",

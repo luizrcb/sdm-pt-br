@@ -1298,7 +1298,7 @@
         },
         "Dreaming": {
           "name": "Sonho",
-          "description": "Criaturas dormindo perto salvam Aura ou compartilham seu sonho (o Mediador decide o que veem)."
+          "description": "Criaturas dormindo perto fazem uma salvaguarda de Aura ou compartilham seu sonho (o Mediador decide o que veem)."
         }
       }
     },
@@ -1494,11 +1494,11 @@
       "items": {
         "Possession": {
           "name": "Possessão",
-          "description": "Uma criatura que ele toca deve salvar Aura ou ser montada (o Mediador interpreta quem monta)."
+          "description": "Uma criatura que ele toca deve fazer uma salvaguarda de Aura ou ser montada (o Mediador interpreta quem monta)."
         },
         "Fear Aura": {
           "name": "Aura de Medo",
-          "description": "Criaturas perto dele salvam Aura ou ficam amedrontadas."
+          "description": "Criaturas perto dele fazem uma salvaguarda de Aura ou ficam amedrontadas."
         }
       }
     },
