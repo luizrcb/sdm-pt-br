@@ -18,6 +18,7 @@ Para o beta 1.12 do sistema WTF (v1.11.90-beta). No sistema v1.11.0 os itens nov
 - Gatilhos de Animar Cadáver, Ressuscitar Morto e Imbuir Lâmina (com o efeito Fio Imbuído); Incapacitante: o segundo golpe agora é automático (textos dos gatilhos, conversor `triggerTexts` nos efeitos) — Animar Cadáver: o cadáver vira um zumbi pós-mortal; sobrecarregado, pergunta entre nível maior e especializado
 - Nomes dos efeitos de resistência novos: Protegido da radiação (Loção UV) e Pele emborrachada (Elixir de Berinjela)
 - Extras de PdM com resistência a dano: Come-Fogo (metade fogo), Sangue-Frio (dobro frio) e Gelatinoso (metade contundente); Toque Fumegante com dobro de fogo; e o mod (3) - Resistente agora escolhe o tipo nas Resistências do efeito, não mais na aba de mudanças
+- Picareta de Plantação: o ×4 contra mevos agora é automático (dano contra a etiqueta *vome*), sem o efeito para ligar à mão
 
 ## v0.6.0
 

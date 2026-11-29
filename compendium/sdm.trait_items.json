@@ -1004,12 +1004,7 @@
 
     "Plantation Pick": {
       "name": "Picareta de Plantação",
-      "description": "<p>Essa ferramenta de campo também esmaga crânios de mevos (crítico x4).</p><p><em>Use o efeito ativo para habilitar o bônus de dano crítico x4 contra Mevos (ajuste o multiplicador no diálogo de dano)</em></p>",
-      "effects": {
-        "x4 crit damage vs vomes": {
-          "name": "x4 dano crítico contra mevos"
-        }
-      }
+      "description": "<p>Essa ferramenta de campo também esmaga crânios de mevos (×4 contra mevos).</p>"
     },
 
     "Plug-In Chimeric": {
