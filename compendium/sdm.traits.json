@@ -25,7 +25,23 @@
     "Yellowlander": "Safraniano",
     "Path of the Fighter": "Caminho do Combatente",
     "Path of the Wizard": "Caminho do Mago",
-    "Path of the Traveler": "Caminho do Viajante"
+    "Path of the Traveler": "Caminho do Viajante",
+    "Extra": "Extras",
+    "Autofac": "Autofac",
+    "Cat Lord": "Senhor dos Gatos",
+    "Fetish": "Fetiche",
+    "Great Folk": "Grande Povo",
+    "Marmotfolk": "Povo-Marmota",
+    "Porcelain Prince": "Príncipe de Porcelana",
+    "Radiation Ghost": "Fantasma de Radiação",
+    "Quarterling": "Quartoling",
+    "Spectrum Satrap": "Sátrapa do Espectro",
+    "Steppe Nomad": "Nômade da Estepe",
+    "Ultra": "Ultra",
+    "Vech": "Vech",
+    "Vome": "Vome",
+    "Post-Mortal": "Pós-Mortal",
+    "Synthetic": "Sintético"
   },
   "mapping": {
     "description": "system.description",
@@ -1144,6 +1160,228 @@
           "name": "Manto do Vigia"
         }
       }
+    },
+    "0. Autofac": {
+      "name": "0. Autofac",
+      "description": "<p>Um organismo artificial ou máquina orgânica do Muito, Muito Tempo Atrás: cristal e campos de força casados com carne, ingeridores na frente e commodipositores atrás. Você é caixote, ruidoso e lento — esteiras ou pés pesados ignoram terreno acidentado — e não precisa de comida nem descanso. Armas leves mal o marcam.</p><p>Você precisa produzir: a necessidade não é escolha. Gravemente ferido, vaza esporos de autorrecreação; quem os respirar pode acabar reconstruindo você, ou se tornando um de vocês.</p><p><span style=\"text-decoration:underline\">Armas leves mal o marcam: metade do dano perfurante.</span></p><p><span style=\"text-decoration:underline\">Caixote: 5 sacas de peso corporal.</span></p>",
+      "effects": {
+        "Boxy": {
+          "name": "Caixote"
+        }
+      }
+    },
+    "0. Cat Lord": {
+      "name": "0. Senhor dos Gatos",
+      "description": "<p>Um gato perfeitamente comum — patas dianteiras preênseis, uma cobra no lugar da cauda e a certeza de que a Terra Púrpura pertence à sua espécie.</p><p><span style=\"text-decoration:underline\">Rapidez +3, força −2, resistência −2: defesa e iniciativa acompanham a rapidez. Um décimo do peso de um humano (1 mochila) e 2 espaços para itens a menos.</span></p><p>Seus poderes são para o seu humano: ventriloquismo, telepatia felina, o olhar que enfeitiça um humano e a mordida narcótica da sua cauda.</p>",
+      "effects": {
+        "Cat": {
+          "name": "Gato"
+        }
+      }
+    },
+    "0. Fetish": {
+      "name": "0. Fetiche",
+      "description": "<p>Vime e osso amarrados em torno de um espírito atraído por um sacrifício. Você não respira, bebe, come nem dorme, e não se cura: um mago precisa consertá-lo. Sem cuidados, você apodrece (1 de vida por semana) até o espírito se soltar e enlouquecer. Fogo o atinge em dobro.</p><p><span style=\"text-decoration:underline\">Vulnerável a fogo: dobro do dano de fogo.</span></p><p><span style=\"text-decoration:underline\">Vime e osso: metade (5 mochilas) do peso de um humano.</span></p>",
+      "effects": {
+        "Wicker and bone": {
+          "name": "Vime e Osso"
+        }
+      }
+    },
+    "0. Great Folk": {
+      "name": "0. Grande Povo",
+      "description": "<p>Um humano esquálido e prateado dos palácios-cadáver, com placas ósseas e espinhos saindo da pele lisa. Não se torna morto-vivo, os mortos não o enjoam nem o assustam, e você pode comer cadáveres. Luz forte o enfraquece.</p><p>Você fala das Grandes Feras como parentes vivas e está entre os melhores escultores de osso e costuradores de tendão da estepe.</p>"
+    },
+    "0. Marmotfolk": {
+      "name": "0. Povo-Marmota",
+      "description": "<p>Coberto de pelo e placas de osso, com incisivos que mantêm sons labiais fora do seu nome; os de fora chamam vocês de Povo-Marmota e você não. O frio não o incomoda, o calor sim. Com um toque você amolece, fortalece e remodela osso e calcita (uma mochila por hora, 1 de vida cada).</p><p><span style=\"text-decoration:underline\">Força +1, resistência +1: ossos pesados.</span></p><p>Longe do grande maciço de osso sua vontade se desfia.</p>",
+      "effects": {
+        "Heavy bones": {
+          "name": "Ossos Pesados"
+        }
+      }
+    },
+    "0. Porcelain Prince": {
+      "name": "0. Príncipe de Porcelana",
+      "description": "<p>Uma mente em vários corpos mascarados, todos em uniformes idênticos. Cada corpo tem seus próprios valores físicos; sua vida e sua mente são compartilhadas enquanto os corpos estão perto — e enquanto um corpo viver, você vive. Seus corpos são cultivados em laboratório e custam caro.</p><p>Dizem que um príncipe só é tão esperto quanto o número de corpos que consegue manter vivos.</p>"
+    },
+    "0. Radiation Ghost": {
+      "name": "0. Fantasma de Radiação",
+      "description": "<p>Uma silhueta azul, bruxuleante e falha: uma personalidade frita no tecido do espaço. Ataques físicos atravessam você, olhos mecânicos e ouvidos sintéticos falham perto de você, e tudo o que está próximo apodrece — a cada rodada, criaturas não endurecidas contra radiação perdem 1 de vida.</p><p><span style=\"text-decoration:underline\">Imune a dano físico (contundente, cortante, perfurante).</span></p><p><span style=\"text-decoration:underline\">Sem peso: nenhum peso corporal.</span></p>",
+      "effects": {
+        "Weightless": {
+          "name": "Sem Peso"
+        }
+      }
+    },
+    "0. Quarterling": {
+      "name": "0. Quartoling",
+      "description": "<p>Pequeno, peludo e de olhos afiados, com a coordenação olho-mão dos lings — ou assim você insiste. Você come um quarto do que um humano come.</p><p><span style=\"text-decoration:underline\">Metade (5 mochilas) do peso de um humano e 2 espaços para itens a menos.</span></p><p>Um por todos: você ganha +1 de ataque e dano por cada membro do clã gravemente ferido ou morto. Sua moral não melhora.</p>",
+      "effects": {
+        "Little": {
+          "name": "Pequeno"
+        }
+      }
+    },
+    "0. Spectrum Satrap": {
+      "name": "0. Sátrapa do Espectro",
+      "description": "<p>Um traje brilhante, um capacete de vidro e as magias do Muito Tempo Atrás: ilusões, raios escaldantes e planos e linhas de luz sólida. Vedado, você ignora gás, poluição, radiação e névoa púrpura, e passa uma semana sem ar ou água.</p><p>Um grande cristal pode restaurar seu corpo ao último ponto de salvamento (cerca de €5.000), e pequenas criaturas ligadas telepaticamente vivem na sua pele sintética, uma por nível, cada uma boa em uma tarefa.</p>"
+    },
+    "0. Steppe Nomad": {
+      "name": "0. Nômade da Estepe",
+      "description": "<p>Esguio, curtido, fibroso — meio centauro na sela e quase nunca fora dela. Você fala com as feras e as monta com mais força, melhor e mais rápido que qualquer um, e um dos seus atributos físicos é um passo maior.</p><p>Seu sistema imunológico é tão ingênuo quanto a estepe é larga: doenças novas o pegam fácil.</p>"
+    },
+    "0. Ultra": {
+      "name": "0. Ultra",
+      "description": "<p>Um espírito saltador de corpos em fios de fumaça reluzente. Você toma outros corpos e usa seus valores físicos mantendo a própria mente; anda como espírito enquanto seu corpo jaz em coma; e literalmente não pode morrer — destruído, vira fantasma e tenta rastejar para um novo corpo uma vez por semana.</p><p>Cada corpo custa memórias: ao deixar uma forma você mantém apenas um número de traços, perícias incluídas, igual ao seu nível.</p><p><span style=\"text-decoration:underline\">Sem peso: nenhum peso corporal próprio.</span></p>",
+      "effects": {
+        "Weightless": {
+          "name": "Sem Peso"
+        }
+      }
+    },
+    "0. Vech": {
+      "name": "0. Vech",
+      "description": "<p>Uma fera biomecânica do tamanho de uma casa: pernas como troncos, costas como uma ilha, olhos de sabedoria líquida. Você carrega uma dúzia de sacas, pisa (3d20, alcance), e armas pequenas e armas de fogo leves não significam nada para você.</p><p>Você é lento e ponderado, e surpreendentemente rápido quando investe.</p><p><span style=\"text-decoration:underline\">Imune a armas pequenas e armas de fogo leves: imune a dano perfurante.</span></p><p><span style=\"text-decoration:underline\">Costas como uma ilha: 20 sacas de peso corporal.</span></p>",
+      "effects": {
+        "Island back": {
+          "name": "Costas de Ilha"
+        }
+      }
+    },
+    "0. Vome": {
+      "name": "0. Vome",
+      "description": "<p>Uma criatura enfeitada com maquinaria viva e retorcida, o rosto travado numa alegria honesta. A cada nível sua essência de máquina cresce — um novo traço, uma arma implantada, um sensor — enquanto sua carne se degrada: um atributo aleatório cai 1 para sempre.</p><p>Seu código é cheio de bugs: a cada rodada há 1 chance em 6 de você travar e perder o turno. Vomes se coordenam: +2 de ataque por cada outro vome participando.</p>"
+    },
+    "0. Post-Mortal": {
+      "name": "0. Pós-Mortal",
+      "description": "<p>A casca apodrecida de alguém que enganou a morte, animada por magias estranhas. Morto-vivo: você não precisa de suprimentos em viagem. A maioria dos pós-mortais também ignora golpes críticos.</p><p>Você apodrece sem cuidados: conserto cirúrgico e cosmético custa €10 por semana, e quando a carne se vai, a voz também. Conserto de verdade exige um necrobiomante e peças novas.</p>"
+    },
+    "0. Synthetic": {
+      "name": "0. Sintético",
+      "description": "<p>À primeira vista você pode parecer humano — até alguém notar a pele sintética, a anatomia alienígena, os olhos antigos que viram estrelas se apagarem no Muito Tempo Atrás. Você é mais esperto que a maioria dos humanos e menos astuto; a maioria dos ataques mentais não encontra onde se agarrar.</p><p>Você não respira, bebe, come nem dorme. Radiações do vazio e matéria-prima o curam. Sua mente é vasta mas não infinita: precisa purgar memórias antigas para continuar viável, e a maioria dos golens não lembra nada do Muito, Muito Tempo Atrás.</p><p><span style=\"text-decoration:underline\">Sintético: +2 de vida por nível, defesa como cota de malha, sem comida, água ou sono, 2 sacas de peso corporal.</span></p>",
+      "effects": {
+        "Synthetic": {
+          "name": "Sintético"
+        }
+      }
+    },
+    "1. Feline Telepathy": {
+      "name": "1. Telepatia Felina",
+      "description": "<p>Você fala de mente a mente com seus humanos e com outros gatos, e ouve o que eles pensam de você. Palavras são para os lentos.</p>"
+    },
+    "2. Ventriloquism": {
+      "name": "2. Ventriloquismo",
+      "description": "<p>Sua voz sai da boca do seu humano, não da sua. Um gato sem humano guarda os pensamentos para si e para os seus miados.</p>"
+    },
+    "3. Enthrall Human": {
+      "name": "3. Enfeitiçar Humano",
+      "description": "<p>Com um olhar longo e um corpo sinuoso você transforma um humano de mente independente no seu humano, até se entediar ou maltratá-lo. Uma vontade forte pode salvar. A maioria dos gatos mantém um por vez.</p>"
+    },
+    "4. Narcotic Bite": {
+      "name": "4. Mordida Narcótica",
+      "description": "<p>Sua cauda termina numa cabeça de cobra. A mordida adormece a vítima — e esse ataque não ganha nada do seu bônus.</p>"
+    },
+    "5. Cat Pet": {
+      "name": "5. Humano de Estimação",
+      "description": "<p>Um personagem secundário, geralmente humano, cuja vida é alimentar, escovar e cuidar de você. Ele carrega suas coisas, abre suas portas e fala por você.</p>"
+    },
+    "1. Corpse-Dweller": {
+      "name": "1. Morador de Cadáveres",
+      "description": "<p>Você não pode se tornar morto-vivo. Os mortos não o enjoam nem o assustam, muitas doenças passam longe e você come cadáveres sem mal.</p>"
+    },
+    "1. Insulated": {
+      "name": "1. Isolado",
+      "description": "<p>Pelo grosso e gordura: climas frios não o incomodam. O calor sim — você detesta as estepes baixas no verão.</p>"
+    },
+    "2. Bone Affinity": {
+      "name": "2. Afinidade com Ossos",
+      "description": "<p>Sua alma está ligada aos ossos do mundo. Com um toque você amolece, fortalece e remodela osso e calcita — uma mochila por hora, a 1 de vida cada. Os melhores conversadores de osso são ortopedistas populares.</p>"
+    },
+    "3. Bone Sick": {
+      "name": "3. Mal dos Ossos",
+      "description": "<p>Longe das Costelas sua vontade se desfia: decisão frágil, humor instável, más escolhas. Casa é uma montanha de osso.</p>"
+    },
+    "4. Scarred": {
+      "name": "4. Cicatrizado",
+      "description": "<p>Sob o pelo você é coberto de cicatrizes onde seus pais o abriram para ajustar seus ossos. Elas não ficam escondidas de quem o vê sem roupa.</p>"
+    },
+    "1. Little": {
+      "name": "1. Pequeno",
+      "description": "<p>Você come uma saca de suprimentos a cada duas semanas, e sofre quando carregado com uma saca cheia.</p>"
+    },
+    "2. Beastie": {
+      "name": "2. Fera",
+      "description": "<p>Sua pele e estrutura valem couro mesmo quando você não veste nada.</p>"
+    },
+    "1. Recycling": {
+      "name": "1. Reciclagem",
+      "description": "<p>Vedado no traje você passa uma semana sem ar ou água.</p>"
+    },
+    "2. Sealed": {
+      "name": "2. Vedado",
+      "description": "<p>Enquanto seu traje não estiver furado, gás, poluição, radiação e névoa púrpura não fazem nada com você.</p>"
+    },
+    "3. Crystal Bodies": {
+      "name": "3. Corpos de Cristal",
+      "description": "<p>Um grande cristal num posto sátrapa pode restaurar seu corpo ao último ponto de salvamento, por cerca de €5.000. Mantenha uma ficha de salvamento com suas perícias, atributos e traços.</p>"
+    },
+    "4. Endosymbionts": {
+      "name": "4. Endossimbiontes",
+      "description": "<p>Pequenas criaturas ligadas telepaticamente vivem na sua pele sintética, uma por nível. Cada uma faz bem uma tarefa: abrir uma fechadura, fazer o café, limpar seu equipamento. Elas podem ocupar espaços de traço ou de item.</p>"
+    },
+    "5. Light Magic": {
+      "name": "5. Magia da Luz",
+      "description": "<p>Você mantém parte da magia de moldar forças do Muito Tempo Atrás: ilusões, raios escaldantes de luz coerente e planos e linhas de luz sólida.</p>"
+    },
+    "1. Hale as the Hills": {
+      "name": "1. Sadio como as Colinas",
+      "description": "<p>Um atributo físico é um passo maior do que deveria. Seu sistema imunológico, por outro lado, é tão ingênuo quanto a estepe aberta: doenças novas o pegam fácil.</p>"
+    },
+    "2. Beastwhisperer": {
+      "name": "2. Sussurrador de Feras",
+      "description": "<p>Você fala com as feras e as treina, monta e cuida melhor que qualquer um. Uma boa perícia no Oeste Extremo.</p>"
+    },
+    "1. Body Borrower": {
+      "name": "1. Tomador de Corpos",
+      "description": "<p>Você possui outras personalidades-corpo e usa seus corpos. Leva algumas horas, de preferência à noite com o alvo dormindo, e o alvo pode salvar — e então resiste a tentativas futuras. Os valores físicos vêm do novo corpo; você escolhe se mantém os mentais, e cada um que aceita substitui um dos seus poderes ou perícias.</p>"
+    },
+    "2. Astral Walker": {
+      "name": "2. Andarilho Astral",
+      "description": "<p>Você anda como espírito no seu passo normal, ou pega carona numa flecha ou num foguete. Enquanto anda, seu corpo fica em coma.</p>"
+    },
+    "3. Literally Cannot Die": {
+      "name": "3. Literalmente Não Pode Morrer",
+      "description": "<p>Destruído, você vira fantasma e pode tentar rastejar para um novo corpo uma vez por semana. Do fundo de uma fossa oceânica isso é uma longa caminhada.</p>"
+    },
+    "1. Power From The Sun": {
+      "name": "1. Energia do Sol",
+      "description": "<p>Você é fotovoltaico: luz do sol é toda a comida de que precisa.</p>"
+    },
+    "2. Power From Nothing": {
+      "name": "2. Energia do Nada",
+      "description": "<p>Requer Energia do Sol. Você se alimenta de uma estranha energia de ponto zero — certamente não de microrrupturas no tecido da realidade.</p>"
+    },
+    "3. Vome Birth": {
+      "name": "3. Nascimento Vome",
+      "description": "<p>Gaste 1 de vida para expectorar um batedor vomúnculo (nível 0, vida 3): um rato carnudo, meio metálico e ligeiro.</p>"
+    },
+    "4. Fleshburn": {
+      "name": "4. Queima de Carne",
+      "description": "<p>Queime sua própria biomassa por velocidade: gaste 1d6 − 1 de vida para ter o traço Rápido por um dia.</p>"
+    },
+    "5. Assimilator": {
+      "name": "5. Assimilador",
+      "description": "<p>Coma um cérebro ou uma unidade central de processamento para secretar um nódulo de memória (1 mochila) que dá uma perícia. Ele decai poucas horas depois de sair do seu inventário.</p>"
+    },
+    "1. Expert System": {
+      "name": "1. Sistema Especialista",
+      "description": "<p>Em vez das duas perícias com que um humano começa, você começa com uma perícia especialista (+6 de bônus) no nível 0. Sua memória é uma biblioteca; suas mãos não.</p>"
+    },
+    "2. Hunted": {
+      "name": "2. Caçado",
+      "description": "<p>Seu corpo vale uma fortuna: cérebro de joia, ossos de metal raro, coração de motor velhatec, carne sintética. Sucateiros e engenheiros magos virão atrás dele.</p>"
     }
+
   }
 }
