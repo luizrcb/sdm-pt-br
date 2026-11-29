@@ -49,7 +49,12 @@
 
     "Eggplant Elixir": {
       "name": "Elixir de Berinjela",
-      "description": "<p>Concede pele emborrachada e resistência contra dano físico e elétrico.</p>"
+      "description": "<p>Concede pele emborrachada e resistência contra dano físico e elétrico.</p>",
+      "effects": {
+        "Rubbery skin": {
+          "name": "Pele emborrachada"
+        }
+      }
     },
 
     "ggUAeAA9W7BYMU2e": {
@@ -183,7 +188,12 @@
 
     "UV Lotion": {
       "name": "Loção UV",
-      "description": "<p>Protege de radiação astral e concede resistência a dano radiante.</p>"
+      "description": "<p>Protege de radiação astral e concede resistência a dano radiante.</p>",
+      "effects": {
+        "Shielded from radiation": {
+          "name": "Protegido da radiação"
+        }
+      }
     },
 
     "Violet City Healotion": {
