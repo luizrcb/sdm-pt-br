@@ -314,6 +314,18 @@
           "name": "Inerguível"
         }
       }
+    },
+    "Fire-Eater": {
+      "name": "Come-Fogo",
+      "description": "<p>Engoliu fogo até parar de queimar: sofre <strong>metade do dano de fogo</strong>.</p>"
+    },
+    "Cold Blooded": {
+      "name": "Sangue-Frio",
+      "description": "<p>Sangue lento e grosso: o frio morde em dobro. Sofre <strong>o dobro do dano de frio</strong>.</p>"
+    },
+    "Gelatinous": {
+      "name": "Gelatinoso",
+      "description": "<p>Sem ossos para quebrar: sofre <strong>metade do dano contundente</strong>.</p>"
     }
   }
 }

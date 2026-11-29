@@ -98,7 +98,7 @@
     },
     "(3) - Resistant": {
       "name": "(3) - Resistente",
-      "description": "<p>Recebe metade do dano de um tipo de dano (ex.: fogo, ácido, necrótico)<br>Edite o tipo de dano (#) na aba de mudanças.</p><p><strong>Custo do Mod</strong>: €150</p>"
+      "description": "<p>Recebe metade do dano de um tipo de dano (fogo por padrão; também ácido, necrótico etc.).<br>Escolha os tipos nas <strong>Resistências</strong> deste efeito (aba Efeitos).</p><p><strong>Custo do Mod</strong>: €150</p>"
     },
     "(4) - Absorbing": {
       "name": "(4) - Absorção",
