@@ -35,11 +35,11 @@
     "Porcelain Prince": "Príncipe de Porcelana",
     "Radiation Ghost": "Fantasma de Radiação",
     "Quarterling": "Quartoling",
-    "Spectrum Satrap": "Sátrapa do Espectro",
-    "Steppe Nomad": "Nômade da Estepe",
+    "Spectrum Satrap": "Espectro Sátrapa",
+    "Steppe Nomad": "Estepes dos Neonmades",
     "Ultra": "Ultra",
     "Vech": "Vech",
-    "Vome": "Vome",
+    "Vome": "Mevo",
     "Post-Mortal": "Pós-Mortal",
     "Synthetic": "Sintético"
   },
@@ -82,7 +82,12 @@
     },
     "0. Golem": {
       "name": "0. Golem",
-      "description": "<p>Você fez, refez e desfez a si mesmo. Você tem uma profissão civil perdida no tempo, como protocolador de chá ou adivinhador-aplacador. Você se torna habilidoso (+3 de bônus) em qualquer atividade que observe atentamente por um dia, codificando-a como um lema de habilidade armazenado em um espaço de inventário. Você não pode melhorar um lema de habilidade. Removê-lo leva 10 minutos.</p>"
+      "description": "<p>Você fez, refez e desfez a si mesmo. Você tem uma profissão civil perdida no tempo, como protocolador de chá ou adivinhador-aplacador. Você se torna habilidoso (+3 de bônus) em qualquer atividade que observe atentamente por um dia, codificando-a como um lema de habilidade armazenado em um espaço de inventário. Você não pode melhorar um lema de habilidade. Removê-lo leva 10 minutos.</p><p><span style=\"text-decoration:underline\">Um corpo de metal e joia: 2 sacas de peso corporal.</span></p>",
+      "effects": {
+        "Metal body": {
+          "name": "Corpo de metal"
+        }
+      }
     },
     "0. Greenlander": {
       "name": "0. Esmeraldino",
@@ -106,7 +111,12 @@
     },
     "0. Orangelander": {
       "name": "0. Laranjenha",
-      "description": "<p>Da Terra Laranja. Você deve se considerar feliz. Exiba seus jogos, artes, músicas e esportes. Empunhe a raquete, o bastão, o arco de caça e a lança de polo da morte. Além disso, gaste um dado heroico para deter desmortos próximos.</p>"
+      "description": "<p>Da Terra Laranja. Você deve se considerar feliz. Exiba seus jogos, artes, músicas e esportes. Empunhe a raquete, o bastão, o arco de caça e a lança de polo da morte. Além disso, gaste um dado heroico para deter desmortos próximos.</p><p><span style=\"text-decoration:underline\">Metade (5 mochilas) do peso de um humano.</span></p>",
+      "effects": {
+        "Half a human's weight": {
+          "name": "Metade de um humano"
+        }
+      }
     },
     "0. Purplelander": {
       "name": "0. Violetense",
@@ -147,7 +157,12 @@
     },
     "0. Skeleton": {
       "name": "0. Esqueleto",
-      "description": "<p>Você estava morto. Agora você é não. Uma força temível o anima. Você não precisa de comida, água, ar ou sono. Você fala, embora não tenha laringe.</p><p><span style=\"text-decoration:underline\">Você sofre dano mínimo de ataques perfurantes e metade de cortantes, mas o dobro de contundentes.</span></p><p>Além disso, você é habilidoso em uma arma perdida no tempo.</p>"
+      "description": "<p>Você estava morto. Agora você é não. Uma força temível o anima. Você não precisa de comida, água, ar ou sono. Você fala, embora não tenha laringe.</p><p><span style=\"text-decoration:underline\">Você sofre dano mínimo de ataques perfurantes e metade de cortantes, mas o dobro de contundentes.</span></p><p>Além disso, você é habilidoso em uma arma perdida no tempo.</p><p><span style=\"text-decoration:underline\">Só ossos, sem carne: 3 mochilas de peso corporal.</span></p>",
+      "effects": {
+        "Bones only": {
+          "name": "Só ossos"
+        }
+      }
     },
     "0. Soldier": {
       "name": "0. Soldado",
@@ -820,7 +835,12 @@
     },
     "4. Undying Synthetic": {
       "name": "4. Sintético Imorredouro",
-      "description": "<p>Você não morrerá. Mas seu corpo decai. Felizmente você sabe como se reparar e se substituir. Embora tenha esquecido muito, você retém uma história oral profunda, ainda que eclética.</p>"
+      "description": "<p>Você não morrerá. Mas seu corpo decai. Felizmente você sabe como se reparar e se substituir. Embora tenha esquecido muito, você retém uma história oral profunda, ainda que eclética.</p><p><span style=\"text-decoration:underline\">Um corpo de metal e joia: 2 sacas de peso corporal.</span></p>",
+      "effects": {
+        "Metal body": {
+          "name": "Corpo de metal"
+        }
+      }
     },
     "4. Vampire": {
       "name": "4. Vampiro",
@@ -879,10 +899,13 @@
     },
     "5. Orange Half-Ling": {
       "name": "5. Meio-Linga Laranja",
-      "description": "<p>Seu tamanho pequeno reduz suas necessidades e estende sua vida. Você precisa apenas de um quarto da comida, água e bebida de um humano médio. Além disso, ganhe +1 de rapidez (até um máximo de 6).</p>",
+      "description": "<p>Seu tamanho pequeno reduz suas necessidades e estende sua vida. Você precisa apenas de um quarto da comida, água e bebida de um humano médio. Além disso, ganhe +1 de rapidez (até um máximo de 6).</p><p><span style=\"text-decoration:underline\">Metade (5 mochilas) do peso de um humano.</span></p>",
       "effects": {
         "+1 Agility": {
           "name": "+1 Rapidez"
+        },
+        "Half a human's weight": {
+          "name": "Metade de um humano"
         }
       }
     },
@@ -1216,7 +1239,7 @@
     },
     "0. Quarterling": {
       "name": "0. Quartoling",
-      "description": "<p>Pequeno, peludo e de olhos afiados, com a coordenação olho-mão dos lings — ou assim você insiste. Você come um quarto do que um humano come.</p><p><span style=\"text-decoration:underline\">Metade (5 mochilas) do peso de um humano e 2 espaços para itens a menos.</span></p><p>Um por todos: você ganha +1 de ataque e dano por cada membro do clã gravemente ferido ou morto. Sua moral não melhora.</p>",
+      "description": "<p>Pequeno, peludo e de olhos afiados, com a coordenação olho-mão dos lings — ou assim você insiste. Você come um quarto do que um humano come.</p><p><span style=\"text-decoration:underline\">Um quarto (2,5 mochilas) do peso de um humano e 2 espaços para itens a menos.</span></p><p>Um por todos: você ganha +1 de ataque e dano por cada membro do clã gravemente ferido ou morto. Sua moral não melhora.</p>",
       "effects": {
         "Little": {
           "name": "Pequeno"
@@ -1224,11 +1247,11 @@
       }
     },
     "0. Spectrum Satrap": {
-      "name": "0. Sátrapa do Espectro",
+      "name": "0. Espectro Sátrapa",
       "description": "<p>Um traje brilhante, um capacete de vidro e as magias do Muito Tempo Atrás: ilusões, raios escaldantes e planos e linhas de luz sólida. Vedado, você ignora gás, poluição, radiação e névoa púrpura, e passa uma semana sem ar ou água.</p><p>Um grande cristal pode restaurar seu corpo ao último ponto de salvamento (cerca de €5.000), e pequenas criaturas ligadas telepaticamente vivem na sua pele sintética, uma por nível, cada uma boa em uma tarefa.</p>"
     },
     "0. Steppe Nomad": {
-      "name": "0. Nômade da Estepe",
+      "name": "0. Neonmade das Estepes",
       "description": "<p>Esguio, curtido, fibroso — meio centauro na sela e quase nunca fora dela. Você fala com as feras e as monta com mais força, melhor e mais rápido que qualquer um, e um dos seus atributos físicos é um passo maior.</p><p>Seu sistema imunológico é tão ingênuo quanto a estepe é larga: doenças novas o pegam fácil.</p>"
     },
     "0. Ultra": {
@@ -1250,8 +1273,8 @@
       }
     },
     "0. Vome": {
-      "name": "0. Vome",
-      "description": "<p>Uma criatura enfeitada com maquinaria viva e retorcida, o rosto travado numa alegria honesta. A cada nível sua essência de máquina cresce — um novo traço, uma arma implantada, um sensor — enquanto sua carne se degrada: um atributo aleatório cai 1 para sempre.</p><p>Seu código é cheio de bugs: a cada rodada há 1 chance em 6 de você travar e perder o turno. Vomes se coordenam: +2 de ataque por cada outro vome participando.</p>"
+      "name": "0. Mevo",
+      "description": "<p>Uma criatura enfeitada com maquinaria viva e retorcida, o rosto travado numa alegria honesta. A cada nível sua essência de máquina cresce — um novo traço, uma arma implantada, um sensor — enquanto sua carne se degrada: um atributo aleatório cai 1 para sempre.</p><p>Seu código é cheio de bugs: a cada rodada há 1 chance em 6 de você travar e perder o turno. Mevos se coordenam: +2 de ataque por cada outro mevo participando.</p>"
     },
     "0. Post-Mortal": {
       "name": "0. Pós-Mortal",
@@ -1363,7 +1386,7 @@
       "description": "<p>Requer Energia do Sol. Você se alimenta de uma estranha energia de ponto zero — certamente não de microrrupturas no tecido da realidade.</p>"
     },
     "3. Vome Birth": {
-      "name": "3. Nascimento Vome",
+      "name": "3. Nascimento Mevo",
       "description": "<p>Gaste 1 de vida para expectorar um batedor vomúnculo (nível 0, vida 3): um rato carnudo, meio metálico e ligeiro.</p>"
     },
     "4. Fleshburn": {
