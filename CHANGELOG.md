@@ -16,6 +16,7 @@ Para o beta 1.12 do sistema WTF (v1.11.90-beta). No sistema v1.11.0 os itens nov
 - Tradução dos novos PdMs Pós-Mortal, seus 10 subtipos (tabela Subtipos de Pós-Mortal), Casca Quebrada e Morto Erguido, com os itens de cada um (novo conversor `itemCollection` para itens dentro de atores)
 - Tradução dos novos extras de PdM Imorredouro, Ergue-se de Novo, Coração a Diesel, Elo de Colmeia, Mordida Infecciosa, Toque Fumegante e Inerguível
 - Gatilhos de Animar Cadáver, Ressuscitar Morto e Imbuir Lâmina (com o efeito Fio Imbuído); Incapacitante: o segundo golpe agora é automático (textos dos gatilhos, conversor `triggerTexts` nos efeitos) — Animar Cadáver: o cadáver vira um zumbi pós-mortal; sobrecarregado, pergunta entre nível maior e especializado
+- Nomes dos efeitos de resistência novos: Protegido da radiação (Loção UV) e Pele emborrachada (Elixir de Berinjela)
 
 ## v0.6.0
 
