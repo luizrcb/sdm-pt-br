@@ -1234,14 +1234,14 @@
     },
     "0. Radiation Ghost": {
       "name": "0. Fantasma de Radiação",
-      "description": "<p>Uma silhueta azul, bruxuleante e falha: uma personalidade frita no tecido do espaço. Ataques físicos atravessam você, olhos mecânicos e ouvidos sintéticos falham perto de você, e tudo o que está próximo apodrece — a cada rodada, criaturas próximas recebem 1 de dano de radiação.</p><p><span style=\"text-decoration:underline\">Imune a dano físico (contundente, cortante, perfurante).</span></p><p><span style=\"text-decoration:underline\">Sem peso: nenhum peso corporal.</span></p>",
+      "description": "<p>Uma silhueta azul, bruxuleante e falha: uma personalidade frita no tecido do espaço. Ataques físicos atravessam você, olhos mecânicos e ouvidos sintéticos falham perto de você, e tudo o que está próximo apodrece — a cada rodada, criaturas próximas recebem 1 de dano radiante.</p><p><span style=\"text-decoration:underline\">Imune a dano físico (contundente, cortante, perfurante).</span></p><p><span style=\"text-decoration:underline\">Sem peso: nenhum peso corporal.</span></p>",
       "effects": {
         "Weightless": {
           "name": "Sem Peso"
         },
         "Radiation": {
           "name": "Radiação",
-          "description": "<p>A cada rodada, cada criatura próxima recebe 1 de dano de radiação; a resistência do alvo se aplica.</p>"
+          "description": "<p>A cada rodada, cada criatura próxima recebe 1 de dano radiante; a resistência do alvo se aplica.</p>"
         }
       }
     },
