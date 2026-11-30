@@ -328,7 +328,7 @@
     },
     "1. Glowing Skeleton": {
       "name": "1. Esqueleto Brilhante",
-      "description": "<p>Livre-se de suas botas pesadas de chumbo, seu traje de borracha, suas luvas de risco. Deixe-os ver seus ossos radioativos. Você é resistente a dano radiante e corrupção. <span style=\"text-decoration:underline\">+3 nas rolagens de corrupção.</span> Quando despido, criaturas adjacentes perdem vida igual ao seu nível a cada rodada.</p>",
+      "description": "<p>Livre-se de suas botas pesadas de chumbo, seu traje de borracha, suas luvas de risco. Deixe-os ver seus ossos radioativos. Você é resistente a dano radiante e corrupção. <span style=\"text-decoration:underline\">+3 por grau nas rolagens de corrupção.</span> Quando despido, criaturas adjacentes perdem vida igual ao seu nível a cada rodada.</p>",
       "effects": {
         "Radiant Bones (unclothed)": {
           "name": "Ossos Radiantes (despido)",
@@ -336,7 +336,7 @@
         },
         "Resistant to corruption": {
           "name": "Resistente à corrupção",
-          "description": "<p>+3 nas rolagens de corrupção.</p>"
+          "description": "<p>+3 por grau nas rolagens de corrupção.</p>"
         }
       }
     },
