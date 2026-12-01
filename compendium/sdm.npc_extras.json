@@ -304,7 +304,10 @@
     },
     "Smoldering Touch": {
       "name": "Toque Fumegante",
-      "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>"
+      "description": "<p>Arma natural. Cuidadosamente seco e preservado, ele fumega: o alvo pega fogo (salvaguarda). Ele mesmo é inflamável: o fogo o queima em dobro (o Mediador decide).</p>",
+      "triggers": {
+        "Sets the target alight (burning, save)": "Incendeia o alvo (em chamas, salvaguarda)"
+      }
     },
     "Unraisable": {
       "name": "Inerguível",

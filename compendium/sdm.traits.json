@@ -1181,10 +1181,11 @@
     },
     "Warden's Pall": {
       "name": "Manto do Vigia",
-      "description": "<p>Um manto frio paira a duas quadras de você. Inimigos dentro perdem 2 de defesa; o manto mais forte vence. Só em combate, e ilumina você com um brilho violeta.</p>",
+      "description": "<p>Um manto frio paira a dois quadrados de você. Inimigos dentro perdem 1 de defesa; o manto mais forte vence. Só em combate, e ilumina você com um brilho violeta.</p>",
       "effects": {
         "Warden's Pall": {
-          "name": "Manto do Vigia"
+          "name": "Manto do Vigia",
+          "description": "Inimigos a até dois quadrados perdem 1 de defesa. O manto mais forte vence."
         }
       }
     },
@@ -1234,7 +1235,7 @@
     },
     "0. Radiation Ghost": {
       "name": "0. Fantasma de Radiação",
-      "description": "<p>Uma silhueta azul, bruxuleante e falha: uma personalidade frita no tecido do espaço. Ataques físicos atravessam você, olhos mecânicos e ouvidos sintéticos falham perto de você, e tudo o que está próximo apodrece — a cada rodada, criaturas próximas recebem 1 de dano de radiação.</p><p><span style=\"text-decoration:underline\">Imune a dano físico (contundente, cortante, perfurante).</span></p><p><span style=\"text-decoration:underline\">Sem peso: nenhum peso corporal.</span></p>",
+      "description": "<p>Uma silhueta azul, bruxuleante e falha: uma personalidade frita no tecido do espaço. Ataques físicos atravessam você, olhos mecânicos e ouvidos sintéticos falham perto de você, e tudo o que está próximo apodrece — a cada rodada, criaturas próximas recebem 1 de dano de radiação.</p><p><span style=\"text-decoration:underline\">Imune a dano físico (contundente, cortante, perfurante).</span></p><p><span style=\"text-decoration:underline\">Sem peso: nenhum peso corporal.</span></p><p><em>Recomendado para NPCs; um jogador só o escolhe com a aprovação do Mediador.</em></p>",
       "effects": {
         "Weightless": {
           "name": "Sem Peso"
@@ -1273,7 +1274,7 @@
     },
     "0. Vech": {
       "name": "0. Vech",
-      "description": "<p>Uma fera biomecânica do tamanho de uma casa: pernas como troncos, costas como uma ilha, olhos de sabedoria líquida. Você carrega uma dúzia de sacas, pisa (3d20, alcance), e armas pequenas e armas de fogo leves não significam nada para você.</p><p>Você é lento e ponderado, e surpreendentemente rápido quando investe.</p><p><span style=\"text-decoration:underline\">Imune a armas pequenas e armas de fogo leves: imune a dano perfurante.</span></p><p><span style=\"text-decoration:underline\">Costas como uma ilha: 20 sacas de peso corporal.</span></p>",
+      "description": "<p>Uma fera biomecânica do tamanho de uma casa: pernas como troncos, costas como uma ilha, olhos de sabedoria líquida. Você carrega uma dúzia de sacas, pisa (3d20, alcance), e armas pequenas e armas de fogo leves não significam nada para você.</p><p>Você é lento e ponderado, e surpreendentemente rápido quando investe.</p><p><span style=\"text-decoration:underline\">Imune a armas pequenas e armas de fogo leves: imune a dano perfurante.</span></p><p><span style=\"text-decoration:underline\">Costas como uma ilha: 20 sacas de peso corporal.</span></p><p><em>Recomendado para NPCs; um jogador só o escolhe com a aprovação do Mediador.</em></p>",
       "effects": {
         "Island back": {
           "name": "Costas de Ilha"
@@ -1290,7 +1291,7 @@
     },
     "0. Synthetic": {
       "name": "0. Sintético",
-      "description": "<p>À primeira vista você pode parecer humano — até alguém notar a pele sintética, a anatomia alienígena, os olhos antigos que viram estrelas se apagarem no Muito Tempo Atrás. Você é mais esperto que a maioria dos humanos e menos astuto; a maioria dos ataques mentais não encontra onde se agarrar.</p><p>Você não respira, bebe, come nem dorme. Radiações do vazio e matéria-prima o curam. Sua mente é vasta mas não infinita: precisa purgar memórias antigas para continuar viável, e a maioria dos golens não lembra nada do Muito, Muito Tempo Atrás.</p><p><span style=\"text-decoration:underline\">Sintético: +2 de vida por nível, defesa como cota de malha, sem comida, água ou sono, 2 sacas de peso corporal.</span></p>",
+      "description": "<p>À primeira vista você pode parecer humano — até alguém notar a pele sintética, a anatomia alienígena, os olhos antigos que viram estrelas se apagarem no Muito Tempo Atrás. Você é mais esperto que a maioria dos humanos e menos astuto; a maioria dos ataques mentais não encontra onde se agarrar.</p><p>Você não respira, bebe, come nem dorme. Radiações do vazio e matéria-prima o curam. Sua mente é vasta mas não infinita: precisa purgar memórias antigas para continuar viável, e a maioria dos golens não lembra nada do Muito, Muito Tempo Atrás.</p><p><span style=\"text-decoration:underline\">Sintético: +2 de vida por nível, defesa como cota de malha, sem comida, água ou sono, 2 sacas de peso corporal.</span></p><p><em>Recomendado para NPCs; um jogador só o escolhe com a aprovação do Mediador.</em></p>",
       "effects": {
         "Synthetic": {
           "name": "Sintético"
@@ -1311,7 +1312,10 @@
     },
     "4. Narcotic Bite": {
       "name": "4. Mordida Narcótica",
-      "description": "<p>Sua cauda termina numa cabeça de cobra. A mordida adormece a vítima — e esse ataque não ganha nada do seu bônus.</p>"
+      "description": "<p>Sua cauda termina numa cabeça de cobra. A mordida adormece a vítima — e esse ataque não ganha nada do seu bônus.</p>",
+      "triggers": {
+        "The bite puts it to sleep (save)": "A mordida o faz dormir (salvaguarda)"
+      }
     },
     "5. Cat Pet": {
       "name": "5. Humano de Estimação",

@@ -273,10 +273,11 @@
     },
     "Grave-Oil": {
       "name": "Óleo de Túmulo",
-      "description": "<p>Um óleo negro que lembra os mortos. Passe numa arma: por uma hora ela causa +2 de dano.</p>",
+      "description": "<p>Um óleo negro que lembra os mortos. Passe numa arma: por uma hora ela causa dano dobrado contra mortos-vivos.</p>",
       "effects": {
         "Grave-Oil": {
-          "name": "Óleo de Túmulo"
+          "name": "Óleo de Túmulo",
+          "description": "Por uma hora a arma causa dano dobrado contra mortos-vivos."
         }
       }
     },
@@ -328,7 +329,7 @@
     },
     "Rustlung Spores": {
       "name": "Esporos de Pulmão-Ferrugem",
-      "description": "<p>Uma baforada de esporos laranja de uma vagem rachada. Coloque a nuvem pequena: quem estiver dentro faz uma salvaguarda de Resistência ou fica nauseado por uma hora.</p>"
+      "description": "<p>Uma baforada de esporos laranja de uma vagem rachada. Coloque a nuvem pequena: quem estiver dentro sofre 1d4 de veneno e faz uma salvaguarda de Resistência ou fica nauseado por uma hora.</p>"
     },
     "Sump Adder Venom": {
       "name": "Veneno de Víbora de Esgoto",

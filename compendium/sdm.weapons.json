@@ -197,7 +197,7 @@
       "description": "<p>Projeta parte da mente do alvo no inferno. Ele é afligido pelo fardo do fogo da dor, o ácido do desespero e a depredação do tempo (salvaguarda).</p><p>O fardo se dissipa após [[/r 1d6x]] dias.</p>"
     },
 
-    "Inquisition  Squirtgun": {
+    "Inquisition Squirtgun": {
       "name": "Arminha da Inquisição",
       "description": "<p>Originalmente um dispositivo eficaz de aplicação de tranquilizantes. Agora adaptado para todo tipo de fluido.</p>"
     },
@@ -380,7 +380,7 @@
     },
     "Sable Kite": {
       "name": "Pipa Sombria",
-      "description": "<p>Uma pipa negra que caça sozinha. Animada, é uma criatura de sombra sem vínculo e luta com o dano da pipa.</p>"
+      "description": "<p>Uma pipa negra que caça sozinha. Animada, é uma criatura sem vínculo (os números de uma ave cruel, ou outra que o Mediador escolher) e luta com o dano da pipa.</p>"
     },
     "Cinder Brand": {
       "name": "Ferro de Brasa",

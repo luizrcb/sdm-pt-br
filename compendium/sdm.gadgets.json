@@ -263,7 +263,7 @@
     },
     "Pulse Kite": {
       "name": "Pipa de Pulso",
-      "description": "<p>Uma pipa condutora que explode num círculo pequeno. Cada inimigo dentro faz uma salvaguarda difícil ou fica atordoado por 1 round. Duas cargas; elas voltam dois rounds após um uso.</p>",
+      "description": "<p>Uma pipa condutora que explode num círculo pequeno. Cada inimigo dentro faz uma salvaguarda difícil ou fica atordoado por 1 rodada. Uma carga; ela volta duas rodadas após um uso.</p>",
       "counters": {
         "charge": "Carga"
       }
@@ -283,14 +283,11 @@
     },
     "Reliquary of the Risen Choir": {
       "name": "Relicário do Coro Erguido",
-      "description": "<p>Um relicário que dobra uma vez ao ser aberto. Role 1d6; então um pós-mortal de nível 2 surge da tabela, ligado a você. Pode erguer um corpo caído no lugar.</p>",
-      "triggers": {
-        "A post-mortal of level 2 rises, bound to you": "Um pós-mortal de nível 2 surge, ligado a você"
-      }
+      "description": "<p>Um relicário que dobra uma vez ao ser aberto. Um pós-mortal de nível 2 surge da tabela, ligado a você. Pode erguer um corpo caído no lugar.</p>"
     },
     "Chatterbox Idol": {
       "name": "Ídolo Tagarela",
-      "description": "<p>Um pequeno ídolo que fala quando anda. Animado, é uma criatura de som vivo: sem vínculo, luta com o próprio dano e volta ao normal quando o combate acaba.</p>"
+      "description": "<p>Um pequeno ídolo que fala quando anda. Animado, é uma criatura sem vínculo (os números de um pós-mortal defumado, ou outra que o Mediador escolher) que luta com o próprio dano e volta ao normal quando o combate acaba.</p>"
     },
     "Gloaming Lantern": {
       "name": "Lanterna do Crepúsculo",
@@ -415,7 +412,7 @@
     },
     "Deathsight Monocle": {
       "name": "Monóculo da Morte",
-      "description": "<p>Uma lente polida do olho de um pós-mortal. Os mortos são mais fáceis de ver que os vivos.</p>",
+      "description": "<p>Uma lente polida do olho de um pós-mortal. No escuro ela mostra todo corpo perto de você, quente ou frio.</p>",
       "effects": {
         "Deathsight Monocle": {
           "name": "Monóculo da Morte"
@@ -651,7 +648,7 @@
     },
     "Rust Blood": {
       "name": "Sangue de Ferrugem",
-      "description": "<p>O sangue tem gosto de ferro e a pele descasca como tinta velha. As armas acham as costuras.</p>",
+      "description": "<p>O sangue tem gosto de ferro e a pele descasca como tinta velha. As armas acham as costuras: 1 de armadura a menos.</p>",
       "effects": {
         "Rust Blood": {
           "name": "Sangue de Ferrugem"
