@@ -356,19 +356,19 @@
     },
     "Gravitic Winch": {
       "name": "Guincho Gravítico",
-      "description": "<p>Um arpão de guincho que puxa demais. Cada acerto arrasta o alvo para perto (lento por um round) e gasta uma volta de tensão; quando a última se vai, ele escapa e derruba você. A tensão volta após três dos seus turnos, ou com um descanso.</p>",
+      "description": "<p>Um arpão de guincho que puxa demais. Cada acerto arrasta o alvo para perto (lento por uma rodada) e gasta uma volta de tensão; quando a última se vai, ele escapa e derruba você. A tensão volta após três dos seus turnos, ou com um descanso.</p>",
       "counters": {
         "tension": "Tensão"
       },
       "triggers": {
-        "The harpoon drags it in: slowed for a round": "O arpão o arrasta para perto: lento por um round",
+        "The harpoon drags it in: slowed for a round": "O arpão o arrasta para perto: lento por uma rodada",
         "Spend a turn of tension": "Gasta uma volta de tensão",
         "It slips: you are prone": "Escapa: você cai"
       }
     },
     "Kindly Flame Projector": {
       "name": "Projetor de Chama Bondosa",
-      "description": "<p>Um projetor veicular que ergue uma parede de fogo brando. Uma linha de uma quadra de largura por três rounds; quem estiver dentro faz uma salvaguarda de Rapidez (difícil) ou sofre 1d6 e queima por dois rounds. Ilumina o alcance da parede.</p>"
+      "description": "<p>Um projetor veicular que ergue uma parede de fogo brando. Uma linha de uma quadra de largura por três rodadas; quem estiver dentro faz uma salvaguarda de Rapidez (difícil) ou sofre 1d6 e queima por duas rodadas. Ilumina o alcance da parede.</p>"
     },
     "Chorus Bell Shotgun": {
       "name": "Espingarda Sino-Coral",
@@ -384,7 +384,7 @@
     },
     "Cinder Brand": {
       "name": "Ferro de Brasa",
-      "description": "<p>Um ferro que come as próprias cargas. Empodere-o (1 carga) para ×2 de dano e um passo de dado (até d10) por três rounds.</p>"
+      "description": "<p>Um ferro que come as próprias cargas. Empodere-o (1 carga) para ×2 de dano e um passo de dado (até d10) por três rodadas.</p>"
     },
     "Anvil of the Last Word": {
       "name": "Bigorna da Última Palavra",

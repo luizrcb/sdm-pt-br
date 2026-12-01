@@ -270,7 +270,7 @@
     },
     "Miasma of the Unwell": {
       "name": "Miasma dos Enfermos",
-      "description": "<p>Um pote de ar ruim. Enquanto tiver cargas, inimigos próximos perdem 1 de defesa e sofrem 1d4 por round; também afeta você e ignora paredes. Gasta uma carga por round.</p>",
+      "description": "<p>Um pote de ar ruim. Enquanto tiver cargas, inimigos próximos perdem 1 de defesa e sofrem 1d4 por rodada; também afeta você e ignora paredes. Gasta uma carga por rodada.</p>",
       "effects": {
         "Bad Air": {
           "name": "Ar Ruim"
@@ -279,7 +279,7 @@
     },
     "Horn of the Patient Herd": {
       "name": "Chifre da Manada Paciente",
-      "description": "<p>Um chifre que chama dois pássaros carniceiros por três rounds, até quatro de uma vez. São colocados à mão, do seu lado, e partem quando você cai.</p>"
+      "description": "<p>Um chifre que chama dois pássaros carniceiros por três rodadas, até quatro de uma vez. São colocados à mão, do seu lado, e partem quando você cai.</p>"
     },
     "Reliquary of the Risen Choir": {
       "name": "Relicário do Coro Erguido",
@@ -299,7 +299,7 @@
     },
     "Acid Bulb": {
       "name": "Bulbo Ácido",
-      "description": "<p>Um bulbo de barro com ácido verde, armado para quebrar sob uma bota. Coloque-o: quem entrar faz uma salvaguarda de Rapidez ou sofre 1d6 e fica corroído por três rounds.</p>"
+      "description": "<p>Um bulbo de barro com ácido verde, armado para quebrar sob uma bota. Coloque-o: quem entrar faz uma salvaguarda de Rapidez ou sofre 1d6 e fica corroído por três rodadas.</p>"
     },
     "Adrenal Node": {
       "name": "Nódulo Adrenal",
@@ -358,7 +358,7 @@
     },
     "Bone Whistle": {
       "name": "Apito de Osso",
-      "description": "<p>Um apito talhado do dedo de um servo. Sopre e o servo morto mais próximo responde, por três rounds.</p>"
+      "description": "<p>Um apito talhado do dedo de um servo. Sopre e o servo morto mais próximo responde, por três rodadas.</p>"
     },
     "Bottle Ooze": {
       "name": "Lodo de Garrafa",
@@ -503,11 +503,11 @@
     },
     "Gravitic Snare": {
       "name": "Armadilha Gravítica",
-      "description": "<p>Uma pequena placa gravítica fincada no chão; puxa tudo o que atravessa. Coloque-a: quem entrar faz uma salvaguarda de Resistência ou sofre 1d4 e fica lento por três rounds.</p>"
+      "description": "<p>Uma pequena placa gravítica fincada no chão; puxa tudo o que atravessa. Coloque-a: quem entrar faz uma salvaguarda de Resistência ou sofre 1d4 e fica lento por três rodadas.</p>"
     },
     "Hive Jar": {
       "name": "Jarro de Enxame",
-      "description": "<p>Um jarro tampado de asas furiosas. Quebre-o e o enxame trabalha para você por dois rounds, se concordar.</p>"
+      "description": "<p>Um jarro tampado de asas furiosas. Quebre-o e o enxame trabalha para você por duas rodadas, se concordar.</p>"
     },
     "Hollow Lungs": {
       "name": "Pulmões Ocos",
@@ -542,7 +542,7 @@
     },
     "Kennel Whistle": {
       "name": "Apito de Canil",
-      "description": "<p>Um apito de cães que ainda significa algo para os cães. Chama dois cães dos ermos por três rounds.</p>"
+      "description": "<p>Um apito de cães que ainda significa algo para os cães. Chama dois cães dos ermos por três rodadas.</p>"
     },
     "Latrine Kit": {
       "name": "Kit de Latrina",
@@ -597,7 +597,7 @@
     },
     "Needle Snare": {
       "name": "Armadilha de Agulha",
-      "description": "<p>Um fio frouxo e uma mola; a agulha foi mergulhada em algo velho. Coloque-a: quem entrar faz uma salvaguarda de Rapidez ou sofre 1d4 e fica envenenado por dois rounds.</p>"
+      "description": "<p>Um fio frouxo e uma mola; a agulha foi mergulhada em algo velho. Coloque-a: quem entrar faz uma salvaguarda de Rapidez ou sofre 1d4 e fica envenenado por duas rodadas.</p>"
     },
     "Noösphere Jack": {
       "name": "Tomada Noosférica",
@@ -711,7 +711,7 @@
     },
     "Spore Vent": {
       "name": "Respiro de Esporos",
-      "description": "<p>Um respiradouro de poeira laranja tapado com barro. Pise, e ele respira. Coloque-o: quem entrar faz uma salvaguarda de Resistência ou fica nauseado por três rounds.</p>"
+      "description": "<p>Um respiradouro de poeira laranja tapado com barro. Pise, e ele respira. Coloque-o: quem entrar faz uma salvaguarda de Resistência ou fica nauseado por três rodadas.</p>"
     },
     "Sump Cat": {
       "name": "Gato de Esgoto",

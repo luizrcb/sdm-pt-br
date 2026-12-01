@@ -612,7 +612,7 @@
     },
     "Verdant Collapse": {
       "name": "Colapso Verdejante",
-      "description": "<p><em>O chão se abre numa linha verde.</em> Uma linha de uma quadra de largura, média; quem estiver dentro sofre 2d6 e fica contido por um round. Dura dois rounds; sobrecarregado, fica grande e rola 4d6.</p>",
+      "description": "<p><em>O chão se abre numa linha verde.</em> Uma linha de uma quadra de largura, média; quem estiver dentro sofre 2d6 e fica contido por uma rodada. Dura duas rodadas; sobrecarregado, fica grande e rola 4d6.</p>",
       "range": "médio",
       "target": "uma linha",
       "duration": "2 rodadas",
@@ -620,7 +620,7 @@
     },
     "Sunset Engine": {
       "name": "Motor do Ocaso",
-      "description": "<p><em>Um pequeno sol em cone.</em> Inimigos fazem uma salvaguarda de Rapidez (difícil) ou sofrem 3d6; um sucesso reduz pela metade. Dura um round e brilha; sobrecarregado, o cone fica médio e alcança 7 unidades.</p>",
+      "description": "<p><em>Um pequeno sol em cone.</em> Inimigos fazem uma salvaguarda de Rapidez (difícil) ou sofrem 3d6; um sucesso reduz pela metade. Dura uma rodada e brilha; sobrecarregado, o cone fica médio e alcança 7 unidades.</p>",
       "range": "médio",
       "target": "um cone",
       "duration": "1 rodada",

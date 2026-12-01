@@ -1278,7 +1278,7 @@
       "items": {
         "Breath of Soil": {
           "name": "Sopro de Solo",
-          "description": "Cone: 2d6 e agarrado por dois rounds (salvaguarda de Rapidez reduz à metade)."
+          "description": "Cone: 2d6 e agarrado por duas rodadas (salvaguarda de Rapidez reduz à metade)."
         },
         "Burrow": {
           "name": "Escavar",
@@ -1317,7 +1317,7 @@
       "items": {
         "Bodyguard": {
           "name": "Guarda-Costas",
-          "description": "Um ataque contra ele a cada round pode ser recebido por um guarda (o guarda está ao alcance)."
+          "description": "Um ataque contra ele a cada rodada pode ser recebido por um guarda (o guarda está ao alcance)."
         },
         "Appraise": {
           "name": "Avaliar",
@@ -1336,7 +1336,7 @@
         },
         "Spike Volley": {
           "name": "Salva de Espinhos",
-          "description": "A cada dois rounds: 1d6 para todos à frente, no alcance curto (salvaguarda de Rapidez reduz à metade)."
+          "description": "A cada duas rodadas: 1d6 para todos à frente, no alcance curto (salvaguarda de Rapidez reduz à metade)."
         }
       }
     },
@@ -1377,7 +1377,7 @@
       "items": {
         "Pendle Silk": {
           "name": "Seda Pendle",
-          "description": "Um acerto: salvaguarda de Rapidez ou fica agarrado na seda por dois rounds."
+          "description": "Um acerto: salvaguarda de Rapidez ou fica agarrado na seda por duas rodadas."
         },
         "Wall Walker": {
           "name": "Andarilha de Paredes",
@@ -1396,7 +1396,7 @@
         },
         "Warden's Arms": {
           "name": "Armas do Guardião",
-          "description": "Dois ataques por round: uma lâmina e uma palavra."
+          "description": "Dois ataques por rodada: uma lâmina e uma palavra."
         }
       }
     },
@@ -1486,7 +1486,7 @@
         },
         "Soil Breath": {
           "name": "Sopro de Solo",
-          "description": "Cone: 2d6 e agarrado por um round (salvaguarda de Rapidez reduz à metade e evita)."
+          "description": "Cone: 2d6 e agarrado por uma rodada (salvaguarda de Rapidez reduz à metade e evita)."
         }
       }
     },
