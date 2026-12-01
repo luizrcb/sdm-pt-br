@@ -29,7 +29,7 @@
     "Extra": "Extras",
     "Autofac": "Autofac",
     "Cat Lord": "Senhor dos Gatos",
-    "Pengling": "Pinguling",
+    "Pengling": "Lingulingo",
     "Fetish": "Fetiche",
     "Great Folk": "Grande Povo",
     "Marmotfolk": "Povo-Marmota",
@@ -1323,11 +1323,11 @@
       "description": "<p>Um personagem secundário, geralmente humano, cuja vida é alimentar, escovar e cuidar de você. Ele carrega suas coisas, abre suas portas e fala por você.</p>"
     },
     "0. Pengling": {
-      "name": "0. Pinguling",
+      "name": "0. Lingulingo",
       "description": "<p>Gente-pássaro das cidades de gelo que navegam o Mar-Todo: nenhum de vocês passa de um metro e vinte, e cada um é duas vezes mais barulhento e quatro vezes mais curioso do que se espera. Você nada bem e prende a respiração por uma hora, debaixo d’água ou no vazio. Uma saia carnuda e fofa segura o frio e faz suas pernas parecerem mais curtas do que são: você corre mal e caminha para sempre. Você só come carne, e nunca aceita bem um não.</p><p><span style=\"text-decoration:underline\">Metade (5 mochilas) do peso de um humano.</span></p><p>Seus dons mantêm o mundo gentil ao seu redor: você é insuportavelmente fofo, carrega um campo de decência e um véu de decoro cósmico.</p>",
       "effects": {
         "Pengling": {
-          "name": "Pinguling"
+          "name": "Lingulingo"
         }
       }
     },
