@@ -21,6 +21,14 @@ Para o beta 1.12 do sistema WTF (v1.11.90-beta). No sistema v1.11.0 os itens nov
 - Radiação é dano **radiante** (os textos continuam dizendo radiação): a aura do Fantasma de Radiação (1 por rodada), o Chifre Radiotérmico e o Blue God Blaster usam radiant; Loção UV e Endurecido dão metade e o Vedado é imune. Novos tipos no sistema: **Veneno**, **Sônico** e **Forçafixa** (stuckforce); tipos lidos do texto (pistola EM, lanças de feixe, emissor antimecânico: elétrico; Wandgun Âmbar: fogo; Canhão de Vidro: veneno; Bastão de Cerco Cristalino: necrótico; Cut the Sky, escudo e tarja de luz sólida, atuador de portão: forçafixa; granadas de fragmentação e arpão: perfurante); consumíveis têm **Tipo** ao lado de Dano (Glassbite e Sump Adder Venom: veneno); Esqueleto Brilhante ganhou +3 por grau (3 × rank) nas rolagens de corrupção
 - Tradução dos traços de espécie do Bestiário, na pasta **Extras**: Autofac, Senhor dos Gatos, Fetiche, Grande Povo, Povo-Marmota, Príncipe de Porcelana, Fantasma de Radiação, Quartoling, Espectro Sátrapa, Neonmade das Estepes, Ultra, Vech, Mevo (o *Vome* do original), Pós-Mortal e o Sintético (o golem do Bestiário), com os traços de PC numerados (telepatia felina, afinidade com ossos, corpos de cristal, tomador de corpos, energia do sol, sistema especialista…) e os efeitos de tamanho e de capacidade; a meio-linga pesa metade de um humano (5 mochilas) e o quartoling um quarto (2,5)
 - Picareta de Plantação: o ×4 contra mevos agora é automático (dano contra a etiqueta *vome*), sem o efeito para ligar à mão
+- **Pingulingos** (traços, pasta **Extras**): a origem, *Fofura Insuportável*, *Campo de Decência* e *Véu do Decoro Cósmico*
+- **Queima de Carne** tem um Uso: o efeito *Rápido por um dia* traduzido
+- Revisão do compêndio: Pipa de Pulso com uma carga, Manto do Vigia −1 de defesa, Óleo de Túmulo com dano dobrado contra mortos-vivos, Sangue de Ferrugem tira armadura, Esporos de Pulmão-Ferrugem também envenenam (1d4), Relicário sem o 1d6 solto, Monóculo da Morte, Ídolo Tagarela e Pipa Sombria com o texto do que fazem
+- Fantasma de Radiação, Vech e Sintético dizem que são recomendados para NPCs (jogadores só com a aprovação do Mediador)
+- Textos dos gatilhos novos: Sede de Sangue (recupera 1d6 ao matar), Toque Fumegante (incendeia, salvaguarda) e Mordida Narcótica (faz dormir, salvaguarda)
+- Descrições dos efeitos do Óleo de Túmulo e do Manto do Vigia, que estavam em inglês
+- **rodada** em vez de *round* em todo o compêndio, e **quadrado** (casa do grid) em vez de *quadra*
+- Inquisition Squirtgun sem o espaço duplo no nome (a chave da tradução acompanha o sistema)
 
 ## v0.6.0
 
