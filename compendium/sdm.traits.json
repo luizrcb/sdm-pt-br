@@ -1403,7 +1403,13 @@
     },
     "4. Fleshburn": {
       "name": "4. Queima de Carne",
-      "description": "<p>Queime sua própria biomassa por velocidade: gaste 1d6 − 1 de vida para ter o traço Rápido por um dia.</p>"
+      "description": "<p>Queime sua própria biomassa por velocidade: gaste 1d6 − 1 de vida para ter o traço Rápido por um dia.</p>",
+      "effects": {
+        "Fleshburn": {
+          "name": "Queima de Carne",
+          "description": "<p>Rápido por um dia: +1 de velocidade.</p>"
+        }
+      }
     },
     "5. Assimilator": {
       "name": "5. Assimilador",
