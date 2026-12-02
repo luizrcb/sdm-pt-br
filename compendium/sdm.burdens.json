@@ -5,6 +5,10 @@
     "effects": {
       "path": "effects",
       "converter": "effectCollection"
+    },
+    "counters": {
+      "path": "system.counters",
+      "converter": "counterLabels"
     }
   },
   "entries": {
@@ -42,6 +46,13 @@
         "-1 thought": {
           "name": "-1 inteligência"
         }
+      }
+    },
+    "Marked by the Rotting God": {
+      "name": "Marcado pelo Deus Podre",
+      "description": "<p>O Deus Podre marcou você. Cada vez que volta da morte, acrescente a próxima marca (aumente <em>Marcas</em>). Há quem diga que as marcas são dádivas; os sábios sabem que vidas longas e decadentes são outra maldição.</p><ol><li>O leite azeda ao seu toque.</li><li>Cães e gatos sentem repulsa por você.</li><li>As plantas murcham na sua presença.</li><li>Larvas crescem nas suas pegadas e na sua pele.</li><li>A pestilência segue seu hálito.</li><li>Seus olhos ficam brancos, mas ainda enxergam, e seu toque carrega uma maldição incômoda.</li><li>Objetos inanimados envelhecem e apodrecem na sua presença.</li></ol>",
+      "counters": {
+        "marks": "Marcas"
       }
     }
   }

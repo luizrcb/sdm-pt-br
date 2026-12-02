@@ -42,7 +42,8 @@
     "Vech": "Vech",
     "Vome": "Mevo",
     "Post-Mortal": "Pós-Mortal",
-    "Synthetic": "Sintético"
+    "Synthetic": "Sintético",
+    "Death": "Morte"
   },
   "mapping": {
     "description": "system.description",
@@ -191,7 +192,8 @@
     },
     "0. Weapon": {
       "name": "0. Arma",
-      "description": "<p>Coisa mais preciosa, presente para a humanidade! Empunhe retórica, persuasão, manipulação e verdadeiros poderes psíquicos. Use humanos e ferramentas como você. Além disso, gaste um dado heroico para parecer sem valor.</p>"
+      "description": "<p>Coisa mais preciosa, presente para a humanidade! Empunhe retórica, persuasão, manipulação e verdadeiros poderes psíquicos. Use humanos e ferramentas como você. Além disso, gaste um dado heroico para parecer sem valor.</p><p><span style=\"text-decoration:underline\">Um objeto: 1 mochila, sem força, resistência ou rapidez, e sem itens — seu portador tem tudo isso. Mais um espaço de companheiro, para o seu portador.</span></p>",
+      "effects": {"Weapon body": {"name": "Corpo de arma", "description": "<p>Um objeto: 1 mochila (Dente do Verme-Raiz e O Anel Duro: 1 carteira; Arma Grande: 3 mochilas), sem força, resistência ou rapidez, e não carrega itens.</p>"}}
     },
     "0. Wizard": {
       "name": "0. Mago",
@@ -1449,7 +1451,30 @@
     "2. Hunted": {
       "name": "2. Caçado",
       "description": "<p>Seu corpo vale uma fortuna: cérebro de joia, ossos de metal raro, coração de motor velhatec, carne sintética. Sucateiros e engenheiros magos virão atrás dele.</p>"
+    },
+    "0. Bearer": {
+      "name": "0. Portador",
+      "description": "<p>Um humano ou animal escolhido pelo destino ou pelo acaso para carregar a arma, seu coadjuvante. Você tem força, resistência e rapidez; a arma pensa por você. Invista xp em você como na arma.</p><p><span style=\"text-decoration:underline\">Sem carisma, aura ou inteligência: a arma tem tudo isso.</span></p>",
+      "effects": {
+        "Bearer mind": {
+          "name": "Mente da arma",
+          "description": "<p>Sem carisma, aura ou inteligência: a arma tem tudo isso.</p>"
+        }
+      }
+    },
+    "0. Ba-Zombie": {
+      "name": "0. Ba-Zumbi",
+      "description": "<p>Sua alma (ka) se foi, queimada de volta no Fogo-Total. Necromancia, maquinário ou puro rancor mantêm sua personalidade (ba) no corpo: um ba-zumbi, um lich, uma espécie de humano-máquina. Você ainda é você, quase sempre.</p><p>Você não se cura descansando: só necromancia, óleos de embalsamar, pontos e consertos devolvem vida. Você não sangra, e o veneno não tem mais o que envenenar.</p><p><span style=\"text-decoration:underline\">Morto-vivo. Role em <em>O Retornado Está Mudado</em>.</span></p>"
+    },
+    "0. Echo": {
+      "name": "0. Eco",
+      "description": "<p>Corpo e alma se foram. Só sua personalidade (ba) resta, mantida artificialmente numa âncora: um vaso canópico, uma joia, um crânio, sua velha arma. Um fantasma, um eco de quem você era.</p><p>Você tem carisma, aura e inteligência. Quem carrega sua âncora lhe empresta o corpo: solte-o na sua ficha. Se sua âncora for destruída, você se dissipa na Mente-Total.</p><p><span style=\"text-decoration:underline\">Sem corpo: sem força, resistência ou rapidez, sem peso e sem itens. Mais um espaço de companheiro, para quem o carrega. Role em <em>O Retornado Está Mudado</em>.</span></p>",
+      "effects": {
+        "Echo (no body)": {
+          "name": "Eco (sem corpo)",
+          "description": "<p>Sem força, resistência ou rapidez (emprestadas de quem carrega sua âncora), sem peso, sem itens, mais um espaço de companheiro.</p>"
+        }
+      }
     }
-
   }
 }

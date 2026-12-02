@@ -345,7 +345,7 @@
           "name": "para e ganha 1d6 de vida"
         }
       }
-    }, 
+    },
     "Re-materialization delay": {
       "name": "Atraso de rematerialização",
       "results": {
@@ -654,6 +654,36 @@
     "Post-Mortal Subtypes": {
       "name": "Subtipos de Pós-Mortal",
       "description": "<p>Animar Cadáver: qual pós-mortal se ergue (d10).</p>"
+    },
+    "This Returned Is Changed": {
+      "name": "O Retornado Está Mudado",
+      "description": "<p>Quem volta da morte (erguido, animado, ressuscitado, um remanescente) rola uma vez.</p>",
+      "results": {
+        "1-1": {
+          "description": "Estão marcados pelo Deus Podre: a primeira das <em>Sete Marcas</em> (o leite azeda ao seu toque)."
+        },
+        "2-2": {
+          "description": "Seu rosto está escuro com a morte que viveram."
+        },
+        "3-3": {
+          "description": "Sua mente está turva com a névoa do reino das sombras."
+        },
+        "4-4": {
+          "description": "Seus instintos estão tingidos com sua reencarnação destinada."
+        },
+        "5-5": {
+          "description": "Seu corpo está ressecado pelos ventos cósmicos."
+        },
+        "6-6": {
+          "description": "Suas mãos tremem com o terror do não-ser."
+        },
+        "7-7": {
+          "description": "Tossem a poeira do limbo."
+        },
+        "8-8": {
+          "description": "Lembranças da união-com-a-existência esmagaram sua ambição."
+        }
+      }
     }
   }
 }

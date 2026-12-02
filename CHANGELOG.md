@@ -29,6 +29,9 @@ Para o beta 1.12 do sistema WTF (v1.11.90-beta). No sistema v1.11.0 os itens nov
 - Descrições dos efeitos do Óleo de Túmulo e do Manto do Vigia, que estavam em inglês
 - **rodada** em vez de *round* em todo o compêndio, e **quadrado** (casa do grid) em vez de *quadra*
 - Inquisition Squirtgun sem o espaço duplo no nome (a chave da tradução acompanha o sistema)
+- **A arma e seu portador**: tradução do *0. Portador* (efeito *Mente da arma*) e da linha nova da *0. Arma* (efeito *Corpo de arma*: 1 mochila, sem atributos físicos nem itens, mais um espaço de companheiro)
+- **Após a morte** (pasta **Morte**): os remanescentes *0. Ba-Zumbi* e *0. Eco* (efeito *Eco (sem corpo)*), a tabela *O Retornado Está Mudado* e o fardo *Marcado pelo Deus Podre*, com as sete marcas e o contador *Marcas* (fardos agora traduzem contadores)
+- **Lema de Habilidade** (item do Golem) traduzido
 
 ## v0.6.0
 

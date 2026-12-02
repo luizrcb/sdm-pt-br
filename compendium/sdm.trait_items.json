@@ -1476,6 +1476,10 @@
       "name": "Varinha-Arma Zunkwaffel",
       "triggers": {"Knocked out for a minute (save; undead)": "Nocauteado por um minuto (salvaguarda; mortos-vivos)"},
       "description": "<p>A pistola de supressão de desmortos interrompe temporariamente sua força animadora (salvaguarda ou nocauteado por um minuto).</p>"
+    },
+    "Skill Lemma": {
+      "name": "Lema de Habilidade",
+      "description": "<p>Uma atividade que você observou atentamente por um dia, codificada como um lema de habilidade num espaço de inventário. Você é habilidoso (+3) nela. Você não pode melhorar um lema de habilidade. Removê-lo leva 10 minutos.</p>"
     }
   }
 }
