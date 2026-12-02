@@ -588,7 +588,7 @@
       "overcharge": "<p>A desconexão dura [[/r 1d4]] rodadas.</p>",
       "triggers": {"Soul, mind and body disconnect for one round (save)": "Alma, mente e corpo se desconectam por uma rodada (salvaguarda)", "Soul, mind and body disconnect for 1d4 rounds (save)": "Alma, mente e corpo se desconectam por 1d4 rodadas (salvaguarda)"}
     },
-    "Lay in Wires": {
+    "Lay In Wires": {
       "name": "Fios Vivos",
       "description": "<p>Crave sua forma metálica em uma criatura e ela ganha 10 de vida. Ela perde 1 de vida por rodada pelas próximas 12 rodadas. Isso cura os vivos e reanima os mortos.</p>",
       "range": "curto",
