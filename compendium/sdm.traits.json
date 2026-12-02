@@ -58,7 +58,8 @@
     "triggers": {
       "path": "system.triggers",
       "converter": "triggerTexts"
-    }
+    },
+    "useText": "system.use.actions.text"
   },
   "entries": {
     "0. Barbarian": {
@@ -292,7 +293,8 @@
     },
     "1. Cleanser": {
       "name": "1. Purificador",
-      "description": "<p>Gaste 1 ponto de carisma ou [[/r 1d6]] de vida para terminar outro poder ou encantamento. Puf, se foi. Além disso, você pode gastar um dado heroico para purificar instantaneamente uma pequena área: uma poça estagnada de bactérias, uma cozinha de pratos sujos, um quarto de meias fedorentas, um carro de poeira, ou um santuário de maldições profanas e pichações.</p>"
+      "description": "<p>Gaste 1 ponto de carisma ou [[/r 1d6]] de vida para terminar outro poder ou encantamento. Puf, se foi. Além disso, você pode gastar um dado heroico para purificar instantaneamente uma pequena área: uma poça estagnada de bactérias, uma cozinha de pratos sujos, um quarto de meias fedorentas, um carro de poeira, ou um santuário de maldições profanas e pichações.</p>",
+      "useText": "Encerra outro poder ou encantamento"
     },
     "1. Cosmic Qanat": {
       "name": "1. Qanat Cósmico",
@@ -454,7 +456,8 @@
     },
     "2. Doombringer": {
       "name": "2. Arauto da Perdição",
-      "description": "<p>Sua mão é a mão sombria do destino. Quando você atinge uma criatura que tem nível inferior ao da sua arma (seu mestre), ela é imediatamente derrotada, sem necessidade de rolagem de dano.</p>"
+      "description": "<p>Sua mão é a mão sombria do destino. Quando você atinge uma criatura que tem nível inferior ao da sua arma (seu mestre), ela é imediatamente derrotada, sem necessidade de rolagem de dano.</p>",
+      "triggers": {"Defeated outright: lower level than your weapon": "Derrotado na hora: nível menor que o da sua arma"}
     },
     "2. Dust Rat": {
       "name": "2. Rato da Poeira",
@@ -696,7 +699,8 @@
         "Demolisher Critical Bonus": {
           "name": "Bônus de Crítico do Demolidor"
         }
-      }
+      },
+      "useText": "Demole um objeto até o tamanho de um carro compacto"
     },
     "4. Divine Blood": {
       "name": "4. Sangue Divino",

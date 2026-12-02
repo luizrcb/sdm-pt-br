@@ -39,6 +39,7 @@
       "path": "system.triggers",
       "converter": "triggerTexts"
     },
+    "useText": "system.use.actions.text",
     "boostNote": "system.boost.note"
   },
   "entries": {
@@ -161,7 +162,8 @@
 
     "Book of True Thought": {
       "name": "Livro do Pensamento Verdadeiro",
-      "description": "<p>Escrito pelo mestre do mestre, contém todas as respostas. Com ele, gaste um dado heroico para encontrar o caminho. Funciona 5 em 6 vezes.</p>"
+      "description": "<p>Escrito pelo mestre do mestre, contém todas as respostas. Com ele, gaste um dado heroico para encontrar o caminho. Funciona 5 em 6 vezes.</p>",
+      "useText": "Encontre seu caminho: funciona com 1–5"
     },
 
     "Booster Bracelet": {
@@ -1329,7 +1331,8 @@
         "Hard Ring Slot Bonus": {
           "name": "Bônus de Espaços do Anel Duro"
         }
-      }
+      },
+      "triggers": {"Lifted and throttled: loses their next action": "Erguido e estrangulado: perde a próxima ação"}
     },
     "The Humblest of Tools": {
       "name": "A Mais Humilde das Ferramentas",

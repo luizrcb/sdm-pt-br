@@ -495,7 +495,8 @@
       "range": "próximo",
       "target": "criatura ou objeto",
       "duration": "instantâneo",
-      "overcharge": "<p>eles sofrem [[/r 1d8]] de dano em vez disso.</p>"
+      "overcharge": "<p>eles sofrem [[/r 1d8]] de dano em vez disso.</p>",
+      "triggers": {"Lifted and throttled: loses their next action": "Erguido e estrangulado: perde a próxima ação"}
     },
     "Suspended Insight": {
       "name": "Insight Suspenso",
@@ -584,15 +585,18 @@
       "range": "curto",
       "target": "um",
       "duration": "instantâneo",
-      "overcharge": "<p>A desconexão dura [[/r 1d4]] rodadas.</p>"
+      "overcharge": "<p>A desconexão dura [[/r 1d4]] rodadas.</p>",
+      "triggers": {"Soul, mind and body disconnect for one round (save)": "Alma, mente e corpo se desconectam por uma rodada (salvaguarda)", "Soul, mind and body disconnect for 1d4 rounds (save)": "Alma, mente e corpo se desconectam por 1d4 rodadas (salvaguarda)"}
     },
-    "Lay In Wires": {
+    "Lay in Wires": {
       "name": "Fios Vivos",
       "description": "<p>Crave sua forma metálica em uma criatura e ela ganha 10 de vida. Ela perde 1 de vida por rodada pelas próximas 12 rodadas. Isso cura os vivos e reanima os mortos.</p>",
       "range": "curto",
       "target": "um",
       "duration": "instantâneo",
-      "overcharge": "<p>Concede 30 de vida, e o alvo perde 4 de vida por rodada.</p>"
+      "overcharge": "<p>Concede 30 de vida, e o alvo perde 4 de vida por rodada.</p>",
+      "effects": {"Wired": {"name": "Fiado", "description": "<p>Perde 1 de vida no início de cada turno seu, por 12 rodadas.</p>"}, "Wired (overcharged)": {"name": "Fiado (sobrecarregado)", "description": "<p>Perde 4 de vida no início de cada turno seu, por 12 rodadas.</p>"}},
+      "triggers": {"Gains 10 life, then loses 1 life per round for 12 rounds": "Ganha 10 de vida, depois perde 1 de vida por rodada por 12 rodadas", "Gains 30 life, then loses 4 life per round for 12 rounds": "Ganha 30 de vida, depois perde 4 de vida por rodada por 12 rodadas"}
     },
     "Sense Allegiance": {
       "name": "Sentir Lealdade",
@@ -600,7 +604,8 @@
       "range": "curto",
       "target": "um",
       "duration": "instantâneo",
-      "overcharge": "<p>A criatura maligna fica atordoada por [[/r 1d4]] rodadas quando sua mente a toca (salvaguarda).</p>"
+      "overcharge": "<p>A criatura maligna fica atordoada por [[/r 1d4]] rodadas quando sua mente a toca (salvaguarda).</p>",
+      "triggers": {"The evil creature is stunned for 1d4 rounds": "A criatura maligna fica atordoada por 1d4 rodadas"}
     },
     "Viridian Sun": {
       "name": "Sol Viridiano",
