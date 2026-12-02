@@ -28,7 +28,7 @@
     "Path of the Traveler": "Caminho do Viajante",
     "Extra": "Extras",
     "Autofac": "Autofac",
-    "Cat Lord": "Senhor dos Gatos",
+    "Cat Lord": "Lorde Felino",
     "Pengling": "Pingulingo",
     "Fetish": "Fetiche",
     "Great Folk": "Grande Povo",
@@ -1206,7 +1206,7 @@
       }
     },
     "0. Cat Lord": {
-      "name": "0. Senhor dos Gatos",
+      "name": "0. Lorde Felino",
       "description": "<p>Um gato perfeitamente comum — patas dianteiras preênseis, uma cobra no lugar da cauda e a certeza de que a Terra Púrpura pertence à sua espécie.</p><p><span style=\"text-decoration:underline\">Rapidez +3, força −2, resistência −2: defesa e iniciativa acompanham a rapidez. Um décimo do peso de um humano (1 mochila) e 2 espaços para itens a menos.</span></p><p>Seus poderes são para o seu humano: ventriloquismo, telepatia felina, o olhar que enfeitiça um humano e a mordida narcótica da sua cauda.</p>",
       "effects": {
         "Cat": {
