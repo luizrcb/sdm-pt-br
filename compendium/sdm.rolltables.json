@@ -684,6 +684,72 @@
           "description": "Lembranças da união-com-a-existência esmagaram sua ambição."
         }
       }
+    },
+    "Bearer": {
+      "name": "Portador",
+      "description": "<p>Quem é esse bronco que carrega você agora? Para um novo portador aleatório, role d20. Se estiver substituindo um portador caído, role d20 + o carisma da arma. Distribua os valores de força, rapidez e resistência como quiser. Escolha e atribua traços como de costume para um personagem do nível do portador.</p>",
+      "results": {
+        "1-1": {
+          "description": "For/Res/Rap 1, 0, 0, nível 0, 3 de vida"
+        },
+        "2-2": {
+          "description": "For/Res/Rap 2, 0, 0, nível 0, 4 de vida"
+        },
+        "3-3": {
+          "description": "For/Res/Rap 1, 1, 0, nível 0, 5 de vida"
+        },
+        "4-4": {
+          "description": "For/Res/Rap 1, 1, 1, nível 0, 6 de vida"
+        },
+        "5-5": {
+          "description": "For/Res/Rap 2, 1, 0, nível 1, 7 de vida"
+        },
+        "6-6": {
+          "description": "For/Res/Rap 2, 1, 1, nível 1, 8 de vida"
+        },
+        "7-7": {
+          "description": "For/Res/Rap 2, 2, 0, nível 1, 9 de vida"
+        },
+        "8-8": {
+          "description": "For/Res/Rap 3, 1, 0, nível 1, 10 de vida"
+        },
+        "9-9": {
+          "description": "For/Res/Rap 2, 2, 1, nível 1, 11 de vida"
+        },
+        "10-10": {
+          "description": "For/Res/Rap 3, 2, 0, nível 1, 12 de vida"
+        },
+        "11-11": {
+          "description": "For/Res/Rap 3, 1, 1, nível 1, 13 de vida"
+        },
+        "12-12": {
+          "description": "For/Res/Rap 3, 2, 1, nível 2, 14 de vida"
+        },
+        "13-13": {
+          "description": "For/Res/Rap 5, 1, 0, nível 2, 15 de vida"
+        },
+        "14-14": {
+          "description": "For/Res/Rap 2, 2, 2, nível 2, 16 de vida"
+        },
+        "15-15": {
+          "description": "For/Res/Rap 3, 3, 0, nível 2, 17 de vida"
+        },
+        "16-16": {
+          "description": "For/Res/Rap 3, 3, 2, nível 2, 18 de vida"
+        },
+        "17-17": {
+          "description": "For/Res/Rap 4, 2, 2, nível 3, 19 de vida"
+        },
+        "18-18": {
+          "description": "For/Res/Rap 4, 3, 2, nível 3, 20 de vida"
+        },
+        "19-19": {
+          "description": "For/Res/Rap 4, 3, 3, nível 3, 21 de vida"
+        },
+        "20-40": {
+          "description": "For/Res/Rap 4, 4, 4, nível 4, 22 de vida"
+        }
+      }
     }
   }
 }

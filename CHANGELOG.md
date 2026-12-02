@@ -32,6 +32,7 @@ Para o beta 1.12 do sistema WTF (v1.11.90-beta). No sistema v1.11.0 os itens nov
 - **A arma e seu portador**: tradução do *0. Portador* (efeito *Mente da arma*) e da linha nova da *0. Arma* (efeito *Corpo de arma*: 1 mochila, sem atributos físicos nem itens, mais um espaço de companheiro)
 - **Após a morte** (pasta **Morte**): os remanescentes *0. Ba-Zumbi* e *0. Eco* (efeito *Eco (sem corpo)*), a tabela *O Retornado Está Mudado* e o fardo *Marcado pelo Deus Podre*, com as sete marcas e o contador *Marcas* (fardos agora traduzem contadores)
 - **Lema de Habilidade** (item do Golem) traduzido
+- Tabela **Portador** (d20: força/resistência/rapidez, nível e vida; 20+ para o portador substituto, que rola d20 + o carisma da arma)
 
 ## v0.6.0
 
