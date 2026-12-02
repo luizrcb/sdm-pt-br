@@ -1468,7 +1468,8 @@
     },
     "0. Ba-Zombie": {
       "name": "0. Ba-Zumbi",
-      "description": "<p>Sua alma (ka) se foi, queimada de volta no Fogo-Total. Necromancia, maquinário ou puro rancor mantêm sua personalidade (ba) no corpo: um ba-zumbi, um lich, uma espécie de humano-máquina. Você ainda é você, quase sempre.</p><p>Você não se cura descansando: só necromancia, óleos de embalsamar, pontos e consertos devolvem vida. Você não sangra, e o veneno não tem mais o que envenenar.</p><p><span style=\"text-decoration:underline\">Morto-vivo. Role em <em>O Retornado Está Mudado</em>.</span></p>"
+      "description": "<p>Sua alma (ka) se foi, queimada de volta no Fogo-Total. Necromancia, maquinário ou puro rancor mantêm sua personalidade (ba) no corpo: um ba-zumbi, um lich, uma espécie de humano-máquina. Você ainda é você, quase sempre.</p><p>Você não se cura descansando: só necromancia, óleos de embalsamar, pontos e consertos devolvem vida. Você não sangra, e o veneno não tem mais o que envenenar.</p><p><span style=\"text-decoration:underline\">Morto-vivo. Role em <em>O Retornado Está Mudado</em>.</span></p>",
+      "effects": {"Dead flesh": {"name": "Carne morta", "description": "<p>Descansar não devolve vida: só necromancia, óleos de embalsamar, pontos e consertos devolvem.</p>"}}
     },
     "0. Echo": {
       "name": "0. Eco",

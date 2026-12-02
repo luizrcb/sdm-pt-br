@@ -35,6 +35,7 @@ Para o beta 1.12 do sistema WTF (v1.11.90-beta). No sistema v1.11.0 os itens nov
 - Tabela **Portador** (d20: força/resistência/rapidez, nível e vida; 20+ para o portador substituto, que rola d20 + o carisma da arma)
 - Textos da automação dos traços de Arma e Portador: Purificador, Demolidor e Livro do Pensamento Verdadeiro (texto do Uso, novo mapeamento `useText`), Arauto da Perdição, efeitos *Fiado* de Fios Vivos e os gatilhos de Fios Vivos, Curto-Circuito Ha-Ka-Ba, Suspenso na Luz (e O Anel Duro) e Sentir Lealdade
 - Fios Vivos: a chave da tradução acompanha o nome do sistema (*Lay in Wires*), que não era traduzido
+- Efeito *Carne morta* do 0. Ba-Zumbi (o descanso não devolve vida)
 
 ## v0.6.0
 
