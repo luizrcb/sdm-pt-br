@@ -205,7 +205,7 @@
       "description": "<p>Maior alcance sem sacrificar a precisão exige modificação completa do material.</p><p><strong>Custo do Mod</strong>: €200, <strong>Repetível</strong></p>"
     },
     "(1) - Damage Upgrade": {
-      "name": "(1) - Aumento de Dano",
+      "name": "(1) - Melhoria de Dano",
       "description": "<p>Aumenta o dado de dano em um passo (2d4 → 2d6 → 2d8)</p><p><strong>Custo do Mod</strong>: €100, <strong>Repetível</strong></p>"
     },
     "(2) - Hammerspace": {
