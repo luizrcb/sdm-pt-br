@@ -1,0 +1,318 @@
+{
+  "folder": "K0h87Yy73nB6vh06",
+  "name": "0. Porcelana e Ferro",
+  "type": "trait",
+  "_id": "GYAZQzQIRrdq2zqN",
+  "img": "icons/sundries/lights/lamp-tech-blue.webp",
+  "system": {
+    "readied": false,
+    "categories": [
+      "lamphead",
+      "light",
+      "glowing",
+      "machine",
+      "construct"
+    ],
+    "visualTheme": "",
+    "status": "",
+    "resources": "",
+    "counters": {},
+    "uses": {
+      "counter": "",
+      "mode": "left"
+    },
+    "works_when_run_out": false,
+    "charges": {
+      "value": 0,
+      "max": 0
+    },
+    "replenish": {
+      "value": 0,
+      "on_attack": true
+    },
+    "area": {
+      "value": "",
+      "shape": "circle",
+      "vehicle": false,
+      "affects": "everyone",
+      "tags": [],
+      "linger": false,
+      "rounds": 0,
+      "across": 0,
+      "width": 0,
+      "follows": false,
+      "resolve": "attack",
+      "save_ability": "",
+      "save_difficulty": "",
+      "save_target": 13,
+      "save_pass": "avoid",
+      "round_damage": "none",
+      "round_formula": "",
+      "round_enter": false,
+      "round_condition": "",
+      "round_condition_rounds": 1,
+      "light": "none",
+      "animation": ""
+    },
+    "range": {
+      "value": ""
+    },
+    "attack_bonus": 0,
+    "feature_save": "",
+    "feature_save_target": 13,
+    "vorpal_natural": 20,
+    "flare": {
+      "value": 0
+    },
+    "pocket": {
+      "value": 0
+    },
+    "draining": {
+      "value": 0
+    },
+    "resistant": {
+      "value": ""
+    },
+    "resistances": {
+      "double": [
+        "electric"
+      ]
+    },
+    "cost": 0,
+    "cost_frequency": "",
+    "description": "<p>Construídos nas manufaturas esquecidas do Há Muito Tempo, os Cabeças-de-Lâmpada são seres altos e esquálidos de ferro negro fundido e porcelana branca rachada. Fiação de cobre liga suas juntas expostas, e um cilindro de vidro com gás neon rodopia dentro da caixa torácica. No lugar do crânio há uma grossa lâmpada de vidro — não existem duas iguais — enquanto uma pequena tela CRT curvada no pescoço ou no peito mostra expressões pixeladas.</p><p><strong>Fisiologia sintética:</strong> você não precisa comer, respirar nem dormir, mas deve entrar em um estado de “escurecimento” de baixo consumo por 4 horas por dia para estabilizar a pressão interna do gás. É imune a venenos e doenças biológicas, mas vulnerável a surtos elétricos e ferrugem.</p><p><strong>Luminária viva:</strong> sua cabeça emite luz natural equivalente a uma tocha. Você pode diminuí-la para um brilho fraco de vela ou aumentá-la para iluminar um raio de 9 m à vontade.</p><p><strong>Fragilidade de porcelana:</strong> magia de cura e medicina normal não têm efeito sobre você. Reparar seu corpo exige ferramentas, pasta de porcelana, solda ou peças mecânicas sobressalentes durante um descanso.</p>",
+    "gm_notes": "",
+    "quantity": 1,
+    "size": {
+      "value": 1,
+      "unit": "stones"
+    },
+    "features": [],
+    "attributes": {
+      "initiative": "",
+      "level": 0,
+      "life": {
+        "value": 1,
+        "max": 1
+      },
+      "morale": 2,
+      "defense": 7,
+      "bonus": 1,
+      "damage": "1d4",
+      "damage_type": "",
+      "capacity": 1
+    },
+    "is_hallmark": false,
+    "hallmark": {
+      "level": 0,
+      "experience": "0",
+      "pending_upgrades": 0,
+      "upgrades_level": null,
+      "upgrade_notes": []
+    },
+    "container": "",
+    "capacity": {
+      "max": 1
+    },
+    "immunities": [
+      "poison",
+      "nauseated"
+    ],
+    "save_advantage": [],
+    "damage_vs": {
+      "statuses": [],
+      "tags": [],
+      "multiplier": 2
+    },
+    "boost": {
+      "enabled": false,
+      "resource": "life",
+      "cost": "",
+      "lasts": "",
+      "rounds": 1,
+      "multiplier": 1,
+      "extra": "",
+      "damage": "",
+      "steps": 0,
+      "step_max": "",
+      "note": "",
+      "mandatory": false
+    },
+    "triggers": [],
+    "removal_note": "",
+    "bond_shared": false,
+    "skill_grant": {
+      "enabled": false,
+      "name": "",
+      "rank": 1,
+      "bonus": 0,
+      "improvable": false,
+      "when": "carried"
+    },
+    "default_ability": "",
+    "tags": [
+      "lamphead",
+      "construct",
+      "machine"
+    ],
+    "type": "",
+    "learning": {
+      "sources": 0,
+      "required_successes": 0
+    },
+    "skill": {
+      "rank": 0,
+      "modifier_step": 3,
+      "modifier_bonus": 0,
+      "modifier_final": 0,
+      "custom_modifiers": false
+    },
+    "power": {
+      "img": "icons/svg/book.svg",
+      "name": "",
+      "description": "",
+      "is_dangerous": false,
+      "single_use": false,
+      "level": 1,
+      "range": "",
+      "target": "",
+      "duration": "",
+      "overcharge": "",
+      "roll_formula": "",
+      "overcharge_roll_formula": "",
+      "default_ability": "",
+      "area": "",
+      "area_shape": "circle",
+      "area_affects": "everyone",
+      "area_tags": [],
+      "area_linger": false,
+      "area_rounds": 0,
+      "area_across": 0,
+      "area_width": 0,
+      "area_overcharge": "",
+      "area_overcharge_across": 0,
+      "area_follows": false,
+      "area_resolve": "attack",
+      "area_save_ability": "",
+      "area_save_difficulty": "",
+      "area_save_target": 13,
+      "area_save_pass": "avoid",
+      "area_round_damage": "none",
+      "area_round_formula": "",
+      "area_round_enter": false,
+      "area_round_condition": "",
+      "area_round_condition_rounds": 1,
+      "area_light": "none",
+      "area_animation": "",
+      "damage_type": "",
+      "ignores": "",
+      "visualTheme": "",
+      "light": {
+        "preset": "none",
+        "bright": 4,
+        "dim": 8,
+        "color": "#ff9329",
+        "animation": "torch",
+        "speed": 5,
+        "intensity": 5
+      }
+    },
+    "cure_steps": {
+      "completed": 0,
+      "required": 0
+    },
+    "pet": "",
+    "light": {
+      "preset": "torch",
+      "bright": 4,
+      "dim": 8,
+      "color": "#ff9329",
+      "animation": "torch",
+      "speed": 5,
+      "intensity": 5
+    },
+    "use": {
+      "enabled": false,
+      "cost_life": "",
+      "cost_hero_dice": "",
+      "cost_ability": "",
+      "cost_ability_amount": "",
+      "cost_ability_or": "",
+      "cost_either": false,
+      "self": true,
+      "tags": [],
+      "except_tags": [],
+      "actions": {},
+      "duration": {
+        "value": null,
+        "units": ""
+      }
+    }
+  },
+  "effects": [
+    {
+      "name": "Reparo de porcelana",
+      "origin": null,
+      "img": "icons/sundries/lights/lamp-tech-blue.webp",
+      "_id": "blScX2LGmvUV0ld7",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.rest_no_life",
+            "value": true,
+            "priority": null,
+            "type": "override",
+            "phase": "initial"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>Repouso não devolve vida: só ferramentas, pasta de porcelana, solda e peças de reposição reparam você.</p>",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.11.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "showIcon": 1,
+      "folder": null,
+      "start": null,
+      "_key": "!items.effects!GYAZQzQIRrdq2zqN.blScX2LGmvUV0ld7"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "9thwXNVwSJ5wVnur": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.11.0",
+    "createdTime": 1796343083497,
+    "modifiedTime": 1796343083497,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!GYAZQzQIRrdq2zqN"
+}

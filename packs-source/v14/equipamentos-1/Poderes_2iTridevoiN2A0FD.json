@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "Poderes",
+  "color": null,
+  "sorting": "a",
+  "_id": "2iTridevoiN2A0FD",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "sdm",
+    "systemVersion": "1.5.6",
+    "createdTime": 1788724726269,
+    "modifiedTime": 1788724726269,
+    "lastModifiedBy": "9thwXNVwSJ5wVnur",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!2iTridevoiN2A0FD"
+}

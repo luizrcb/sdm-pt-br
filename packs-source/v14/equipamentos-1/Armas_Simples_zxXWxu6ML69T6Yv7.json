@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "Armas Simples",
+  "color": null,
+  "sorting": "a",
+  "_id": "zxXWxu6ML69T6Yv7",
+  "description": "",
+  "sort": 700000,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "sdm",
+    "systemVersion": "1.5.1",
+    "createdTime": 1788366915820,
+    "modifiedTime": 1788531629787,
+    "lastModifiedBy": "9thwXNVwSJ5wVnur",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!zxXWxu6ML69T6Yv7"
+}

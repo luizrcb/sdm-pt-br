@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "Pets",
+  "color": null,
+  "sorting": "a",
+  "_id": "GvcNyLMAygTCDf2s",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497027768,
+    "modifiedTime": 1796497027768,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!GvcNyLMAygTCDf2s"
+}

@@ -1,0 +1,131 @@
+{
+  "folder": "yEtBQaZE4MSjtxgY",
+  "name": "Maça de Cerâmica",
+  "type": "gear",
+  "_id": "AbBGTsMYcG6R3VrC",
+  "img": "icons/weapons/maces/mace-round-ornate-purple.webp",
+  "system": {
+    "readied": false,
+    "categories": [],
+    "status": "",
+    "resources": "",
+    "charges": {
+      "value": 0,
+      "max": 0
+    },
+    "replenish": {
+      "value": 0
+    },
+    "area": {
+      "value": ""
+    },
+    "flare": {
+      "value": 0
+    },
+    "pocket": {
+      "value": 0
+    },
+    "resistant": {
+      "value": ""
+    },
+    "cost": 300,
+    "cost_frequency": "",
+    "description": "<p>Ignora resistências de dano. Bem quista entre os Príncipes da Porcelana.</p>",
+    "quantity": 1,
+    "size": {
+      "value": 1,
+      "unit": "stones"
+    },
+    "features": [],
+    "attributes": {
+      "initiative": "",
+      "level": 0,
+      "life": {
+        "value": 1,
+        "max": 1
+      },
+      "morale": 2,
+      "defense": 7,
+      "bonus": 1,
+      "damage": "1d4",
+      "capacity": 1
+    },
+    "is_hallmark": false,
+    "hallmark": {
+      "level": 0,
+      "experience": "0"
+    },
+    "container": "",
+    "capacity": {
+      "max": 1
+    },
+    "type": "weapon",
+    "starting_kit": false,
+    "is_supply": false,
+    "supply_type": "",
+    "packed_remaining_items": 10,
+    "power": {
+      "img": "icons/svg/fire.svg",
+      "name": "",
+      "description": "",
+      "is_dangerous": false,
+      "level": 1,
+      "range": "",
+      "target": "",
+      "duration": "",
+      "overcharge": "",
+      "roll_formula": "",
+      "overcharge_roll_formula": ""
+    },
+    "powers_current_index": 0,
+    "max_powers": 12,
+    "powers": [],
+    "armor": {
+      "value": 0,
+      "type": "",
+      "cumbersome": false,
+      "powered": null
+    },
+    "ward": {
+      "value": 0,
+      "type": "",
+      "armor": 0
+    },
+    "weapon": {
+      "damage": {
+        "base": "1d10",
+        "versatile": "1d4",
+        "bonus": "",
+        "type": "blunt",
+        "ignores": "resistances"
+      },
+      "range": "close",
+      "versatile": false
+    },
+    "cure_steps": {
+      "completed": 0,
+      "required": 0
+    },
+    "pet": "",
+    "default_ability": ""
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "9thwXNVwSJ5wVnur": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "sdm",
+    "systemVersion": "1.5.1",
+    "createdTime": 1788366318462,
+    "modifiedTime": 1788366623754,
+    "lastModifiedBy": "9thwXNVwSJ5wVnur",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!AbBGTsMYcG6R3VrC"
+}

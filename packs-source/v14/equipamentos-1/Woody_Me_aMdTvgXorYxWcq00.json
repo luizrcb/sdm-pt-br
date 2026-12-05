@@ -1,0 +1,294 @@
+{
+  "folder": "YZsXbMwKPGajwcuB",
+  "name": "Woody Me™",
+  "type": "gear",
+  "_id": "aMdTvgXorYxWcq00",
+  "img": "icons/environment/creatures/golem-stone-purple.webp",
+  "system": {
+    "readied": false,
+    "categories": [],
+    "status": "",
+    "resources": "",
+    "charges": {
+      "value": 0,
+      "max": 0
+    },
+    "replenish": {
+      "value": 0,
+      "on_attack": true
+    },
+    "area": {
+      "value": "",
+      "shape": "circle",
+      "vehicle": false,
+      "affects": "everyone",
+      "tags": [],
+      "linger": false,
+      "rounds": 0,
+      "across": 0,
+      "width": 0,
+      "follows": false,
+      "resolve": "attack",
+      "save_ability": "",
+      "save_difficulty": "",
+      "save_target": 13,
+      "save_pass": "avoid",
+      "round_damage": "none",
+      "round_formula": "",
+      "round_enter": false,
+      "round_condition": "",
+      "round_condition_rounds": 1,
+      "light": "none",
+      "animation": ""
+    },
+    "flare": {
+      "value": 0
+    },
+    "pocket": {
+      "value": 0
+    },
+    "resistant": {
+      "value": ""
+    },
+    "cost": 500,
+    "cost_frequency": "",
+    "description": "<p>Um golem de madeira lamelar sob medida, escravizado para esconder sua carne humana vulnerável. Improvável que adquira vontade própria enquanto estiver em uso. 15 de vida, Armadura +3, +2 de Força.</p>",
+    "quantity": 1,
+    "size": {
+      "value": 3,
+      "unit": "stones"
+    },
+    "features": [],
+    "attributes": {
+      "initiative": "",
+      "level": 0,
+      "life": {
+        "value": 15,
+        "max": 15
+      },
+      "morale": 2,
+      "defense": 7,
+      "bonus": 1,
+      "damage": "1d4",
+      "damage_type": "",
+      "capacity": 1
+    },
+    "is_hallmark": false,
+    "hallmark": {
+      "level": 0,
+      "experience": "0",
+      "pending_upgrades": 0,
+      "upgrades_level": null,
+      "upgrade_notes": []
+    },
+    "container": "",
+    "capacity": {
+      "max": 1
+    },
+    "type": "armor",
+    "starting_kit": false,
+    "is_supply": false,
+    "supply_type": "",
+    "packed_remaining_items": 10,
+    "power": {
+      "img": "icons/svg/fire.svg",
+      "name": "",
+      "description": "",
+      "is_dangerous": false,
+      "level": 1,
+      "range": "",
+      "target": "",
+      "duration": "",
+      "overcharge": "",
+      "roll_formula": "",
+      "overcharge_roll_formula": ""
+    },
+    "powers_current_index": 0,
+    "max_powers": 3,
+    "powers": [],
+    "armor": {
+      "value": 3,
+      "type": "golem",
+      "cumbersome": false,
+      "powered": null
+    },
+    "ward": {
+      "value": 0,
+      "type": "",
+      "armor": 0
+    },
+    "weapon": {
+      "damage": {
+        "base": "1d4",
+        "versatile": "1d4",
+        "bonus": "",
+        "type": "",
+        "ignores": ""
+      },
+      "range": "",
+      "versatile": false,
+      "melee": {
+        "enabled": false,
+        "damage": "",
+        "type": "",
+        "label": ""
+      },
+      "splash": "",
+      "splash_damage": "formula",
+      "splash_shape": "around",
+      "splash_size": "small",
+      "splash_across": 0,
+      "splash_affects": "everyone"
+    },
+    "cure_steps": {
+      "completed": 0,
+      "required": 0
+    },
+    "pet": "",
+    "visualTheme": "",
+    "counters": {},
+    "uses": {
+      "counter": "",
+      "mode": "left"
+    },
+    "works_when_run_out": false,
+    "range": {
+      "value": ""
+    },
+    "attack_bonus": 0,
+    "feature_save": "",
+    "feature_save_target": 13,
+    "vorpal_natural": 20,
+    "draining": {
+      "value": 0
+    },
+    "resistances": {},
+    "gm_notes": "",
+    "animation": {
+      "table": "",
+      "mode": "energy",
+      "actor": "",
+      "active": false,
+      "endWithCombat": false,
+      "linked": true,
+      "chargeCost": 0,
+      "usageRoll": false,
+      "size": {
+        "value": 1,
+        "unit": "sacks"
+      },
+      "speed": 0,
+      "damageSource": "auto",
+      "filled": false
+    },
+    "once_ability": "",
+    "default_ability": "",
+    "skill_grant": {
+      "enabled": false,
+      "name": "",
+      "rank": 1,
+      "bonus": 0,
+      "improvable": false,
+      "when": "carried"
+    },
+    "removal_note": "",
+    "immunities": [],
+    "bond_shared": false,
+    "save_advantage": [],
+    "damage_vs": {
+      "statuses": [],
+      "tags": [],
+      "multiplier": 2
+    },
+    "light": {
+      "preset": "",
+      "bright": 4,
+      "dim": 8,
+      "color": "#ff9329",
+      "animation": "torch",
+      "speed": 5,
+      "intensity": 5
+    },
+    "boost": {
+      "enabled": false,
+      "resource": "life",
+      "cost": "",
+      "lasts": "",
+      "rounds": 1,
+      "multiplier": 1,
+      "extra": "",
+      "damage": "",
+      "steps": 0,
+      "step_max": "",
+      "note": "",
+      "mandatory": false
+    },
+    "triggers": []
+  },
+  "effects": [
+    {
+      "name": "Woody Me™",
+      "origin": null,
+      "img": "icons/svg/aura.svg",
+      "_id": "RWXBAlPEhLK5Ux33",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.abilities.str.bonus",
+            "value": 2,
+            "priority": null,
+            "type": "add",
+            "phase": "initial"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.11.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "showIcon": 1,
+      "folder": null,
+      "start": null,
+      "_key": "!items.effects!aMdTvgXorYxWcq00.RWXBAlPEhLK5Ux33"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "9thwXNVwSJ5wVnur": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.11.0",
+    "createdTime": 1796337572887,
+    "modifiedTime": 1796337572887,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!aMdTvgXorYxWcq00"
+}

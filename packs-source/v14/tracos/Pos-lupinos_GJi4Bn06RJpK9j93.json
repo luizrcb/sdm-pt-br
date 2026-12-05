@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "Pós-lupinos",
+  "color": null,
+  "sorting": "a",
+  "_id": "GJi4Bn06RJpK9j93",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.11.0",
+    "createdTime": 1796368956396,
+    "modifiedTime": 1796368956396,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!GJi4Bn06RJpK9j93"
+}

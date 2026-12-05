@@ -1,0 +1,277 @@
+{
+  "folder": "K0h87Yy73nB6vh06",
+  "name": "6. Vazio Ultravioleta",
+  "type": "trait",
+  "_id": "XYBKNS8iv3QgD0ui",
+  "img": "icons/magic/light/beam-rays-teal-purple-large.webp",
+  "system": {
+    "readied": false,
+    "categories": [
+      "lamphead",
+      "void",
+      "perception",
+      "light"
+    ],
+    "visualTheme": "",
+    "status": "",
+    "resources": "",
+    "counters": {
+      "visao": {
+        "label": "Visão estelar",
+        "value": 1,
+        "max": 1,
+        "reset_value": 1,
+        "reset_on_combat_end": false,
+        "reset_each": "day",
+        "hero_die": false,
+        "cooldown": null,
+        "cooldown_unit": "round",
+        "cooldown_from": "use",
+        "cooldown_left": 0
+      }
+    },
+    "uses": {
+      "counter": "",
+      "mode": "left"
+    },
+    "works_when_run_out": false,
+    "charges": {
+      "value": 0,
+      "max": 0
+    },
+    "replenish": {
+      "value": 0,
+      "on_attack": true
+    },
+    "area": {
+      "value": "",
+      "shape": "circle",
+      "vehicle": false,
+      "affects": "everyone",
+      "tags": [],
+      "linger": false,
+      "rounds": 0,
+      "across": 0,
+      "width": 0,
+      "follows": false,
+      "resolve": "attack",
+      "save_ability": "",
+      "save_difficulty": "",
+      "save_target": 13,
+      "save_pass": "avoid",
+      "round_damage": "none",
+      "round_formula": "",
+      "round_enter": false,
+      "round_condition": "",
+      "round_condition_rounds": 1,
+      "light": "none",
+      "animation": ""
+    },
+    "range": {
+      "value": ""
+    },
+    "attack_bonus": 0,
+    "feature_save": "",
+    "feature_save_target": 13,
+    "vorpal_natural": 20,
+    "flare": {
+      "value": 0
+    },
+    "pocket": {
+      "value": 0
+    },
+    "draining": {
+      "value": 0
+    },
+    "resistant": {
+      "value": ""
+    },
+    "resistances": {},
+    "cost": 0,
+    "cost_frequency": "",
+    "description": "<p><strong>Formato da lâmpada:</strong> cúpula transparente e desproporcional contendo um halo roxo fraco e poeira cósmica em miniatura; sua tela CRT mostra cartas estelares em movimento e galáxias espirais.</p><p><strong>Efeito:</strong> você foi tocado pelo estranho profundo das Pradarias. Seu brilho ultravioleta revela espíritos invisíveis, costuras dimensionais escondidas e tinta secreta em um raio de 4,5 m. Uma vez por dia, você pode olhar para a galáxia na própria tela para receber uma visão críptica ou rolar novamente um teste de Pensamento (Inteligência/Saber) falho.</p>",
+    "gm_notes": "",
+    "quantity": 1,
+    "size": {
+      "value": 1,
+      "unit": "stones"
+    },
+    "features": [],
+    "attributes": {
+      "initiative": "",
+      "level": 0,
+      "life": {
+        "value": 1,
+        "max": 1
+      },
+      "morale": 2,
+      "defense": 7,
+      "bonus": 1,
+      "damage": "1d4",
+      "damage_type": "",
+      "capacity": 1
+    },
+    "is_hallmark": false,
+    "hallmark": {
+      "level": 0,
+      "experience": "0",
+      "pending_upgrades": 0,
+      "upgrades_level": null,
+      "upgrade_notes": []
+    },
+    "container": "",
+    "capacity": {
+      "max": 1
+    },
+    "immunities": [],
+    "save_advantage": [],
+    "damage_vs": {
+      "statuses": [],
+      "tags": [],
+      "multiplier": 2
+    },
+    "boost": {
+      "enabled": false,
+      "resource": "life",
+      "cost": "",
+      "lasts": "",
+      "rounds": 1,
+      "multiplier": 1,
+      "extra": "",
+      "damage": "",
+      "steps": 0,
+      "step_max": "",
+      "note": "",
+      "mandatory": false
+    },
+    "triggers": [],
+    "removal_note": "",
+    "bond_shared": false,
+    "skill_grant": {
+      "enabled": false,
+      "name": "",
+      "rank": 1,
+      "bonus": 0,
+      "improvable": false,
+      "when": "carried"
+    },
+    "default_ability": "",
+    "tags": [
+      "lamphead",
+      "construct",
+      "machine"
+    ],
+    "type": "",
+    "learning": {
+      "sources": 0,
+      "required_successes": 0
+    },
+    "skill": {
+      "rank": 0,
+      "modifier_step": 3,
+      "modifier_bonus": 0,
+      "modifier_final": 0,
+      "custom_modifiers": false
+    },
+    "power": {
+      "img": "icons/svg/book.svg",
+      "name": "",
+      "description": "",
+      "is_dangerous": false,
+      "single_use": false,
+      "level": 1,
+      "range": "",
+      "target": "",
+      "duration": "",
+      "overcharge": "",
+      "roll_formula": "",
+      "overcharge_roll_formula": "",
+      "default_ability": "",
+      "area": "",
+      "area_shape": "circle",
+      "area_affects": "everyone",
+      "area_tags": [],
+      "area_linger": false,
+      "area_rounds": 0,
+      "area_across": 0,
+      "area_width": 0,
+      "area_overcharge": "",
+      "area_overcharge_across": 0,
+      "area_follows": false,
+      "area_resolve": "attack",
+      "area_save_ability": "",
+      "area_save_difficulty": "",
+      "area_save_target": 13,
+      "area_save_pass": "avoid",
+      "area_round_damage": "none",
+      "area_round_formula": "",
+      "area_round_enter": false,
+      "area_round_condition": "",
+      "area_round_condition_rounds": 1,
+      "area_light": "none",
+      "area_animation": "",
+      "damage_type": "",
+      "ignores": "",
+      "visualTheme": "",
+      "light": {
+        "preset": "none",
+        "bright": 4,
+        "dim": 8,
+        "color": "#ff9329",
+        "animation": "torch",
+        "speed": 5,
+        "intensity": 5
+      }
+    },
+    "cure_steps": {
+      "completed": 0,
+      "required": 0
+    },
+    "pet": "",
+    "light": {
+      "preset": "custom",
+      "bright": 1,
+      "dim": 3,
+      "color": "#b98cff",
+      "animation": "pulse",
+      "speed": 5,
+      "intensity": 5
+    },
+    "use": {
+      "enabled": false,
+      "cost_life": "",
+      "cost_hero_dice": "",
+      "cost_ability": "",
+      "cost_ability_amount": "",
+      "cost_ability_or": "",
+      "cost_either": false,
+      "self": true,
+      "tags": [],
+      "except_tags": [],
+      "actions": {},
+      "duration": {
+        "value": null,
+        "units": ""
+      }
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "9thwXNVwSJ5wVnur": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.11.0",
+    "createdTime": 1796343083497,
+    "modifiedTime": 1796343083497,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!XYBKNS8iv3QgD0ui"
+}

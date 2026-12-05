@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "Suprimentos",
+  "color": null,
+  "sorting": "a",
+  "_id": "9qRdNTDFUqF2CKXb",
+  "description": "",
+  "sort": 1050000,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.11.0",
+    "createdTime": 1796480615492,
+    "modifiedTime": 1796480615492,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!9qRdNTDFUqF2CKXb"
+}

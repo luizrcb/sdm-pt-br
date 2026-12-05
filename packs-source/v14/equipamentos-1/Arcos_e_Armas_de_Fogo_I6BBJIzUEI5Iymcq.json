@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "Arcos e Armas de Fogo",
+  "color": null,
+  "sorting": "a",
+  "_id": "I6BBJIzUEI5Iymcq",
+  "description": "",
+  "sort": 100000,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "sdm",
+    "systemVersion": "1.5.2",
+    "createdTime": 1788380492548,
+    "modifiedTime": 1788531629787,
+    "lastModifiedBy": "9thwXNVwSJ5wVnur",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!I6BBJIzUEI5Iymcq"
+}

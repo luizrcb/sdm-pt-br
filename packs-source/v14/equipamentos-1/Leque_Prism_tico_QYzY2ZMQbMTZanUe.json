@@ -1,0 +1,149 @@
+{
+  "folder": "2iTridevoiN2A0FD",
+  "name": "Leque Prismático",
+  "type": "gear",
+  "_id": "QYzY2ZMQbMTZanUe",
+  "img": "icons/magic/light/beam-rays-magenta.webp",
+  "system": {
+    "readied": false,
+    "categories": [
+      "damage"
+    ],
+    "status": "",
+    "resources": "",
+    "charges": {
+      "value": 0,
+      "max": 0
+    },
+    "replenish": {
+      "value": 0
+    },
+    "area": {
+      "value": ""
+    },
+    "flare": {
+      "value": 0
+    },
+    "pocket": {
+      "value": 0
+    },
+    "resistant": {
+      "value": ""
+    },
+    "cost": 0,
+    "cost_frequency": "",
+    "description": "<p><em>Leque de Cores Hostis, O Arco-Íris Que Corta</em></p>\n<p>Sete cores saem dos seus dedos, cada uma com uma intenção. O vermelho queima, o laranja derrete metal, o amarelo cega, o verde envenena, o azul petrifica, o anil enlouquece e o violeta manda o alvo para outro lugar. Cada alvo sofre [[/r 6d6]] e o Mediador rola a cor que o atinge.</p>",
+    "quantity": 1,
+    "size": {
+      "value": 1,
+      "unit": "soaps"
+    },
+    "features": [],
+    "attributes": {
+      "initiative": "",
+      "level": 0,
+      "life": {
+        "value": 1,
+        "max": 1
+      },
+      "morale": 2,
+      "defense": 7,
+      "bonus": 1,
+      "damage": "1d4",
+      "capacity": 1
+    },
+    "is_hallmark": false,
+    "hallmark": {
+      "level": 0,
+      "experience": "0"
+    },
+    "container": "",
+    "capacity": {
+      "max": 1
+    },
+    "type": "power",
+    "starting_kit": false,
+    "is_supply": false,
+    "supply_type": "",
+    "packed_remaining_items": 10,
+    "power": {
+      "img": "icons/magic/light/beam-rays-magenta.webp",
+      "name": "",
+      "description": "",
+      "is_dangerous": false,
+      "level": 14,
+      "range": "médio, ~30 m",
+      "target": "um cone",
+      "duration": "instantânea",
+      "overcharge": "<p>O dano sobe para [[/r 8d6]] e o alvo é atingido por duas cores.</p>",
+      "roll_formula": "6d6",
+      "overcharge_roll_formula": "8d6",
+      "default_ability": "",
+      "visualTheme": "radiant",
+      "area": "large",
+      "area_shape": "cone",
+      "area_across": 18,
+      "area_affects": "everyone",
+      "area_resolve": "save",
+      "area_save_ability": "agi",
+      "area_save_target": 13,
+      "area_save_pass": "avoid",
+      "damage_type": "fire",
+      "light": {
+        "preset": "glow",
+        "bright": 4,
+        "dim": 8,
+        "color": "#ff7ad9",
+        "animation": "torch",
+        "speed": 5,
+        "intensity": 5
+      }
+    },
+    "powers_current_index": 0,
+    "max_powers": 12,
+    "powers": [],
+    "armor": {
+      "value": 0,
+      "type": "",
+      "cumbersome": false,
+      "powered": null
+    },
+    "ward": {
+      "value": 0,
+      "type": "",
+      "armor": 0
+    },
+    "weapon": {
+      "damage": {
+        "base": "1d4",
+        "versatile": "1d4",
+        "bonus": ""
+      },
+      "range": "",
+      "versatile": false
+    },
+    "cure_steps": {
+      "completed": 0,
+      "required": 0
+    },
+    "pet": ""
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497179575,
+    "modifiedTime": 1796497179575,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!QYzY2ZMQbMTZanUe"
+}

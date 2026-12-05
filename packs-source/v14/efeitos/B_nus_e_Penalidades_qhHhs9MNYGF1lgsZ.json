@@ -1,0 +1,23 @@
+{
+  "type": "ActiveEffect",
+  "folder": null,
+  "name": "Bônus e Penalidades",
+  "color": null,
+  "sorting": "a",
+  "_id": "qhHhs9MNYGF1lgsZ",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.11.0",
+    "createdTime": 1796380344835,
+    "modifiedTime": 1796380344835,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!qhHhs9MNYGF1lgsZ"
+}

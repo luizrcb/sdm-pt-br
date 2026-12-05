@@ -1,0 +1,132 @@
+{
+  "folder": "2iTridevoiN2A0FD",
+  "name": "Clone de Cinzas",
+  "type": "gear",
+  "_id": "ZUDwfyjssiixS9KI",
+  "img": "icons/magic/death/grave-tombstone-glow-teal.webp",
+  "system": {
+    "readied": false,
+    "categories": [
+      "necromancy",
+      "protection"
+    ],
+    "status": "",
+    "resources": "",
+    "charges": {
+      "value": 0,
+      "max": 0
+    },
+    "replenish": {
+      "value": 0
+    },
+    "area": {
+      "value": ""
+    },
+    "flare": {
+      "value": 0
+    },
+    "pocket": {
+      "value": 0
+    },
+    "resistant": {
+      "value": ""
+    },
+    "cost": 0,
+    "cost_frequency": "",
+    "description": "<p><em>Cópia de Fuligem, O Herdeiro Que Espera</em></p>\n<p>Você mistura cinzas, sangue e memória e enterra a mistura num vaso de vidro. Se o alvo morrer, a cópia acorda com o corpo jovem e a maior parte das lembranças. A cópia não sabe que é cópia até alguém contar; algumas nunca aceitam.</p>",
+    "quantity": 1,
+    "size": {
+      "value": 1,
+      "unit": "soaps"
+    },
+    "features": [],
+    "attributes": {
+      "initiative": "",
+      "level": 0,
+      "life": {
+        "value": 1,
+        "max": 1
+      },
+      "morale": 2,
+      "defense": 7,
+      "bonus": 1,
+      "damage": "1d4",
+      "capacity": 1
+    },
+    "is_hallmark": false,
+    "hallmark": {
+      "level": 0,
+      "experience": "0"
+    },
+    "container": "",
+    "capacity": {
+      "max": 1
+    },
+    "type": "power",
+    "starting_kit": false,
+    "is_supply": false,
+    "supply_type": "",
+    "packed_remaining_items": 10,
+    "power": {
+      "img": "icons/magic/death/grave-tombstone-glow-teal.webp",
+      "name": "",
+      "description": "",
+      "is_dangerous": true,
+      "level": 16,
+      "range": "toque",
+      "target": "uma criatura viva",
+      "duration": "permanente",
+      "overcharge": "<p>A cópia guarda também as últimas horas antes da morte do original.</p>",
+      "roll_formula": "",
+      "overcharge_roll_formula": "",
+      "default_ability": "",
+      "visualTheme": "necrotic"
+    },
+    "powers_current_index": 0,
+    "max_powers": 12,
+    "powers": [],
+    "armor": {
+      "value": 0,
+      "type": "",
+      "cumbersome": false,
+      "powered": null
+    },
+    "ward": {
+      "value": 0,
+      "type": "",
+      "armor": 0
+    },
+    "weapon": {
+      "damage": {
+        "base": "1d4",
+        "versatile": "1d4",
+        "bonus": ""
+      },
+      "range": "",
+      "versatile": false
+    },
+    "cure_steps": {
+      "completed": 0,
+      "required": 0
+    },
+    "pet": ""
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497179575,
+    "modifiedTime": 1796497179575,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!ZUDwfyjssiixS9KI"
+}

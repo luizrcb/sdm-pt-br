@@ -1,0 +1,132 @@
+{
+  "folder": "2iTridevoiN2A0FD",
+  "name": "Sósia de Luz Fria",
+  "type": "gear",
+  "_id": "0SSdxpqxoMBEQd77",
+  "img": "icons/magic/light/beam-rays-yellow-blue.webp",
+  "system": {
+    "readied": false,
+    "categories": [
+      "defense",
+      "illusion"
+    ],
+    "status": "",
+    "resources": "",
+    "charges": {
+      "value": 0,
+      "max": 0
+    },
+    "replenish": {
+      "value": 0
+    },
+    "area": {
+      "value": ""
+    },
+    "flare": {
+      "value": 0
+    },
+    "pocket": {
+      "value": 0
+    },
+    "resistant": {
+      "value": ""
+    },
+    "cost": 0,
+    "cost_frequency": "",
+    "description": "<p><em>Reflexo Atrasado, O Truque do Espelho Quebrado</em></p>\n<p>Você separa a própria imagem da própria carne. Três sócias de luz fria passam a andar um passo atrás de você, imitando seus gestos com um atraso mínimo. Quem mira em você mira no reflexo; o primeiro golpe que acerta uma sócia a desfaz num estalo de vidro.</p>",
+    "quantity": 1,
+    "size": {
+      "value": 1,
+      "unit": "soaps"
+    },
+    "features": [],
+    "attributes": {
+      "initiative": "",
+      "level": 0,
+      "life": {
+        "value": 1,
+        "max": 1
+      },
+      "morale": 2,
+      "defense": 7,
+      "bonus": 1,
+      "damage": "1d4",
+      "capacity": 1
+    },
+    "is_hallmark": false,
+    "hallmark": {
+      "level": 0,
+      "experience": "0"
+    },
+    "container": "",
+    "capacity": {
+      "max": 1
+    },
+    "type": "power",
+    "starting_kit": false,
+    "is_supply": false,
+    "supply_type": "",
+    "packed_remaining_items": 10,
+    "power": {
+      "img": "icons/magic/light/beam-rays-yellow-blue.webp",
+      "name": "",
+      "description": "",
+      "is_dangerous": false,
+      "level": 4,
+      "range": "pessoal",
+      "target": "o conjurador",
+      "duration": "10 minutos",
+      "overcharge": "<p>Surgem [[/r 1d4]] sócias adicionais; todas duram até serem acertadas.</p>",
+      "roll_formula": "",
+      "overcharge_roll_formula": "",
+      "default_ability": "",
+      "visualTheme": "radiant"
+    },
+    "powers_current_index": 0,
+    "max_powers": 12,
+    "powers": [],
+    "armor": {
+      "value": 0,
+      "type": "",
+      "cumbersome": false,
+      "powered": null
+    },
+    "ward": {
+      "value": 0,
+      "type": "",
+      "armor": 0
+    },
+    "weapon": {
+      "damage": {
+        "base": "1d4",
+        "versatile": "1d4",
+        "bonus": ""
+      },
+      "range": "",
+      "versatile": false
+    },
+    "cure_steps": {
+      "completed": 0,
+      "required": 0
+    },
+    "pet": ""
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497179575,
+    "modifiedTime": 1796497179575,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!0SSdxpqxoMBEQd77"
+}

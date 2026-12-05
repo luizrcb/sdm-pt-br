@@ -1,0 +1,23 @@
+{
+  "type": "ActiveEffect",
+  "folder": null,
+  "name": "Vantagem e Desvantagem",
+  "color": null,
+  "sorting": "a",
+  "_id": "VrNeo4Ynlf53dhb2",
+  "description": "",
+  "sort": 100000,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.11.0",
+    "createdTime": 1796380344835,
+    "modifiedTime": 1796380344835,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!VrNeo4Ynlf53dhb2"
+}

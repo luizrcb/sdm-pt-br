@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "Armas Incomuns",
+  "color": null,
+  "sorting": "a",
+  "_id": "yEtBQaZE4MSjtxgY",
+  "description": "",
+  "sort": 600000,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "sdm",
+    "systemVersion": "1.5.1",
+    "createdTime": 1788364028347,
+    "modifiedTime": 1788542084114,
+    "lastModifiedBy": "9thwXNVwSJ5wVnur",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!yEtBQaZE4MSjtxgY"
+}

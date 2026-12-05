@@ -43,7 +43,9 @@
       }
     ]
   },
-  "esmodules": ["main.js"],
+  "esmodules": [
+    "main.js"
+  ],
   "url": "https://github.com/luizrcb/sdm-pt-br",
   "bugs": "https://github.com/luizrcb/sdm-pt-br/issues",
   "flags": {
@@ -52,5 +54,55 @@
   "manifest": "#{MANIFEST}#",
   "download": "#{DOWNLOAD}#",
   "license": "LICENSE",
-  "readme": "README.md"
+  "readme": "README.md",
+  "packs": [
+    {
+      "name": "equipamentos-1",
+      "label": "Equipamentos UVG",
+      "path": "packs/equipamentos-1",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "sdm",
+      "flags": {}
+    },
+    {
+      "name": "tracos",
+      "label": "Traços UVG",
+      "path": "packs/tracos",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "sdm",
+      "flags": {}
+    },
+    {
+      "name": "efeitos",
+      "label": "Efeitos UVG",
+      "path": "packs/efeitos",
+      "type": "ActiveEffect",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "sdm",
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "UVG",
+      "sorting": "a",
+      "color": null,
+      "packs": [
+        "equipamentos-1",
+        "tracos",
+        "efeitos"
+      ]
+    }
+  ]
 }

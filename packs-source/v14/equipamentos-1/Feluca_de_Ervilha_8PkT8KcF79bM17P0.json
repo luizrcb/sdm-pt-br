@@ -1,0 +1,125 @@
+{
+  "folder": "Iwk4KaWkoprbM4gm",
+  "name": "Feluca de Ervilha",
+  "type": "vehicle",
+  "_id": "8PkT8KcF79bM17P0",
+  "img": "icons/environment/settlement/ship.webp",
+  "system": {
+    "readied": false,
+    "categories": [],
+    "status": "",
+    "resources": "",
+    "charges": {
+      "value": 0,
+      "max": 0
+    },
+    "replenish": {
+      "value": 0,
+      "on_attack": true
+    },
+    "area": {
+      "value": "",
+      "shape": "circle",
+      "vehicle": true,
+      "affects": "everyone",
+      "tags": [],
+      "linger": false,
+      "rounds": 0,
+      "across": 0,
+      "width": 0,
+      "follows": false,
+      "resolve": "attack",
+      "save_ability": "",
+      "save_difficulty": "",
+      "save_target": 13,
+      "save_pass": "avoid",
+      "round_damage": "none",
+      "round_formula": "",
+      "round_enter": false,
+      "round_condition": "",
+      "round_condition_rounds": 1,
+      "light": "none",
+      "animation": ""
+    },
+    "range": {
+      "value": ""
+    },
+    "flare": {
+      "value": 0
+    },
+    "pocket": {
+      "value": 0
+    },
+    "draining": {
+      "value": 0
+    },
+    "resistant": {
+      "value": ""
+    },
+    "cost": 50,
+    "cost_frequency": "",
+    "description": "<p>Moldada a partir de uma vagem de videira gramble modificada, esta embarcação básica é usada pelos Bluelanders não reformados mais pobres para navegar os muitos rios lentos.</p>",
+    "quantity": 1,
+    "size": {
+      "value": 1,
+      "unit": "stones"
+    },
+    "features": [
+      "water"
+    ],
+    "attributes": {
+      "initiative": "",
+      "level": 0,
+      "life": {
+        "value": 1,
+        "max": 1
+      },
+      "morale": 2,
+      "defense": 7,
+      "bonus": 1,
+      "damage": "1d4",
+      "damage_type": "",
+      "capacity": 1
+    },
+    "is_hallmark": false,
+    "hallmark": {
+      "level": 0,
+      "experience": "0",
+      "pending_upgrades": 0,
+      "upgrades_level": null,
+      "upgrade_notes": []
+    },
+    "level": 1,
+    "supply": "",
+    "capacity": 2,
+    "speed": 0,
+    "automatic": true,
+    "animation": {
+      "filled": true
+    },
+    "resistances": {},
+    "gm_notes": "",
+    "pull_vehicle_id": "",
+    "pull_mode": "",
+    "triggers": []
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "9thwXNVwSJ5wVnur": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.11.0",
+    "createdTime": 1796337572887,
+    "modifiedTime": 1796337572887,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!8PkT8KcF79bM17P0"
+}

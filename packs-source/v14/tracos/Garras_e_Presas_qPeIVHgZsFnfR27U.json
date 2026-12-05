@@ -1,0 +1,80 @@
+{
+  "folder": "GJi4Bn06RJpK9j93",
+  "name": "Garras e Presas",
+  "type": "gear",
+  "_id": "qPeIVHgZsFnfR27U",
+  "img": "icons/commodities/claws/claws-bear-brown-white.webp",
+  "system": {
+    "readied": true,
+    "description": "<p>Garras e presas da forma bestial: armas naturais, sem ocupar espaço.</p>",
+    "quantity": 1,
+    "size": {
+      "value": 0,
+      "unit": "soaps"
+    },
+    "features": [],
+    "type": "weapon",
+    "weapon": {
+      "damage": {
+        "base": "1d6",
+        "versatile": "1d6",
+        "bonus": "",
+        "type": "slashing"
+      },
+      "range": "close",
+      "versatile": false
+    },
+    "triggers": [],
+    "categories": [
+      "attack",
+      "natural"
+    ],
+    "tags": [],
+    "immunities": [],
+    "save_advantage": [],
+    "uses": {
+      "counter": "",
+      "mode": "left"
+    },
+    "counters": {},
+    "light": {
+      "preset": "none",
+      "bright": 4,
+      "dim": 8,
+      "color": "#ff9329",
+      "animation": "torch",
+      "speed": 5,
+      "intensity": 5
+    },
+    "use": {
+      "enabled": false,
+      "self": true,
+      "tags": [],
+      "except_tags": [],
+      "actions": {},
+      "duration": {
+        "value": null,
+        "units": ""
+      }
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "9thwXNVwSJ5wVnur": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.11.0",
+    "createdTime": 1796371580950,
+    "modifiedTime": 1796371580950,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!qPeIVHgZsFnfR27U"
+}

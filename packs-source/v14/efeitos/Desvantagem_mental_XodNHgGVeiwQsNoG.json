@@ -1,0 +1,60 @@
+{
+  "folder": "VrNeo4Ynlf53dhb2",
+  "name": "Desvantagem mental",
+  "_id": "XodNHgGVeiwQsNoG",
+  "img": "icons/magic/control/debuff-chains-purple.webp",
+  "type": "base",
+  "system": {
+    "changes": [
+      {
+        "key": "system.abilities.cha.roll_mode",
+        "value": "disadvantage",
+        "priority": null,
+        "type": "override",
+        "phase": "initial"
+      },
+      {
+        "key": "system.abilities.aur.roll_mode",
+        "value": "disadvantage",
+        "priority": null,
+        "type": "override",
+        "phase": "initial"
+      },
+      {
+        "key": "system.abilities.tho.roll_mode",
+        "value": "disadvantage",
+        "priority": null,
+        "type": "override",
+        "phase": "initial"
+      }
+    ]
+  },
+  "disabled": false,
+  "start": null,
+  "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": null,
+    "expired": false
+  },
+  "description": "<p>Desvantagem em testes de Carisma, Aura e Pensamento.</p>",
+  "origin": null,
+  "tint": "#ffffff",
+  "transfer": false,
+  "statuses": [],
+  "showIcon": 1,
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.11.0",
+    "createdTime": 1796380344835,
+    "modifiedTime": 1796380344835,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!effects!XodNHgGVeiwQsNoG"
+}

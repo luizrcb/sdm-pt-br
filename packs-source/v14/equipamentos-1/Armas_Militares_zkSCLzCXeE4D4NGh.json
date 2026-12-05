@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "Armas Militares",
+  "color": null,
+  "sorting": "a",
+  "_id": "zkSCLzCXeE4D4NGh",
+  "description": "",
+  "sort": 400000,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "sdm",
+    "systemVersion": "1.5.1",
+    "createdTime": 1788367911725,
+    "modifiedTime": 1788542084113,
+    "lastModifiedBy": "9thwXNVwSJ5wVnur",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!zkSCLzCXeE4D4NGh"
+}

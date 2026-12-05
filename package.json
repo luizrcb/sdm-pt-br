@@ -1,0 +1,11 @@
+{
+  "name": "sdm-pt-br",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:packs": "node build-packs.mjs"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.5"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "Cabeça-de-Lâmpada",
+  "color": null,
+  "sorting": "a",
+  "_id": "K0h87Yy73nB6vh06",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.11.0",
+    "createdTime": 1796343083497,
+    "modifiedTime": 1796343083497,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!K0h87Yy73nB6vh06"
+}

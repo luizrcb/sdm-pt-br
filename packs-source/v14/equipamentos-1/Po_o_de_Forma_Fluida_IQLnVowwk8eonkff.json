@@ -1,0 +1,135 @@
+{
+  "folder": "aYwDEvNN649LwzTk",
+  "name": "Poção de Forma Fluida",
+  "type": "gear",
+  "_id": "IQLnVowwk8eonkff",
+  "img": "icons/consumables/potions/bottle-pear-corked-blue.webp",
+  "system": {
+    "readied": false,
+    "categories": [
+      "transformation"
+    ],
+    "status": "",
+    "resources": "",
+    "charges": {
+      "value": 0,
+      "max": 0
+    },
+    "replenish": {
+      "value": 0
+    },
+    "area": {
+      "value": ""
+    },
+    "flare": {
+      "value": 0
+    },
+    "pocket": {
+      "value": 0
+    },
+    "resistant": {
+      "value": ""
+    },
+    "cost": 60,
+    "cost_frequency": "",
+    "description": "<p>O corpo amolece como cera quente. Por uma hora, você pode assumir a forma de outra criatura de porte parecido.</p>",
+    "quantity": 1,
+    "size": {
+      "value": 1,
+      "unit": "soaps"
+    },
+    "features": [
+      "consumable"
+    ],
+    "attributes": {
+      "initiative": "",
+      "level": 0,
+      "life": {
+        "value": 1,
+        "max": 1
+      },
+      "morale": 2,
+      "defense": 7,
+      "bonus": 1,
+      "damage": "1d4",
+      "capacity": 1
+    },
+    "is_hallmark": false,
+    "hallmark": {
+      "level": 0,
+      "experience": "0"
+    },
+    "container": "",
+    "capacity": {
+      "max": 1
+    },
+    "type": "",
+    "starting_kit": false,
+    "is_supply": false,
+    "supply_type": "",
+    "packed_remaining_items": 10,
+    "power": {
+      "img": "icons/svg/book.svg",
+      "name": "",
+      "description": "",
+      "is_dangerous": false,
+      "level": 1,
+      "range": "",
+      "target": "",
+      "duration": "",
+      "overcharge": "",
+      "roll_formula": "",
+      "overcharge_roll_formula": "",
+      "default_ability": ""
+    },
+    "powers_current_index": 0,
+    "max_powers": 12,
+    "powers": [],
+    "armor": {
+      "value": 0,
+      "type": "",
+      "cumbersome": false,
+      "powered": null
+    },
+    "ward": {
+      "value": 0,
+      "type": "",
+      "armor": 0
+    },
+    "weapon": {
+      "damage": {
+        "base": "1d4",
+        "versatile": "1d4",
+        "bonus": ""
+      },
+      "range": "",
+      "versatile": false
+    },
+    "cure_steps": {
+      "completed": 0,
+      "required": 0
+    },
+    "pet": "",
+    "use": {
+      "self": true
+    }
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497303883,
+    "modifiedTime": 1796497303883,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!IQLnVowwk8eonkff"
+}

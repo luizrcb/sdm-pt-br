@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": null,
+  "name": "Comidas e Bebidas",
+  "color": null,
+  "sorting": "a",
+  "_id": "P5loOoqyWd29XXDZ",
+  "description": "",
+  "sort": 900000,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.11.0",
+    "createdTime": 1796337464303,
+    "modifiedTime": 1796337464303,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!P5loOoqyWd29XXDZ"
+}

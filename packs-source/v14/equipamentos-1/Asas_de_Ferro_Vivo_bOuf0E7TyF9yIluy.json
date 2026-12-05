@@ -1,0 +1,132 @@
+{
+  "folder": "2iTridevoiN2A0FD",
+  "name": "Asas de Ferro-Vivo",
+  "type": "gear",
+  "_id": "bOuf0E7TyF9yIluy",
+  "img": "icons/magic/air/wind-swirl-gray-blue.webp",
+  "system": {
+    "readied": false,
+    "categories": [
+      "travel",
+      "protection"
+    ],
+    "status": "",
+    "resources": "",
+    "charges": {
+      "value": 0,
+      "max": 0
+    },
+    "replenish": {
+      "value": 0
+    },
+    "area": {
+      "value": ""
+    },
+    "flare": {
+      "value": 0
+    },
+    "pocket": {
+      "value": 0
+    },
+    "resistant": {
+      "value": ""
+    },
+    "cost": 0,
+    "cost_frequency": "",
+    "description": "<p><em>Enxerto de Asa Curta, O Voo Que Dói</em></p>\n<p>Duas lâminas de ferro-vivo brotam das costas do alvo, ainda quentes, ainda se mexendo. O voo é possível, mas não é limpo: as asas batem com um ruído de dobradiça e deixam um rastro de fuligem. As pradarias violetas são um mau lugar para voar — o ar é fino, carregado, e os ceifadores de céu caçam qualquer coisa com asas. Sobre elas, o Mediador pode pedir um teste de resistência por hora de voo ou colocar um caçador no encalço.</p>",
+    "quantity": 1,
+    "size": {
+      "value": 1,
+      "unit": "soaps"
+    },
+    "features": [],
+    "attributes": {
+      "initiative": "",
+      "level": 0,
+      "life": {
+        "value": 1,
+        "max": 1
+      },
+      "morale": 2,
+      "defense": 7,
+      "bonus": 1,
+      "damage": "1d4",
+      "capacity": 1
+    },
+    "is_hallmark": false,
+    "hallmark": {
+      "level": 0,
+      "experience": "0"
+    },
+    "container": "",
+    "capacity": {
+      "max": 1
+    },
+    "type": "power",
+    "starting_kit": false,
+    "is_supply": false,
+    "supply_type": "",
+    "packed_remaining_items": 10,
+    "power": {
+      "img": "icons/magic/air/wind-swirl-gray-blue.webp",
+      "name": "",
+      "description": "",
+      "is_dangerous": true,
+      "level": 6,
+      "range": "toque",
+      "target": "uma criatura",
+      "duration": "10 minutos",
+      "overcharge": "<p>As asas duram uma hora e não deixam cicatriz; em terra firme, o alvo pode recolhê-las.</p>",
+      "roll_formula": "",
+      "overcharge_roll_formula": "",
+      "default_ability": "",
+      "visualTheme": "tech"
+    },
+    "powers_current_index": 0,
+    "max_powers": 12,
+    "powers": [],
+    "armor": {
+      "value": 0,
+      "type": "",
+      "cumbersome": false,
+      "powered": null
+    },
+    "ward": {
+      "value": 0,
+      "type": "",
+      "armor": 0
+    },
+    "weapon": {
+      "damage": {
+        "base": "1d4",
+        "versatile": "1d4",
+        "bonus": ""
+      },
+      "range": "",
+      "versatile": false
+    },
+    "cure_steps": {
+      "completed": 0,
+      "required": 0
+    },
+    "pet": ""
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497179575,
+    "modifiedTime": 1796497179575,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!bOuf0E7TyF9yIluy"
+}

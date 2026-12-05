@@ -1,0 +1,355 @@
+{
+  "folder": "GJi4Bn06RJpK9j93",
+  "name": "0. Sangue da Lua Próxima",
+  "type": "trait",
+  "_id": "dHuzIw8yvre0sOYP",
+  "img": "icons/creatures/mammals/wolf-howl-moon-black.webp",
+  "system": {
+    "readied": false,
+    "categories": [
+      "pos-lupino",
+      "shapeshifter",
+      "beast",
+      "mobility"
+    ],
+    "visualTheme": "",
+    "status": "",
+    "resources": "",
+    "counters": {},
+    "uses": {
+      "counter": "",
+      "mode": "left"
+    },
+    "works_when_run_out": false,
+    "charges": {
+      "value": 0,
+      "max": 0
+    },
+    "replenish": {
+      "value": 0,
+      "on_attack": true
+    },
+    "area": {
+      "value": "",
+      "shape": "circle",
+      "vehicle": false,
+      "affects": "everyone",
+      "tags": [],
+      "linger": false,
+      "rounds": 0,
+      "across": 0,
+      "width": 0,
+      "follows": false,
+      "resolve": "attack",
+      "save_ability": "",
+      "save_difficulty": "",
+      "save_target": 13,
+      "save_pass": "avoid",
+      "round_damage": "none",
+      "round_formula": "",
+      "round_enter": false,
+      "round_condition": "",
+      "round_condition_rounds": 1,
+      "light": "none",
+      "animation": ""
+    },
+    "range": {
+      "value": ""
+    },
+    "attack_bonus": 0,
+    "feature_save": "",
+    "feature_save_target": 13,
+    "vorpal_natural": 20,
+    "flare": {
+      "value": 0
+    },
+    "pocket": {
+      "value": 0
+    },
+    "draining": {
+      "value": 0
+    },
+    "resistant": {
+      "value": ""
+    },
+    "resistances": {},
+    "cost": 0,
+    "cost_frequency": "",
+    "description": "<p>Os Pós-lupinos são lobos da Lua Próxima que se tornaram troca-peles. Os esporos e a radiação que choveram dela após a queda das arcas orbitais tornaram a forma humana a dominante. Em repouso, parecem viajantes comuns, exceto pelas pupilas fendidas, caninos alongados e um odor leve de ozônio e poeira lunar. Sob estresse, fúria ou o brilho baixo da Lua Próxima no horizonte, seus ossos se reorganizam com estalos vítreos e pelos iridescentes irrompem da pele.</p><p><strong>Metamorfose parcial e total:</strong> você pode assumir sua Forma Híbrida por até 1 hora sempre que quiser (ou ao sofrer um ferimento crítico). Nela, suas garras e presas contam como armas leves eficazes, você ganha +1 de Armadura natural e vantagem em testes de faro e audição.</p><p><strong>Fome metabólica:</strong> transformar-se consome reservas calóricas absurdas. Após reverter à forma base, você precisa consumir uma ração extra de comida (ou carne crua) antes do próximo descanso, ou sofre −1 em todos os testes físicos até se alimentar.</p><p><strong>Alergia bio-alquímica:</strong> metais pesados refinados (como prata pura ou ligas industriais antigas) queimam sua pele ao toque, causando dano contínuo e impedindo sua metamorfose enquanto estiverem em contato com seu corpo.</p>",
+    "gm_notes": "",
+    "quantity": 1,
+    "size": {
+      "value": 1,
+      "unit": "stones"
+    },
+    "features": [],
+    "attributes": {
+      "initiative": "",
+      "level": 0,
+      "life": {
+        "value": 1,
+        "max": 1
+      },
+      "morale": 2,
+      "defense": 7,
+      "bonus": 1,
+      "damage": "1d4",
+      "damage_type": "",
+      "capacity": 1
+    },
+    "is_hallmark": false,
+    "hallmark": {
+      "level": 0,
+      "experience": "0",
+      "pending_upgrades": 0,
+      "upgrades_level": null,
+      "upgrade_notes": []
+    },
+    "container": "",
+    "capacity": {
+      "max": 1
+    },
+    "immunities": [],
+    "save_advantage": [],
+    "damage_vs": {
+      "statuses": [],
+      "tags": [],
+      "multiplier": 2
+    },
+    "boost": {
+      "enabled": false,
+      "resource": "life",
+      "cost": "",
+      "lasts": "",
+      "rounds": 1,
+      "multiplier": 1,
+      "extra": "",
+      "damage": "",
+      "steps": 0,
+      "step_max": "",
+      "note": "",
+      "mandatory": false
+    },
+    "triggers": [],
+    "removal_note": "",
+    "bond_shared": false,
+    "skill_grant": {
+      "enabled": false,
+      "name": "",
+      "rank": 1,
+      "bonus": 0,
+      "improvable": false,
+      "when": "carried"
+    },
+    "default_ability": "",
+    "tags": [
+      "pos-lupino",
+      "human",
+      "shapeshifter"
+    ],
+    "type": "",
+    "learning": {
+      "sources": 0,
+      "required_successes": 0
+    },
+    "skill": {
+      "rank": 0,
+      "modifier_step": 3,
+      "modifier_bonus": 0,
+      "modifier_final": 0,
+      "custom_modifiers": false
+    },
+    "power": {
+      "img": "icons/svg/book.svg",
+      "name": "",
+      "description": "",
+      "is_dangerous": false,
+      "single_use": false,
+      "level": 1,
+      "range": "",
+      "target": "",
+      "duration": "",
+      "overcharge": "",
+      "roll_formula": "",
+      "overcharge_roll_formula": "",
+      "default_ability": "",
+      "area": "",
+      "area_shape": "circle",
+      "area_affects": "everyone",
+      "area_tags": [],
+      "area_linger": false,
+      "area_rounds": 0,
+      "area_across": 0,
+      "area_width": 0,
+      "area_overcharge": "",
+      "area_overcharge_across": 0,
+      "area_follows": false,
+      "area_resolve": "attack",
+      "area_save_ability": "",
+      "area_save_difficulty": "",
+      "area_save_target": 13,
+      "area_save_pass": "avoid",
+      "area_round_damage": "none",
+      "area_round_formula": "",
+      "area_round_enter": false,
+      "area_round_condition": "",
+      "area_round_condition_rounds": 1,
+      "area_light": "none",
+      "area_animation": "",
+      "damage_type": "",
+      "ignores": "",
+      "visualTheme": "",
+      "light": {
+        "preset": "none",
+        "bright": 4,
+        "dim": 8,
+        "color": "#ff9329",
+        "animation": "torch",
+        "speed": 5,
+        "intensity": 5
+      }
+    },
+    "cure_steps": {
+      "completed": 0,
+      "required": 0
+    },
+    "pet": "",
+    "light": {
+      "preset": "none",
+      "bright": 4,
+      "dim": 8,
+      "color": "#ff9329",
+      "animation": "torch",
+      "speed": 5,
+      "intensity": 5
+    },
+    "use": {
+      "enabled": false,
+      "cost_life": "",
+      "cost_hero_dice": "",
+      "cost_ability": "",
+      "cost_ability_amount": "",
+      "cost_ability_or": "",
+      "cost_either": false,
+      "self": true,
+      "tags": [],
+      "except_tags": [],
+      "actions": {},
+      "duration": {
+        "value": 1,
+        "units": "hours"
+      }
+    }
+  },
+  "effects": [
+    {
+      "name": "Forma Híbrida",
+      "origin": null,
+      "img": "icons/creatures/mammals/wolf-howl-moon-black.webp",
+      "_id": "aX4plxElnz56pIHl",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.armor_bonus",
+            "value": 1,
+            "priority": null,
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.unarmed_damage_steps",
+            "value": 1,
+            "priority": null,
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "form": {
+          "enabled": true,
+          "name": "Forma Híbrida",
+          "img": "icons/creatures/mammals/wolf-howl-moon-black.webp",
+          "scale": null,
+          "size": null,
+          "portrait": false,
+          "creature": "",
+          "values": "add",
+          "defense": "",
+          "speed": null,
+          "abilities": {
+            "str": "",
+            "end": "",
+            "agi": "",
+            "cha": "",
+            "aur": "",
+            "tho": ""
+          },
+          "take": {
+            "life": true,
+            "defense": true,
+            "bonus": true,
+            "damage": true,
+            "speed": true,
+            "vision": true
+          },
+          "grants": [
+            "Compendium.sdm-pt-br.tracos.Item.qPeIVHgZsFnfR27U"
+          ],
+          "grantDamage": "",
+          "skip": [],
+          "uses": "fresh",
+          "keeps": "everything",
+          "powers": "usable",
+          "tempLife": "",
+          "endsAtZero": false
+        }
+      },
+      "disabled": true,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>Garras e presas como armas leves; +1 de Armadura natural; vantagem em testes de faro e audição.</p>",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.11.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "showIcon": 1,
+      "folder": null,
+      "start": null,
+      "_key": "!items.effects!dHuzIw8yvre0sOYP.aX4plxElnz56pIHl"
+    }
+  ],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "9thwXNVwSJ5wVnur": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.11.0",
+    "createdTime": 1796368956396,
+    "modifiedTime": 1796368956396,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!dHuzIw8yvre0sOYP"
+}

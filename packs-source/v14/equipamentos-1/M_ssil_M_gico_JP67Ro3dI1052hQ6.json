@@ -1,0 +1,129 @@
+{
+  "folder": "2iTridevoiN2A0FD",
+  "name": "Míssil Mágico",
+  "type": "gear",
+  "_id": "JP67Ro3dI1052hQ6",
+  "img": "icons/magic/light/beam-rays-blue.webp",
+  "system": {
+    "readied": false,
+    "categories": [],
+    "status": "",
+    "resources": "",
+    "charges": {
+      "value": 0,
+      "max": 0
+    },
+    "replenish": {
+      "value": 0
+    },
+    "area": {
+      "value": ""
+    },
+    "flare": {
+      "value": 0
+    },
+    "pocket": {
+      "value": 0
+    },
+    "resistant": {
+      "value": ""
+    },
+    "cost": 0,
+    "cost_frequency": "",
+    "description": "<p><em>Dardos de Íon Resonante, Agulhas do Tecelão do Vazio</em></p><p>Com um gesto preciso e um murmúrio de frequências arcanas, você conjura projéteis de energia pura — lâminas de luz vítrea que vibram na tonalidade exata para perfurar matéria orgânica e inorgânica com igual indiferença. Cada dardo busca seu alvo com fúria autoguiada, contornando barreiras parciais e rasgando a carne ou a armadura de seu alvo.</p>",
+    "quantity": 1,
+    "size": {
+      "value": 1,
+      "unit": "stones"
+    },
+    "features": [],
+    "attributes": {
+      "initiative": "",
+      "level": 0,
+      "life": {
+        "value": 1,
+        "max": 1
+      },
+      "morale": 2,
+      "defense": 7,
+      "bonus": 1,
+      "damage": "1d4",
+      "capacity": 1
+    },
+    "is_hallmark": false,
+    "hallmark": {
+      "level": 0,
+      "experience": "0"
+    },
+    "container": "",
+    "capacity": {
+      "max": 1
+    },
+    "type": "power",
+    "starting_kit": false,
+    "is_supply": false,
+    "supply_type": "",
+    "packed_remaining_items": 10,
+    "power": {
+      "img": "icons/magic/light/beam-rays-blue.webp",
+      "name": "",
+      "description": "",
+      "is_dangerous": false,
+      "level": 1,
+      "range": "médio, ~30–50m",
+      "target": "uma ou mais criaturas à vista",
+      "duration": "Instantânea",
+      "overcharge": "<p>Os dardos se multiplicam em uma espiral de íons furiosos, gerando 2 projéteis</p>",
+      "roll_formula": "1d4+1",
+      "overcharge_roll_formula": "{1d4+1,1d4+1}",
+      "default_ability": ""
+    },
+    "powers_current_index": 0,
+    "max_powers": 12,
+    "powers": [],
+    "armor": {
+      "value": 0,
+      "type": "",
+      "cumbersome": false,
+      "powered": null
+    },
+    "ward": {
+      "value": 0,
+      "type": "",
+      "armor": 0
+    },
+    "weapon": {
+      "damage": {
+        "base": "1d4",
+        "versatile": "1d4",
+        "bonus": ""
+      },
+      "range": "",
+      "versatile": false
+    },
+    "cure_steps": {
+      "completed": 0,
+      "required": 0
+    },
+    "pet": ""
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "9thwXNVwSJ5wVnur": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.367",
+    "systemId": "sdm",
+    "systemVersion": "1.5.6",
+    "createdTime": 1788726123335,
+    "modifiedTime": 1788726621303,
+    "lastModifiedBy": "9thwXNVwSJ5wVnur",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!JP67Ro3dI1052hQ6"
+}
