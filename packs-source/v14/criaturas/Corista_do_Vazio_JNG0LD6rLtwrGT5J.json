@@ -1,0 +1,329 @@
+{
+  "name": "Corista do Vazio",
+  "type": "npc",
+  "img": "icons/creatures/tentacles/tentacles-eyes-poisoned-green.webp",
+  "system": {
+    "biography": "<p>Canta hinos gravitacionais que mantêm as coisas no chão. Quando a música falha, pedras flutuam e as pessoas começam a cair para cima.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 6,
+    "life": {
+      "value": 38,
+      "max": 38
+    },
+    "morale": 12,
+    "defense": 14,
+    "bonus": 8,
+    "damage": "1d10+6",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 1,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "spirit",
+      "void",
+      "noosphere"
+    ],
+    "damage_type": "psychic"
+  },
+  "prototypeToken": {
+    "name": "Corista do Vazio",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/tentacles/tentacles-eyes-poisoned-green.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Hino Gravitacional",
+      "type": "trait",
+      "_id": "Qfd0NUW8oX9ilE2H",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497392171,
+        "modifiedTime": 1796497392171,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!JNG0LD6rLtwrGT5J.Qfd0NUW8oX9ilE2H",
+      "system": {
+        "description": "<p>Pode inverter a gravidade em uma área pequena por uma rodada.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [],
+        "resistances": {
+          "half": [
+            "psychic"
+          ]
+        },
+        "tags": [
+          "spirit",
+          "void",
+          "noosphere"
+        ]
+      },
+      "effects": []
+    },
+    {
+      "name": "Canto Gravitacional",
+      "type": "gear",
+      "_id": "jP20Nk4R3qySLVkC",
+      "img": "icons/magic/sonic/scream-wail-shout-teal.webp",
+      "system": {
+        "readied": false,
+        "categories": [
+          "control",
+          "psychic"
+        ],
+        "status": "",
+        "resources": "",
+        "charges": {
+          "value": 0,
+          "max": 0
+        },
+        "replenish": {
+          "value": 0
+        },
+        "area": {
+          "value": ""
+        },
+        "flare": {
+          "value": 0
+        },
+        "pocket": {
+          "value": 0
+        },
+        "resistant": {
+          "value": ""
+        },
+        "cost": 0,
+        "cost_frequency": "",
+        "description": "<p><em>Hino Gravitacional, A Música Que Puxa para Cima</em></p>\n<p>O corista entoa uma nota que o chão não gosta. A gravidade falha: [[/r 2d6]] de dano psíquico e Força ou o alvo cai. A área continua desafinada por um minuto.</p>",
+        "quantity": 1,
+        "size": {
+          "value": 1,
+          "unit": "soaps"
+        },
+        "features": [],
+        "attributes": {
+          "initiative": "",
+          "level": 0,
+          "life": {
+            "value": 1,
+            "max": 1
+          },
+          "morale": 2,
+          "defense": 7,
+          "bonus": 1,
+          "damage": "1d4",
+          "capacity": 1
+        },
+        "is_hallmark": false,
+        "hallmark": {
+          "level": 0,
+          "experience": "0"
+        },
+        "container": "",
+        "capacity": {
+          "max": 1
+        },
+        "type": "power",
+        "starting_kit": false,
+        "is_supply": false,
+        "supply_type": "",
+        "packed_remaining_items": 10,
+        "power": {
+          "img": "icons/magic/sonic/scream-wail-shout-teal.webp",
+          "name": "",
+          "description": "",
+          "is_dangerous": false,
+          "level": 6,
+          "range": "médio, ~30 m",
+          "target": "uma área",
+          "duration": "1 minuto",
+          "overcharge": "<p>O hino dura uma hora e afeta também quem entra na área.</p>",
+          "roll_formula": "2d6",
+          "overcharge_roll_formula": "3d6",
+          "default_ability": "",
+          "visualTheme": "psychic",
+          "area": "medium",
+          "area_shape": "circle",
+          "area_across": 10,
+          "area_affects": "everyone",
+          "area_resolve": "save",
+          "area_save_ability": "str",
+          "area_save_target": 13,
+          "area_save_pass": "avoid",
+          "damage_type": "psychic"
+        },
+        "powers_current_index": 0,
+        "max_powers": 12,
+        "powers": [],
+        "armor": {
+          "value": 0,
+          "type": "",
+          "cumbersome": false,
+          "powered": null
+        },
+        "ward": {
+          "value": 0,
+          "type": "",
+          "armor": 0
+        },
+        "weapon": {
+          "damage": {
+            "base": "1d4",
+            "versatile": "1d4",
+            "bonus": ""
+          },
+          "range": "",
+          "versatile": false
+        },
+        "cure_steps": {
+          "completed": 0,
+          "required": 0
+        },
+        "pet": ""
+      },
+      "effects": [],
+      "sort": 1,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796500096207,
+        "modifiedTime": 1796500096207,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!JNG0LD6rLtwrGT5J.jP20Nk4R3qySLVkC"
+    }
+  ],
+  "effects": [],
+  "folder": "ceDekikUbZCsJVQ8",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497392171,
+    "modifiedTime": 1796497392171,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "JNG0LD6rLtwrGT5J",
+  "sort": 0,
+  "_key": "!actors!JNG0LD6rLtwrGT5J"
+}

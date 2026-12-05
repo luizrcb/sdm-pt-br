@@ -33,7 +33,7 @@
     },
     "cost": 25,
     "cost_frequency": "",
-    "description": "<p>Um verme gordo que come restos e transpira um óleo fino. Cabe no bolso, mas não gosta de ser apertado.</p><p>@UUID[Compendium.uvg-shared.criaturas.Actor.ebUp3Ez4HNA56Z2M]{Verme de Bolso}}</p>",
+    "description": "<p>Um verme gordo que come restos e transpira um óleo fino. Cabe no bolso, mas não gosta de ser apertado.</p><p>@UUID[Compendium.sdm-pt-br.criaturas.Actor.ebUp3Ez4HNA56Z2M]{Verme de Bolso}}</p>",
     "quantity": 1,
     "size": {
       "value": 1,
@@ -108,12 +108,12 @@
       "completed": 0,
       "required": 0
     },
-    "pet": "Compendium.uvg-shared.criaturas.Actor.ebUp3Ez4HNA56Z2M",
+    "pet": "Compendium.sdm-pt-br.criaturas.Actor.ebUp3Ez4HNA56Z2M",
     "use": {
       "self": true,
       "keep": true,
       "actions": {
-        "summon": "Compendium.uvg-shared.criaturas.Actor.ebUp3Ez4HNA56Z2M",
+        "summon": "Compendium.sdm-pt-br.criaturas.Actor.ebUp3Ez4HNA56Z2M",
         "summon_count": "1",
         "summon_level": "",
         "summon_rounds": 0,

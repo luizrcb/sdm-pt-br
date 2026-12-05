@@ -1,0 +1,209 @@
+{
+  "name": "Predador das Pradarias Violetas",
+  "type": "npc",
+  "img": "icons/creatures/birds/raptor-hawk-flying.webp",
+  "system": {
+    "biography": "<p>Um caçador de céu que só aparece sobre as pradarias violetas. Tem asas de membrana e um gancho no peito; ataca qualquer coisa que voe, inclusive quem usa Asas de Ferro-Vivo. Voar ali é pedir para ser visto.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 6,
+    "life": {
+      "value": 38,
+      "max": 38
+    },
+    "morale": 9,
+    "defense": 14,
+    "bonus": 8,
+    "damage": "1d10+6",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 3,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "animal",
+      "predator",
+      "flying",
+      "violet"
+    ],
+    "damage_type": "piercing"
+  },
+  "prototypeToken": {
+    "name": "Predador das Pradarias Violetas",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/birds/raptor-hawk-flying.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Queda do Céu",
+      "type": "trait",
+      "_id": "9HMsVG1QKyTbLZ2a",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497392171,
+        "modifiedTime": 1796497392171,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!8U8cBMkWitLdPpoN.9HMsVG1QKyTbLZ2a",
+      "system": {
+        "description": "<p>Se acerta uma criatura voando, ela resiste (Força) ou cai e sofre 2d6 de dano de impacto.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [],
+        "tags": [
+          "animal",
+          "predator",
+          "flying",
+          "violet"
+        ],
+        "damage_vs": {
+          "statuses": [],
+          "tags": [
+            "flying"
+          ],
+          "multiplier": 2
+        },
+        "triggers": [
+          {
+            "roll": "attack",
+            "condition": "success",
+            "target_tags": [
+              "flying"
+            ],
+            "status": "prone",
+            "status_target": "targets",
+            "status_save": true,
+            "status_save_ability": "str",
+            "status_duration": "1",
+            "status_duration_units": "rounds",
+            "text": "Derruba a criatura voadora; Força para não cair."
+          }
+        ]
+      },
+      "effects": []
+    }
+  ],
+  "effects": [],
+  "folder": "0KQg7WwjDPXLZRSY",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497392171,
+    "modifiedTime": 1796497392171,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "8U8cBMkWitLdPpoN",
+  "sort": 0,
+  "_key": "!actors!8U8cBMkWitLdPpoN"
+}

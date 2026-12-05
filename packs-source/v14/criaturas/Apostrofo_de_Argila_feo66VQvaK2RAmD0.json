@@ -1,0 +1,195 @@
+{
+  "name": "Apóstrofo de Argila",
+  "type": "npc",
+  "img": "icons/creatures/magical/construct-golem-stone-blue.webp",
+  "system": {
+    "biography": "<p><strong>Carregador de Barro.</strong> Feito para carregar; ainda carrega pedras que ninguém pediu.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 1,
+    "life": {
+      "value": 8,
+      "max": 8
+    },
+    "morale": 5,
+    "defense": 11,
+    "bonus": 3,
+    "damage": "1d6",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 0,
+    "capacity": 4,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "construct",
+      "golem",
+      "member"
+    ],
+    "damage_type": "blunt"
+  },
+  "prototypeToken": {
+    "name": "Apóstrofo de Argila",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/magical/construct-golem-stone-blue.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Corpo de Argila",
+      "type": "trait",
+      "_id": "ZI2OMFqONDt8ohYo",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497662862,
+        "modifiedTime": 1796497662862,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!feo66VQvaK2RAmD0.ZI2OMFqONDt8ohYo",
+      "system": {
+        "description": "<p>Imune a veneno e doença; vulnerável a água e frio extremo.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [
+          "poison",
+          "bleeding",
+          "sleep"
+        ],
+        "resistances": {
+          "half": [
+            "piercing"
+          ],
+          "double": [
+            "cold"
+          ]
+        },
+        "tags": [
+          "construct",
+          "golem"
+        ]
+      },
+      "effects": []
+    }
+  ],
+  "effects": [],
+  "folder": "6EAcFgkqMKeD8Y0T",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497662862,
+    "modifiedTime": 1796497662862,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "feo66VQvaK2RAmD0",
+  "sort": 0,
+  "_key": "!actors!feo66VQvaK2RAmD0"
+}

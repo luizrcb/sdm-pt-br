@@ -1,0 +1,194 @@
+{
+  "name": "Punho-de-Vime",
+  "type": "npc",
+  "img": "icons/creatures/magical/construct-face-stone-pink.webp",
+  "system": {
+    "biography": "<p><strong>Portador de Vime.</strong> Um corpo de vime trançado que anda por fios; não respira, não come, não dorme.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 1,
+    "life": {
+      "value": 8,
+      "max": 8
+    },
+    "morale": 5,
+    "defense": 11,
+    "bonus": 3,
+    "damage": "1d6",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 1,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "fetish",
+      "spirit",
+      "construct",
+      "member"
+    ],
+    "damage_type": "blunt"
+  },
+  "prototypeToken": {
+    "name": "Punho-de-Vime",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/magical/construct-face-stone-pink.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Sem Corpo",
+      "type": "trait",
+      "_id": "yhuV2kY08mhs3RLj",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497662862,
+        "modifiedTime": 1796497662862,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!donNLt0uOPvOD1x4.yhuV2kY08mhs3RLj",
+      "system": {
+        "description": "<p>Não respira, não come, não dorme; imune a veneno e doença.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [
+          "poison",
+          "bleeding",
+          "sleep"
+        ],
+        "resistances": {
+          "double": [
+            "fire"
+          ]
+        },
+        "tags": [
+          "fetish",
+          "spirit",
+          "construct"
+        ]
+      },
+      "effects": []
+    }
+  ],
+  "effects": [],
+  "folder": "4I9Us0iH9dinWMNb",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497662862,
+    "modifiedTime": 1796497662862,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "donNLt0uOPvOD1x4",
+  "sort": 0,
+  "_key": "!actors!donNLt0uOPvOD1x4"
+}

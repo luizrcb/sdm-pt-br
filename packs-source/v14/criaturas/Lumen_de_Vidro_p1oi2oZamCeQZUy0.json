@@ -1,0 +1,199 @@
+{
+  "name": "Lúmen de Vidro",
+  "type": "npc",
+  "img": "icons/creatures/magical/humanoid-silhouette-glowing-pink.webp",
+  "system": {
+    "biography": "<p><strong>Lúmen-Mor.</strong> A lâmpada mais antiga da comunidade; sua luz mostra o que as pessoas escondem.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 6,
+    "life": {
+      "value": 40,
+      "max": 40
+    },
+    "morale": 11,
+    "defense": 14,
+    "bonus": 8,
+    "damage": "1d10+6",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 1,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "human",
+      "lamphead",
+      "cabeca-de-lampada",
+      "leader"
+    ],
+    "damage_type": "piercing"
+  },
+  "prototypeToken": {
+    "name": "Lúmen de Vidro",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/magical/humanoid-silhouette-glowing-pink.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Luz na Cabeça",
+      "type": "trait",
+      "_id": "TuDX6iM6OCMIabch",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497662862,
+        "modifiedTime": 1796497662862,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!p1oi2oZamCeQZUy0.TuDX6iM6OCMIabch",
+      "system": {
+        "description": "<p>Ilumina como uma tocha; pode apagar a própria luz para se esconder.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [],
+        "resistances": {
+          "half": [
+            "radiant"
+          ]
+        },
+        "tags": [
+          "human",
+          "lamphead",
+          "cabeca-de-lampada"
+        ],
+        "light": {
+          "preset": "torch",
+          "bright": 4,
+          "dim": 8,
+          "color": "#ffd27a",
+          "animation": "torch",
+          "speed": 5,
+          "intensity": 5
+        }
+      },
+      "effects": []
+    }
+  ],
+  "effects": [],
+  "folder": "BvsN2l4eI83wiWeH",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497662862,
+    "modifiedTime": 1796497662862,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "p1oi2oZamCeQZUy0",
+  "sort": 0,
+  "_key": "!actors!p1oi2oZamCeQZUy0"
+}

@@ -33,7 +33,7 @@
     },
     "cost": 90,
     "cost_frequency": "",
-    "description": "<p>Oito braços pequenos e uma inteligência desconfortável. Aprende assinaturas, imita caligrafia e esconde objetos em potes.</p><p>@UUID[Compendium.uvg-shared.criaturas.Actor.aNvJOAsXFn1gWEpJ]{Polvo de Tinta}}</p>",
+    "description": "<p>Oito braços pequenos e uma inteligência desconfortável. Aprende assinaturas, imita caligrafia e esconde objetos em potes.</p><p>@UUID[Compendium.sdm-pt-br.criaturas.Actor.aNvJOAsXFn1gWEpJ]{Polvo de Tinta}}</p>",
     "quantity": 1,
     "size": {
       "value": 1,
@@ -108,12 +108,12 @@
       "completed": 0,
       "required": 0
     },
-    "pet": "Compendium.uvg-shared.criaturas.Actor.aNvJOAsXFn1gWEpJ",
+    "pet": "Compendium.sdm-pt-br.criaturas.Actor.aNvJOAsXFn1gWEpJ",
     "use": {
       "self": true,
       "keep": true,
       "actions": {
-        "summon": "Compendium.uvg-shared.criaturas.Actor.aNvJOAsXFn1gWEpJ",
+        "summon": "Compendium.sdm-pt-br.criaturas.Actor.aNvJOAsXFn1gWEpJ",
         "summon_count": "1",
         "summon_level": "",
         "summon_rounds": 0,

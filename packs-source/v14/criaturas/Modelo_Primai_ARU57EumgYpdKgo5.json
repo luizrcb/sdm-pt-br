@@ -1,0 +1,186 @@
+{
+  "name": "Modelo Primaï",
+  "type": "npc",
+  "img": "icons/creatures/magical/humanoid-silhoette-alien-gray.webp",
+  "system": {
+    "biography": "<p><strong>O Original.</strong> Diz ser o humano que todos os sintéticos copiam; talvez seja só mais uma cópia.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 3,
+    "life": {
+      "value": 17,
+      "max": 17
+    },
+    "morale": 7,
+    "defense": 13,
+    "bonus": 5,
+    "damage": "1d10",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 1,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "synthetic",
+      "construct",
+      "outcast"
+    ],
+    "damage_type": "piercing"
+  },
+  "prototypeToken": {
+    "name": "Modelo Primaï",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/magical/humanoid-silhoette-alien-gray.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Sistema Especialista",
+      "type": "trait",
+      "_id": "7gVJmhySyiTj4G0z",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497662862,
+        "modifiedTime": 1796497662862,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!ARU57EumgYpdKgo5.7gVJmhySyiTj4G0z",
+      "system": {
+        "description": "<p>Uma perícia com +6; falhas sociais com quem sabe o que ele é.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [
+          "poison",
+          "bleeding"
+        ],
+        "tags": [
+          "synthetic",
+          "construct"
+        ]
+      },
+      "effects": []
+    }
+  ],
+  "effects": [],
+  "folder": "ZNF7MQyYWDHePzua",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497662862,
+    "modifiedTime": 1796497662862,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "ARU57EumgYpdKgo5",
+  "sort": 0,
+  "_key": "!actors!ARU57EumgYpdKgo5"
+}

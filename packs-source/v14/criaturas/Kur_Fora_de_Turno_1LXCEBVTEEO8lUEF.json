@@ -1,0 +1,186 @@
+{
+  "name": "Kur Fora-de-Turno",
+  "type": "npc",
+  "img": "icons/environment/people/infantry-armored.webp",
+  "system": {
+    "biography": "<p><strong>Médico de Campo.</strong> Cose feridas com fio de paraquedas e reza em duas línguas.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 4,
+    "life": {
+      "value": 28,
+      "max": 28
+    },
+    "morale": 9,
+    "defense": 14,
+    "bonus": 6,
+    "damage": "1d12",
+    "cost": "",
+    "supply": "",
+    "isWarrior": true,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 1,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "human",
+      "soldier",
+      "veteran"
+    ],
+    "damage_type": "slashing"
+  },
+  "prototypeToken": {
+    "name": "Kur Fora-de-Turno",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/environment/people/infantry-armored.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Disciplina",
+      "type": "trait",
+      "_id": "zLvCu1fM2yVXtNEk",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497662862,
+        "modifiedTime": 1796497662862,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!1LXCEBVTEEO8lUEF.zLvCu1fM2yVXtNEk",
+      "system": {
+        "description": "<p>Vantagem contra medo e em formações; obedece à última ordem recebida.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [],
+        "save_advantage": [
+          "fear"
+        ],
+        "tags": [
+          "human",
+          "soldier"
+        ]
+      },
+      "effects": []
+    }
+  ],
+  "effects": [],
+  "folder": "I8UiEnlD1gCCqdsH",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497662862,
+    "modifiedTime": 1796497662862,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "1LXCEBVTEEO8lUEF",
+  "sort": 0,
+  "_key": "!actors!1LXCEBVTEEO8lUEF"
+}

@@ -1,0 +1,183 @@
+{
+  "name": "Lama Denk-Zen",
+  "type": "npc",
+  "img": "icons/environment/people/infantry-armored.webp",
+  "system": {
+    "biography": "<p><strong>Turista Perdido.</strong> Segue um mapa de ontem; o lugar mudou de lugar.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 4,
+    "life": {
+      "value": 28,
+      "max": 28
+    },
+    "morale": 9,
+    "defense": 14,
+    "bonus": 6,
+    "damage": "1d12",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": true,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 1,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "human",
+      "tourist",
+      "veteran"
+    ],
+    "damage_type": "piercing"
+  },
+  "prototypeToken": {
+    "name": "Lama Denk-Zen",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/environment/people/infantry-armored.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Olhar de Forasteiro",
+      "type": "trait",
+      "_id": "cW6FzhSvtmJacK5U",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497662862,
+        "modifiedTime": 1796497662862,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!Zmw4df4ynmppaKgu.cW6FzhSvtmJacK5U",
+      "system": {
+        "description": "<p>Nota detalhes que os locais ignoram; desvantagem em etiqueta local.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [],
+        "tags": [
+          "human",
+          "tourist"
+        ]
+      },
+      "effects": []
+    }
+  ],
+  "effects": [],
+  "folder": "haVny3uHnLb1IbSd",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497662862,
+    "modifiedTime": 1796497662862,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "Zmw4df4ynmppaKgu",
+  "sort": 0,
+  "_key": "!actors!Zmw4df4ynmppaKgu"
+}

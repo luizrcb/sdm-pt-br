@@ -1,0 +1,232 @@
+{
+  "name": "Mãe-Toca",
+  "type": "npc",
+  "img": "icons/creatures/mammals/rodent-rat-green.webp",
+  "system": {
+    "biography": "<p><strong>Sem-Toca.</strong> Expulso da colônia; dorme em ruínas e fala com os ossos que encontra.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 3,
+    "life": {
+      "value": 17,
+      "max": 17
+    },
+    "morale": 7,
+    "defense": 13,
+    "bonus": 5,
+    "damage": "1d10",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 1,
+    "capacity": 3,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "marmotfolk",
+      "animal",
+      "outcast"
+    ],
+    "damage_type": "blunt"
+  },
+  "prototypeToken": {
+    "name": "Mãe-Toca",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/mammals/rodent-rat-green.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Ossos Flexíveis",
+      "type": "trait",
+      "_id": "dLWilS7o1KJXw5m6",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497662862,
+        "modifiedTime": 1796497662862,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!bEkmvxwL2rWlXXec.dLWilS7o1KJXw5m6",
+      "system": {
+        "description": "<p>Pode se contorcer para passar por aberturas estreitas; +1 de defesa.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [],
+        "save_advantage": [
+          "restrain"
+        ],
+        "tags": [
+          "marmotfolk",
+          "animal"
+        ]
+      },
+      "effects": [
+        {
+          "name": "Ossos Flexíveis",
+          "origin": null,
+          "img": "icons/svg/aura.svg",
+          "_id": "jJCS1cixImh6zGM2",
+          "type": "base",
+          "system": {
+            "changes": [
+              {
+                "key": "system.defense_bonus",
+                "value": "1",
+                "type": "add",
+                "phase": "initial"
+              }
+            ]
+          },
+          "disabled": false,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "description": "",
+          "tint": "#ffffff",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.371",
+            "systemId": "sdm",
+            "systemVersion": "1.12.0",
+            "createdTime": 1796500055661,
+            "modifiedTime": 1796500055661,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "showIcon": 1,
+          "folder": null,
+          "start": null,
+          "_key": "!actors.items.effects!bEkmvxwL2rWlXXec.dLWilS7o1KJXw5m6.jJCS1cixImh6zGM2"
+        }
+      ]
+    }
+  ],
+  "effects": [],
+  "folder": "rQhMUfaZx3OIkaor",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497662862,
+    "modifiedTime": 1796497662862,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "bEkmvxwL2rWlXXec",
+  "sort": 0,
+  "_key": "!actors!bEkmvxwL2rWlXXec"
+}

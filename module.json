@@ -91,6 +91,18 @@
       },
       "system": "sdm",
       "flags": {}
+    },
+    {
+      "name": "criaturas",
+      "label": "Criaturas UVG",
+      "path": "packs/criaturas",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "sdm",
+      "flags": {}
     }
   ],
   "packFolders": [
@@ -101,7 +113,8 @@
       "packs": [
         "equipamentos-1",
         "tracos",
-        "efeitos"
+        "efeitos",
+        "criaturas"
       ]
     }
   ]

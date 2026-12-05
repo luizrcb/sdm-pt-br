@@ -1,0 +1,236 @@
+{
+  "name": "Casco-Montanha",
+  "type": "npc",
+  "img": "icons/creatures/mammals/beast-horned-scaled-glowing-orange.webp",
+  "system": {
+    "biography": "<p><strong>Filhote de Casco.</strong> Um Vech do tamanho de uma casa pequena; carrega uma família de refugiados nas costas.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 1,
+    "life": {
+      "value": 8,
+      "max": 8
+    },
+    "morale": 5,
+    "defense": 11,
+    "bonus": 3,
+    "damage": "1d6",
+    "cost": "",
+    "supply": "",
+    "isWarrior": true,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 1,
+    "capacity": 20,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "vech",
+      "beast",
+      "mount",
+      "member"
+    ],
+    "damage_type": "blunt"
+  },
+  "prototypeToken": {
+    "name": "Casco-Montanha",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/mammals/beast-horned-scaled-glowing-orange.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Casco-Ilha",
+      "type": "trait",
+      "_id": "qN2c2FJcJBQ1IXqA",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497662862,
+        "modifiedTime": 1796497662862,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!Kas9yR06HXU1dSo5.qN2c2FJcJBQ1IXqA",
+      "system": {
+        "description": "<p>Carrega até 20 slots de carga; quem está nas costas tem cobertura total.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [],
+        "resistances": {
+          "immune": [
+            "piercing"
+          ]
+        },
+        "tags": [
+          "vech",
+          "beast",
+          "mount"
+        ]
+      },
+      "effects": [
+        {
+          "name": "Casco-Ilha",
+          "origin": null,
+          "img": "icons/svg/aura.svg",
+          "_id": "CisKR3imA93v4Z4j",
+          "type": "base",
+          "system": {
+            "changes": [
+              {
+                "key": "system.capacity",
+                "value": "20",
+                "type": "override",
+                "phase": "initial"
+              }
+            ]
+          },
+          "disabled": false,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "description": "",
+          "tint": "#ffffff",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.371",
+            "systemId": "sdm",
+            "systemVersion": "1.12.0",
+            "createdTime": 1796500055661,
+            "modifiedTime": 1796500055661,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "showIcon": 1,
+          "folder": null,
+          "start": null,
+          "_key": "!actors.items.effects!Kas9yR06HXU1dSo5.qN2c2FJcJBQ1IXqA.CisKR3imA93v4Z4j"
+        }
+      ]
+    }
+  ],
+  "effects": [],
+  "folder": "scVhJVgxsyVAG7AT",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497662862,
+    "modifiedTime": 1796497662862,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "Kas9yR06HXU1dSo5",
+  "sort": 0,
+  "_key": "!actors!Kas9yR06HXU1dSo5"
+}

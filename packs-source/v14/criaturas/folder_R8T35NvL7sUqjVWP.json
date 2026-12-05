@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": "vFzhQSP1I1rxZYQa",
+  "name": "Burguês",
+  "color": null,
+  "sorting": "a",
+  "_id": "R8T35NvL7sUqjVWP",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497027768,
+    "modifiedTime": 1796497027768,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!R8T35NvL7sUqjVWP"
+}

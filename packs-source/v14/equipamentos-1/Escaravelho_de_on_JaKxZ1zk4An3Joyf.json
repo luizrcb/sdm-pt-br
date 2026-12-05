@@ -33,7 +33,7 @@
     },
     "cost": 80,
     "cost_frequency": "",
-    "description": "<p>Um besouro do tamanho de uma mão, com élitros que brilham quando está carregado. Gosta de dormir em aparelhos desligados.</p><p>@UUID[Compendium.uvg-shared.criaturas.Actor.dqXwx0LOVXCZu79A]{Escaravelho de Íon}}</p>",
+    "description": "<p>Um besouro do tamanho de uma mão, com élitros que brilham quando está carregado. Gosta de dormir em aparelhos desligados.</p><p>@UUID[Compendium.sdm-pt-br.criaturas.Actor.dqXwx0LOVXCZu79A]{Escaravelho de Íon}}</p>",
     "quantity": 1,
     "size": {
       "value": 1,
@@ -108,12 +108,12 @@
       "completed": 0,
       "required": 0
     },
-    "pet": "Compendium.uvg-shared.criaturas.Actor.dqXwx0LOVXCZu79A",
+    "pet": "Compendium.sdm-pt-br.criaturas.Actor.dqXwx0LOVXCZu79A",
     "use": {
       "self": true,
       "keep": true,
       "actions": {
-        "summon": "Compendium.uvg-shared.criaturas.Actor.dqXwx0LOVXCZu79A",
+        "summon": "Compendium.sdm-pt-br.criaturas.Actor.dqXwx0LOVXCZu79A",
         "summon_count": "1",
         "summon_level": "",
         "summon_rounds": 0,

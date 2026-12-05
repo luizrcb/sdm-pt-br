@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": "vFzhQSP1I1rxZYQa",
+  "name": "Mago",
+  "color": null,
+  "sorting": "a",
+  "_id": "T3V1ddJgn4cM5QUz",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497027768,
+    "modifiedTime": 1796497027768,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!T3V1ddJgn4cM5QUz"
+}

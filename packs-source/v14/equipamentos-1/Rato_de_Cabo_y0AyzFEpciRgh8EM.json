@@ -33,7 +33,7 @@
     },
     "cost": 30,
     "cost_frequency": "",
-    "description": "<p>Um rato de dentes metálicos que rói fios vivos e nunca leva choque. Sabe onde a corrente está antes de você.</p><p>@UUID[Compendium.uvg-shared.criaturas.Actor.jYBL86N3kqvE8a05]{Rato de Cabo}}</p>",
+    "description": "<p>Um rato de dentes metálicos que rói fios vivos e nunca leva choque. Sabe onde a corrente está antes de você.</p><p>@UUID[Compendium.sdm-pt-br.criaturas.Actor.jYBL86N3kqvE8a05]{Rato de Cabo}}</p>",
     "quantity": 1,
     "size": {
       "value": 1,
@@ -108,12 +108,12 @@
       "completed": 0,
       "required": 0
     },
-    "pet": "Compendium.uvg-shared.criaturas.Actor.jYBL86N3kqvE8a05",
+    "pet": "Compendium.sdm-pt-br.criaturas.Actor.jYBL86N3kqvE8a05",
     "use": {
       "self": true,
       "keep": true,
       "actions": {
-        "summon": "Compendium.uvg-shared.criaturas.Actor.jYBL86N3kqvE8a05",
+        "summon": "Compendium.sdm-pt-br.criaturas.Actor.jYBL86N3kqvE8a05",
         "summon_count": "1",
         "summon_level": "",
         "summon_rounds": 0,

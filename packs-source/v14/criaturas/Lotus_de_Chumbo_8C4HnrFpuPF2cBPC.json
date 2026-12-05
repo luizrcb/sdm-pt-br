@@ -1,0 +1,401 @@
+{
+  "name": "Lótus de Chumbo",
+  "type": "npc",
+  "img": "icons/consumables/plants/leaf-hastate-glowing-green.webp",
+  "system": {
+    "biography": "<p>Floresce na radiação e cheira a chuva quente. O pólen brilha verde e adoece quem respira; as pétalas são pesadas como moedas.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 3,
+    "life": {
+      "value": 18,
+      "max": 18
+    },
+    "morale": 8,
+    "defense": 12,
+    "bonus": 5,
+    "damage": "1d10",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 0,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "plant",
+      "lotus",
+      "lead"
+    ],
+    "damage_type": "poison"
+  },
+  "prototypeToken": {
+    "name": "Lótus de Chumbo",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/consumables/plants/leaf-hastate-glowing-green.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Pólen Radioativo",
+      "type": "trait",
+      "_id": "CCTNMiZO4VasqJcP",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497392171,
+        "modifiedTime": 1796497392171,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!8C4HnrFpuPF2cBPC.CCTNMiZO4VasqJcP",
+      "system": {
+        "description": "<p>Aura pequena: quem respira resiste (Resistência) ou fica envenenado por uma hora.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [
+          "poison"
+        ],
+        "resistances": {
+          "immune": [
+            "radiant"
+          ],
+          "double": [
+            "fire"
+          ]
+        },
+        "tags": [
+          "plant",
+          "lotus",
+          "lead"
+        ],
+        "light": {
+          "preset": "glow",
+          "bright": 3,
+          "dim": 6,
+          "color": "#8aff5a",
+          "animation": "torch",
+          "speed": 5,
+          "intensity": 5
+        }
+      },
+      "effects": [
+        {
+          "name": "Pólen Radioativo",
+          "origin": null,
+          "img": "icons/svg/aura.svg",
+          "_id": "3h8xxBlX8tIAXIPh",
+          "type": "base",
+          "system": {
+            "changes": [],
+            "aura": {
+              "enabled": true,
+              "band": "close",
+              "distance": 0,
+              "disposition": "any",
+              "applyToSelf": false,
+              "canStack": true,
+              "bestFormula": "",
+              "evaluateOnSource": true,
+              "walls": true,
+              "combatOnly": false,
+              "showRadius": false,
+              "color": null
+            },
+            "roundDamage": {
+              "formula": "1d4",
+              "target": "inside",
+              "damageType": "poison"
+            }
+          },
+          "disabled": false,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "description": "Cada rodada, criaturas próximas sofrem 1d4 de veneno.",
+          "tint": "#ffffff",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.371",
+            "systemId": "sdm",
+            "systemVersion": "1.12.0",
+            "createdTime": 1796500055661,
+            "modifiedTime": 1796500055661,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "showIcon": 1,
+          "folder": null,
+          "start": null,
+          "_key": "!actors.items.effects!8C4HnrFpuPF2cBPC.CCTNMiZO4VasqJcP.3h8xxBlX8tIAXIPh"
+        }
+      ]
+    },
+    {
+      "name": "Nuvem de Pólen",
+      "type": "gear",
+      "_id": "kEj8WRn9amiaGKoh",
+      "img": "icons/consumables/plants/leaf-hastate-glowing-green.webp",
+      "system": {
+        "readied": false,
+        "categories": [
+          "damage",
+          "poison"
+        ],
+        "status": "",
+        "resources": "",
+        "charges": {
+          "value": 0,
+          "max": 0
+        },
+        "replenish": {
+          "value": 0
+        },
+        "area": {
+          "value": ""
+        },
+        "flare": {
+          "value": 0
+        },
+        "pocket": {
+          "value": 0
+        },
+        "resistant": {
+          "value": ""
+        },
+        "cost": 0,
+        "cost_frequency": "",
+        "description": "<p><em>Pólen de Chumbo, A Flor Que Adoece</em></p>\n<p>A flor solta uma nuvem de pólen verde que brilha no escuro. Quem respira sofre [[/r 2d6]] de dano de veneno, Resistência para metade, e resiste de novo ou fica envenenado por uma hora.</p>",
+        "quantity": 1,
+        "size": {
+          "value": 1,
+          "unit": "soaps"
+        },
+        "features": [],
+        "attributes": {
+          "initiative": "",
+          "level": 0,
+          "life": {
+            "value": 1,
+            "max": 1
+          },
+          "morale": 2,
+          "defense": 7,
+          "bonus": 1,
+          "damage": "1d4",
+          "capacity": 1
+        },
+        "is_hallmark": false,
+        "hallmark": {
+          "level": 0,
+          "experience": "0"
+        },
+        "container": "",
+        "capacity": {
+          "max": 1
+        },
+        "type": "power",
+        "starting_kit": false,
+        "is_supply": false,
+        "supply_type": "",
+        "packed_remaining_items": 10,
+        "power": {
+          "img": "icons/consumables/plants/leaf-hastate-glowing-green.webp",
+          "name": "",
+          "description": "",
+          "is_dangerous": false,
+          "level": 3,
+          "range": "curto, ~15 m",
+          "target": "uma nuvem",
+          "duration": "1 minuto",
+          "overcharge": "<p>A nuvem dura uma hora e o dano sobe para [[/r 3d6]].</p>",
+          "roll_formula": "2d6",
+          "overcharge_roll_formula": "3d6",
+          "default_ability": "",
+          "visualTheme": "poison",
+          "area": "small",
+          "area_shape": "circle",
+          "area_across": 6,
+          "area_affects": "everyone",
+          "area_resolve": "save",
+          "area_save_ability": "end",
+          "area_save_target": 13,
+          "area_save_pass": "half",
+          "damage_type": "poison"
+        },
+        "powers_current_index": 0,
+        "max_powers": 12,
+        "powers": [],
+        "armor": {
+          "value": 0,
+          "type": "",
+          "cumbersome": false,
+          "powered": null
+        },
+        "ward": {
+          "value": 0,
+          "type": "",
+          "armor": 0
+        },
+        "weapon": {
+          "damage": {
+            "base": "1d4",
+            "versatile": "1d4",
+            "bonus": ""
+          },
+          "range": "",
+          "versatile": false
+        },
+        "cure_steps": {
+          "completed": 0,
+          "required": 0
+        },
+        "pet": ""
+      },
+      "effects": [],
+      "sort": 1,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796500096207,
+        "modifiedTime": 1796500096207,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!8C4HnrFpuPF2cBPC.kEj8WRn9amiaGKoh"
+    }
+  ],
+  "effects": [],
+  "folder": "zAIFUCGKVgBITHmB",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497392171,
+    "modifiedTime": 1796497392171,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "8C4HnrFpuPF2cBPC",
+  "sort": 0,
+  "_key": "!actors!8C4HnrFpuPF2cBPC"
+}

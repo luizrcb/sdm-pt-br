@@ -1,0 +1,190 @@
+{
+  "name": "Kalis Elfbayi",
+  "type": "npc",
+  "img": "icons/creatures/mammals/cat-hunched-glowing-red.webp",
+  "system": {
+    "biography": "<p><strong>Servo de Gato.</strong> Serve um Lorde Felino que talvez seja um gato; ninguém tem coragem de perguntar.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 1,
+    "life": {
+      "value": 8,
+      "max": 8
+    },
+    "morale": 5,
+    "defense": 11,
+    "bonus": 3,
+    "damage": "1d6",
+    "cost": "",
+    "supply": "",
+    "isWarrior": true,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 2,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "catlord",
+      "feline",
+      "noble",
+      "cat-lord",
+      "member"
+    ],
+    "damage_type": "slashing"
+  },
+  "prototypeToken": {
+    "name": "Kalis Elfbayi",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/mammals/cat-hunched-glowing-red.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Telepatia Felina",
+      "type": "trait",
+      "_id": "G40ZdudYUTFF73B0",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497662862,
+        "modifiedTime": 1796497662862,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!MFKLB8u311Oyl7VK.G40ZdudYUTFF73B0",
+      "system": {
+        "description": "<p>Comunica-se mentalmente com felinos e com quem já foi mordido por um.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [],
+        "save_advantage": [
+          "confused"
+        ],
+        "tags": [
+          "catlord",
+          "feline",
+          "noble",
+          "cat-lord"
+        ]
+      },
+      "effects": []
+    }
+  ],
+  "effects": [],
+  "folder": "Z4ZfaT94gunY1QxF",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497662862,
+    "modifiedTime": 1796497662862,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "MFKLB8u311Oyl7VK",
+  "sort": 0,
+  "_key": "!actors!MFKLB8u311Oyl7VK"
+}

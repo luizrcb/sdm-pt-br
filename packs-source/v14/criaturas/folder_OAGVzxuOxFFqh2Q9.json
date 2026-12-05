@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": "rDcMjsma983vYKKw",
+  "name": "Enxames",
+  "color": null,
+  "sorting": "a",
+  "_id": "OAGVzxuOxFFqh2Q9",
+  "description": "",
+  "sort": 5,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497392171,
+    "modifiedTime": 1796497392171,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!OAGVzxuOxFFqh2Q9"
+}

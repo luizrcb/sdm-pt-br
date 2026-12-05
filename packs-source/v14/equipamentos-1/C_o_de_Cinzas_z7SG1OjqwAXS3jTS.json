@@ -33,7 +33,7 @@
     },
     "cost": 40,
     "cost_frequency": "",
-    "description": "<p>Um cão de pelo grisalho que come brasas e dorme perto do fogo. Rosna quando o vento muda — e às vezes quando não muda.</p><p>@UUID[Compendium.uvg-shared.criaturas.Actor.t4Deb0uSHoEbEtKF]{Cão de Cinzas}}</p>",
+    "description": "<p>Um cão de pelo grisalho que come brasas e dorme perto do fogo. Rosna quando o vento muda — e às vezes quando não muda.</p><p>@UUID[Compendium.sdm-pt-br.criaturas.Actor.t4Deb0uSHoEbEtKF]{Cão de Cinzas}}</p>",
     "quantity": 1,
     "size": {
       "value": 1,
@@ -108,12 +108,12 @@
       "completed": 0,
       "required": 0
     },
-    "pet": "Compendium.uvg-shared.criaturas.Actor.t4Deb0uSHoEbEtKF",
+    "pet": "Compendium.sdm-pt-br.criaturas.Actor.t4Deb0uSHoEbEtKF",
     "use": {
       "self": true,
       "keep": true,
       "actions": {
-        "summon": "Compendium.uvg-shared.criaturas.Actor.t4Deb0uSHoEbEtKF",
+        "summon": "Compendium.sdm-pt-br.criaturas.Actor.t4Deb0uSHoEbEtKF",
         "summon_count": "1",
         "summon_level": "",
         "summon_rounds": 0,

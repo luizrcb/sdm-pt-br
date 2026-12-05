@@ -33,7 +33,7 @@
     },
     "cost": 60,
     "cost_frequency": "",
-    "description": "<p>Asas finas como lâminas e olhos que veem calor. É frágil, orgulhoso e volta sempre — quase sempre.</p><p>@UUID[Compendium.uvg-shared.criaturas.Actor.7VCFhedRoiog7OZv]{Falcão de Vidro}}</p>",
+    "description": "<p>Asas finas como lâminas e olhos que veem calor. É frágil, orgulhoso e volta sempre — quase sempre.</p><p>@UUID[Compendium.sdm-pt-br.criaturas.Actor.7VCFhedRoiog7OZv]{Falcão de Vidro}}</p>",
     "quantity": 1,
     "size": {
       "value": 1,
@@ -108,12 +108,12 @@
       "completed": 0,
       "required": 0
     },
-    "pet": "Compendium.uvg-shared.criaturas.Actor.7VCFhedRoiog7OZv",
+    "pet": "Compendium.sdm-pt-br.criaturas.Actor.7VCFhedRoiog7OZv",
     "use": {
       "self": true,
       "keep": true,
       "actions": {
-        "summon": "Compendium.uvg-shared.criaturas.Actor.7VCFhedRoiog7OZv",
+        "summon": "Compendium.sdm-pt-br.criaturas.Actor.7VCFhedRoiog7OZv",
         "summon_count": "1",
         "summon_level": "",
         "summon_rounds": 0,

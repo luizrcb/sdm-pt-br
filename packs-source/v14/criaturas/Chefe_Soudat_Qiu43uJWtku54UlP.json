@@ -1,0 +1,208 @@
+{
+  "name": "Chefe Soudat",
+  "type": "npc",
+  "img": "icons/environment/people/cleric-grey.webp",
+  "system": {
+    "biography": "<p><strong>Reunião Eterna.</strong> Preso numa reunião há dez anos; os participantes são esqueletos.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 3,
+    "life": {
+      "value": 17,
+      "max": 17
+    },
+    "morale": 7,
+    "defense": 13,
+    "bonus": 5,
+    "damage": "1d10",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": true,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 1,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "human",
+      "manager",
+      "outcast"
+    ],
+    "damage_type": "piercing"
+  },
+  "prototypeToken": {
+    "name": "Chefe Soudat",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/environment/people/cleric-grey.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Burocracia",
+      "type": "trait",
+      "_id": "CwQf12tw4kbW5P0A",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497662862,
+        "modifiedTime": 1796497662862,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!Qiu43uJWtku54UlP.CwQf12tw4kbW5P0A",
+      "system": {
+        "description": "<p>Pode atrasar uma ação inimiga com uma exigência de formulário (uma rodada).</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [],
+        "tags": [
+          "human",
+          "manager"
+        ],
+        "use": {
+          "enabled": true,
+          "cost_life": "",
+          "cost_hero_dice": "",
+          "cost_ability": "",
+          "cost_ability_amount": "",
+          "cost_ability_or": "",
+          "cost_either": false,
+          "self": false,
+          "tags": [],
+          "except_tags": [],
+          "actions": {
+            "status": "slowed",
+            "status_target": "targets",
+            "status_save": true,
+            "status_save_ability": "aur",
+            "status_duration": "1",
+            "status_duration_units": "rounds",
+            "text": "Uma exigência de formulário atrasa o alvo por uma rodada (Aura para evitar)."
+          },
+          "duration": {
+            "value": null,
+            "units": ""
+          }
+        }
+      },
+      "effects": []
+    }
+  ],
+  "effects": [],
+  "folder": "xSuTWQhuz1ATHPTM",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497662862,
+    "modifiedTime": 1796497662862,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "Qiu43uJWtku54UlP",
+  "sort": 0,
+  "_key": "!actors!Qiu43uJWtku54UlP"
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": "vFzhQSP1I1rxZYQa",
+  "name": "Bárbaro",
+  "color": null,
+  "sorting": "a",
+  "_id": "Q7SIP2vMb34FRgER",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497027768,
+    "modifiedTime": 1796497027768,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!Q7SIP2vMb34FRgER"
+}

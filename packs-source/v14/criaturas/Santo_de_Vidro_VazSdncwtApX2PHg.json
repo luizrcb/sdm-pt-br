@@ -1,0 +1,202 @@
+{
+  "name": "Santo de Vidro",
+  "type": "npc",
+  "img": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
+  "system": {
+    "biography": "<p>Um mártir visto através de vidro rachado. Quem olha de perto vê o próprio pecado refletido na fratura; alguns rezam, outros correm.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 5,
+    "life": {
+      "value": 29,
+      "max": 29
+    },
+    "morale": 9,
+    "defense": 14,
+    "bonus": 7,
+    "damage": "1d8+5",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 1,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "spirit",
+      "saint",
+      "glass"
+    ],
+    "damage_type": "radiant"
+  },
+  "prototypeToken": {
+    "name": "Santo de Vidro",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/magical/fae-fairy-winged-glowing-green.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Reflexo do Pecado",
+      "type": "trait",
+      "_id": "WltqYX5LwmLMZSrB",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497392171,
+        "modifiedTime": 1796497392171,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!VazSdncwtApX2PHg.WltqYX5LwmLMZSrB",
+      "system": {
+        "description": "<p>Quem olha o santo resiste (Aura) ou fica atordoado por uma rodada.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [],
+        "resistances": {
+          "half": [
+            "radiant"
+          ]
+        },
+        "tags": [
+          "spirit",
+          "saint",
+          "glass"
+        ],
+        "triggers": [
+          {
+            "roll": "hit",
+            "condition": "always",
+            "status": "stun",
+            "status_target": "targets",
+            "status_save": true,
+            "status_save_ability": "aur",
+            "status_duration": "1",
+            "status_duration_units": "rounds",
+            "text": "Quem olha o santo resiste (Aura) ou fica atordoado."
+          }
+        ]
+      },
+      "effects": []
+    }
+  ],
+  "effects": [],
+  "folder": "ceDekikUbZCsJVQ8",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497392171,
+    "modifiedTime": 1796497392171,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "VazSdncwtApX2PHg",
+  "sort": 0,
+  "_key": "!actors!VazSdncwtApX2PHg"
+}

@@ -1,0 +1,332 @@
+{
+  "name": "Dragão de Vidro Negro",
+  "type": "npc",
+  "img": "icons/creatures/reptiles/dragon-horned-blue.webp",
+  "system": {
+    "biography": "<p>Uma fratura voadora no céu. O corpo reflete um céu que não é o daqui; quem entra no reflexo não volta com a mesma sombra.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 8,
+    "life": {
+      "value": 68,
+      "max": 68
+    },
+    "morale": 10,
+    "defense": 15,
+    "bonus": 10,
+    "damage": "2d8+8",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 2,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "dragon",
+      "beast",
+      "glass"
+    ],
+    "damage_type": "slashing"
+  },
+  "prototypeToken": {
+    "name": "Dragão de Vidro Negro",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/reptiles/dragon-horned-blue.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Reflexo Cortante",
+      "type": "trait",
+      "_id": "pIAS4LdKpnh89Lfe",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497392171,
+        "modifiedTime": 1796497392171,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!EjEXSf5pCC9Pu1sX.pIAS4LdKpnh89Lfe",
+      "system": {
+        "description": "<p>Cria 1d4 sósias de vidro que duram até serem acertadas; ataques contra ele têm desvantagem enquanto houver sósias.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [],
+        "resistances": {
+          "half": [
+            "slashing"
+          ],
+          "immune": [
+            "radiant"
+          ]
+        },
+        "tags": [
+          "dragon",
+          "beast",
+          "glass"
+        ]
+      },
+      "effects": []
+    },
+    {
+      "name": "Sopro de Vidro",
+      "type": "gear",
+      "_id": "WlxEADT6QJd7aNNU",
+      "img": "icons/magic/unholy/strike-beam-blood-red-purple.webp",
+      "system": {
+        "readied": false,
+        "categories": [
+          "damage",
+          "slashing"
+        ],
+        "status": "",
+        "resources": "",
+        "charges": {
+          "value": 0,
+          "max": 0
+        },
+        "replenish": {
+          "value": 0
+        },
+        "area": {
+          "value": ""
+        },
+        "flare": {
+          "value": 0
+        },
+        "pocket": {
+          "value": 0
+        },
+        "resistant": {
+          "value": ""
+        },
+        "cost": 0,
+        "cost_frequency": "",
+        "description": "<p><em>Sopro de Vidro Negro, A Fratura Que Respira</em></p>\n<p>O dragão cospe uma nuvem de lascas de vidro negro que cortam o ar e a carne. Quem está no cone sofre [[/r 6d6]] de dano cortante; Agilidade para metade. As lascas continuam no chão por uma rodada, rangendo sob os pés.</p>",
+        "quantity": 1,
+        "size": {
+          "value": 1,
+          "unit": "soaps"
+        },
+        "features": [],
+        "attributes": {
+          "initiative": "",
+          "level": 0,
+          "life": {
+            "value": 1,
+            "max": 1
+          },
+          "morale": 2,
+          "defense": 7,
+          "bonus": 1,
+          "damage": "1d4",
+          "capacity": 1
+        },
+        "is_hallmark": false,
+        "hallmark": {
+          "level": 0,
+          "experience": "0"
+        },
+        "container": "",
+        "capacity": {
+          "max": 1
+        },
+        "type": "power",
+        "starting_kit": false,
+        "is_supply": false,
+        "supply_type": "",
+        "packed_remaining_items": 10,
+        "power": {
+          "img": "icons/magic/unholy/strike-beam-blood-red-purple.webp",
+          "name": "",
+          "description": "",
+          "is_dangerous": false,
+          "level": 8,
+          "range": "curto, ~15 m",
+          "target": "um cone",
+          "duration": "instantânea",
+          "overcharge": "<p>O dano sobe para [[/r 8d6]] e os fragmentos ficam no chão.</p>",
+          "roll_formula": "6d6",
+          "overcharge_roll_formula": "8d6",
+          "default_ability": "",
+          "visualTheme": "void",
+          "area": "large",
+          "area_shape": "cone",
+          "area_across": 12,
+          "area_affects": "everyone",
+          "area_resolve": "save",
+          "area_save_ability": "agi",
+          "area_save_target": 13,
+          "area_save_pass": "half",
+          "damage_type": "slashing"
+        },
+        "powers_current_index": 0,
+        "max_powers": 12,
+        "powers": [],
+        "armor": {
+          "value": 0,
+          "type": "",
+          "cumbersome": false,
+          "powered": null
+        },
+        "ward": {
+          "value": 0,
+          "type": "",
+          "armor": 0
+        },
+        "weapon": {
+          "damage": {
+            "base": "1d4",
+            "versatile": "1d4",
+            "bonus": ""
+          },
+          "range": "",
+          "versatile": false
+        },
+        "cure_steps": {
+          "completed": 0,
+          "required": 0
+        },
+        "pet": ""
+      },
+      "effects": [],
+      "sort": 1,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796500090964,
+        "modifiedTime": 1796500090964,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!EjEXSf5pCC9Pu1sX.WlxEADT6QJd7aNNU"
+    }
+  ],
+  "effects": [],
+  "folder": "twdIGEEjdDd1HKt1",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497392171,
+    "modifiedTime": 1796497392171,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "EjEXSf5pCC9Pu1sX",
+  "sort": 0,
+  "_key": "!actors!EjEXSf5pCC9Pu1sX"
+}

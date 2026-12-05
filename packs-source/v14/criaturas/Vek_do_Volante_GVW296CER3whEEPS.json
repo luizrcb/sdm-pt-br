@@ -1,0 +1,186 @@
+{
+  "name": "Vek do Volante",
+  "type": "npc",
+  "img": "icons/environment/people/cavalry-heavy.webp",
+  "system": {
+    "biography": "<p><strong>Mestre de Armas.</strong> Ensina a lutar para quem paga; ensina a morrer de graça.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 6,
+    "life": {
+      "value": 40,
+      "max": 40
+    },
+    "morale": 11,
+    "defense": 14,
+    "bonus": 8,
+    "damage": "1d10+6",
+    "cost": "",
+    "supply": "",
+    "isWarrior": true,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 1,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "human",
+      "fighter",
+      "leader"
+    ],
+    "damage_type": "slashing"
+  },
+  "prototypeToken": {
+    "name": "Vek do Volante",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/environment/people/cavalry-heavy.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Cicatrizes",
+      "type": "trait",
+      "_id": "eCg2pjbwrAj2bTNZ",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497662862,
+        "modifiedTime": 1796497662862,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!GVW296CER3whEEPS.eCg2pjbwrAj2bTNZ",
+      "system": {
+        "description": "<p>Cada cicatriz conta uma história: +1 de moral contra medo.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [],
+        "save_advantage": [
+          "fear"
+        ],
+        "tags": [
+          "human",
+          "fighter"
+        ]
+      },
+      "effects": []
+    }
+  ],
+  "effects": [],
+  "folder": "j8uF1lmImI3oFHL2",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497662862,
+    "modifiedTime": 1796497662862,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "GVW296CER3whEEPS",
+  "sort": 0,
+  "_key": "!actors!GVW296CER3whEEPS"
+}

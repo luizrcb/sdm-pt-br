@@ -1,0 +1,205 @@
+{
+  "name": "Vinha de Ossos",
+  "type": "npc",
+  "img": "icons/consumables/plants/dried-leaf-stem-twig-green.webp",
+  "system": {
+    "biography": "<p>Sobe em cadáveres e os usa como treliça. Floresce onde há medo; o perfume é doce e vem de longe, o que é pior.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 4,
+    "life": {
+      "value": 24,
+      "max": 24
+    },
+    "morale": 8,
+    "defense": 13,
+    "bonus": 6,
+    "damage": "1d12",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 1,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "plant",
+      "vine",
+      "bone"
+    ],
+    "damage_type": "blunt"
+  },
+  "prototypeToken": {
+    "name": "Vinha de Ossos",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/consumables/plants/dried-leaf-stem-twig-green.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Agarrar",
+      "type": "trait",
+      "_id": "YgnY0hToSs1chbCv",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497392171,
+        "modifiedTime": 1796497392171,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!MAFPgaHQzLLhvzRW.YgnY0hToSs1chbCv",
+      "system": {
+        "description": "<p>Ataque de alcance curto: agarra o alvo (Agilidade para escapar).</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [
+          "poison",
+          "bleeding"
+        ],
+        "resistances": {
+          "double": [
+            "fire"
+          ]
+        },
+        "tags": [
+          "plant",
+          "vine",
+          "bone"
+        ],
+        "triggers": [
+          {
+            "roll": "attack",
+            "condition": "success",
+            "status": "restrain",
+            "status_target": "targets",
+            "status_save": true,
+            "status_save_ability": "agi",
+            "status_duration": "1",
+            "status_duration_units": "rounds",
+            "text": "Agarra o alvo; Agilidade para escapar."
+          }
+        ]
+      },
+      "effects": []
+    }
+  ],
+  "effects": [],
+  "folder": "zAIFUCGKVgBITHmB",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497392171,
+    "modifiedTime": 1796497392171,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "MAFPgaHQzLLhvzRW",
+  "sort": 0,
+  "_key": "!actors!MAFPgaHQzLLhvzRW"
+}

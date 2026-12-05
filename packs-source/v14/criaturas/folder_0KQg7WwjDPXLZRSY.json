@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": "rDcMjsma983vYKKw",
+  "name": "Altos",
+  "color": null,
+  "sorting": "a",
+  "_id": "0KQg7WwjDPXLZRSY",
+  "description": "",
+  "sort": 6,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497392171,
+    "modifiedTime": 1796497392171,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!0KQg7WwjDPXLZRSY"
+}

@@ -1,0 +1,192 @@
+{
+  "name": "Corpo-Alegre",
+  "type": "npc",
+  "img": "icons/creatures/tentacles/tentacles-thing-green.webp",
+  "system": {
+    "biography": "<p><strong>Assimilador.</strong> Come cérebros e CPUs e cospe cápsulas de memória; diz que é uma forma de conversa.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 4,
+    "life": {
+      "value": 28,
+      "max": 28
+    },
+    "morale": 9,
+    "defense": 14,
+    "bonus": 6,
+    "damage": "1d12",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 1,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "vome",
+      "machine",
+      "post-mortal",
+      "veteran"
+    ],
+    "damage_type": "acid"
+  },
+  "prototypeToken": {
+    "name": "Corpo-Alegre",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/tentacles/tentacles-thing-green.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Fotossíntese",
+      "type": "trait",
+      "_id": "lW9nFYCt4Hxg8Q8C",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497662862,
+        "modifiedTime": 1796497662862,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!4FZfPrJDnbLUnIEV.lW9nFYCt4Hxg8Q8C",
+      "system": {
+        "description": "<p>Recupera 1 de vida por hora ao sol; não precisa comer.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [
+          "bleeding"
+        ],
+        "resistances": {
+          "half": [
+            "acid"
+          ]
+        },
+        "tags": [
+          "vome",
+          "machine",
+          "post-mortal"
+        ]
+      },
+      "effects": []
+    }
+  ],
+  "effects": [],
+  "folder": "S049Prv18B5OW7hG",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497662862,
+    "modifiedTime": 1796497662862,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "4FZfPrJDnbLUnIEV",
+  "sort": 0,
+  "_key": "!actors!4FZfPrJDnbLUnIEV"
+}

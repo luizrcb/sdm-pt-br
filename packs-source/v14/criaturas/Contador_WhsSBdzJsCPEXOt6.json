@@ -1,0 +1,261 @@
+{
+  "name": "Contador",
+  "type": "npc",
+  "img": "icons/creatures/magical/spirit-poison-smoke-green.webp",
+  "system": {
+    "biography": "<p><strong>Contador.</strong> Canta como um contador Geiger; quanto mais perto, mais agudo.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 2,
+    "life": {
+      "value": 14,
+      "max": 14
+    },
+    "morale": 6,
+    "defense": 12,
+    "bonus": 4,
+    "damage": "1d8",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 1,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "undead",
+      "radiation",
+      "ghost",
+      "radiation-ghost",
+      "specialist"
+    ],
+    "damage_type": "necrotic"
+  },
+  "prototypeToken": {
+    "name": "Contador",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/magical/spirit-poison-smoke-green.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Radiação",
+      "type": "trait",
+      "_id": "Ek1Q0pOEsedPLiWS",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497662862,
+        "modifiedTime": 1796497662862,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!WhsSBdzJsCPEXOt6.Ek1Q0pOEsedPLiWS",
+      "system": {
+        "description": "<p>Aura: quem fica perto sofre 1 de dano por rodada e não cicatriza naturalmente.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [
+          "poison"
+        ],
+        "resistances": {
+          "immune": [
+            "physical"
+          ]
+        },
+        "tags": [
+          "undead",
+          "radiation",
+          "ghost",
+          "radiation-ghost"
+        ],
+        "light": {
+          "preset": "glow",
+          "bright": 3,
+          "dim": 6,
+          "color": "#7aff7a",
+          "animation": "torch",
+          "speed": 5,
+          "intensity": 5
+        }
+      },
+      "effects": [
+        {
+          "name": "Radiação",
+          "origin": null,
+          "img": "icons/svg/aura.svg",
+          "_id": "7tBiJaJ0phHnX5Fd",
+          "type": "base",
+          "system": {
+            "changes": [],
+            "aura": {
+              "enabled": true,
+              "band": "close",
+              "distance": 0,
+              "disposition": "any",
+              "applyToSelf": false,
+              "canStack": true,
+              "bestFormula": "",
+              "evaluateOnSource": true,
+              "walls": true,
+              "combatOnly": false,
+              "showRadius": false,
+              "color": null
+            },
+            "roundDamage": {
+              "formula": "1",
+              "target": "inside",
+              "damageType": "radiant"
+            }
+          },
+          "disabled": false,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "description": "Cada rodada, criaturas próximas sofrem 1 de dano radiante.",
+          "tint": "#ffffff",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.371",
+            "systemId": "sdm",
+            "systemVersion": "1.12.0",
+            "createdTime": 1796500055661,
+            "modifiedTime": 1796500055661,
+            "lastModifiedBy": null,
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "showIcon": 1,
+          "folder": null,
+          "start": null,
+          "_key": "!actors.items.effects!WhsSBdzJsCPEXOt6.Ek1Q0pOEsedPLiWS.7tBiJaJ0phHnX5Fd"
+        }
+      ]
+    }
+  ],
+  "effects": [],
+  "folder": "sFRTxG1lAPuUwkfc",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497662862,
+    "modifiedTime": 1796497662862,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "WhsSBdzJsCPEXOt6",
+  "sort": 0,
+  "_key": "!actors!WhsSBdzJsCPEXOt6"
+}

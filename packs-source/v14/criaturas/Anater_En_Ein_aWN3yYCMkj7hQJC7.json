@@ -1,0 +1,206 @@
+{
+  "name": "Anater En-Ein",
+  "type": "npc",
+  "img": "icons/creatures/magical/humanoid-silhouette-dashing-blue.webp",
+  "system": {
+    "biography": "<p><strong>Mestre de Disfarces.</strong> Já foi metade das pessoas da cidade; ninguém sabe qual é o rosto real.</p>",
+    "notes": "",
+    "initiative": "",
+    "level": 3,
+    "life": {
+      "value": 17,
+      "max": 17
+    },
+    "morale": 7,
+    "defense": 13,
+    "bonus": 5,
+    "damage": "1d10",
+    "cost": "",
+    "supply": "",
+    "isWarrior": false,
+    "isHelper": false,
+    "isPorter": false,
+    "isPet": false,
+    "experience": "0",
+    "speed": 2,
+    "capacity": 1,
+    "createdFromTable": "uvg-shared-npc",
+    "tags": [
+      "human",
+      "trickster",
+      "outcast"
+    ],
+    "damage_type": "piercing"
+  },
+  "prototypeToken": {
+    "name": "Anater En-Ein",
+    "displayName": 40,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/magical/humanoid-silhouette-dashing-blue.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 0,
+    "displayBars": 40,
+    "bar1": {
+      "attribute": "life"
+    },
+    "bar2": {
+      "attribute": "defense"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Sorte do Trapaceiro",
+      "type": "trait",
+      "_id": "KGybWMo7e2bgkA2v",
+      "img": "icons/svg/aura.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": 1796497662862,
+        "modifiedTime": 1796497662862,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!aWN3yYCMkj7hQJC7.KGybWMo7e2bgkA2v",
+      "system": {
+        "description": "<p>Uma vez por cena, rola novamente um teste falho; o Mediador escolhe qual resultado vale.</p>",
+        "type": "",
+        "categories": [],
+        "immunities": [],
+        "save_advantage": [
+          "surprised"
+        ],
+        "tags": [
+          "human",
+          "trickster"
+        ],
+        "triggers": [
+          {
+            "roll": "attack",
+            "condition": "natural",
+            "value": "1",
+            "text": "Sorte do Trapaceiro: role de novo ou aceite e guarde a rerrolagem."
+          },
+          {
+            "roll": "save",
+            "condition": "natural",
+            "value": "1",
+            "text": "Sorte do Trapaceiro: role de novo ou aceite e guarde a rerrolagem."
+          },
+          {
+            "roll": "ability",
+            "condition": "natural",
+            "value": "1",
+            "text": "Sorte do Trapaceiro: role de novo ou aceite e guarde a rerrolagem."
+          }
+        ]
+      },
+      "effects": []
+    }
+  ],
+  "effects": [],
+  "folder": "w5aOE602nTMNFXso",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796497662862,
+    "modifiedTime": 1796497662862,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_id": "aWN3yYCMkj7hQJC7",
+  "sort": 0,
+  "_key": "!actors!aWN3yYCMkj7hQJC7"
+}
