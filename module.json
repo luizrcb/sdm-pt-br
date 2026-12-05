@@ -109,13 +109,14 @@
     {
       "name": "UVG",
       "sorting": "a",
-      "color": null,
+      "color": "#6b4fa0",
       "packs": [
         "equipamentos-1",
         "tracos",
         "efeitos",
         "criaturas"
-      ]
+      ],
+      "folders": []
     }
   ]
 }
