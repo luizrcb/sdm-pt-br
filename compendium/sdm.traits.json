@@ -193,7 +193,7 @@
     },
     "0. Weapon": {
       "name": "0. Arma",
-      "description": "<p>Coisa mais preciosa, presente para a humanidade! Empunhe retórica, persuasão, manipulação e verdadeiros poderes psíquicos. Use humanos e ferramentas como você. Além disso, gaste um dado heroico para parecer sem valor.</p><p><span style=\"text-decoration:underline\">Um objeto: 1 mochila, sem força, resistência ou rapidez, e sem itens — seu portador tem tudo isso. Mais um espaço de companheiro, para o seu portador.</span></p>",
+      "description": "<p>Coisa mais preciosa, presente para a humanidade! Empunhe retórica, persuasão, manipulação e verdadeiros poderes psíquicos. Use humanos e ferramentas como você. Além disso, gaste um dado heroico para parecer sem valor.</p><p><span style=\"text-decoration:underline\">Um objeto: 1 mochila, sem força, resistência ou rapidez, e sem itens — seu portador tem tudo isso. Mais um espaço de companheiro, para o seu portador.</span></p><p><em>Para vincular: solte o portador na ficha da arma.</em></p>",
       "effects": {"Weapon body": {"name": "Corpo de arma", "description": "<p>Um objeto: 1 mochila (Dente do Verme-Raiz e O Anel Duro: 1 carteira; Arma Grande: 3 mochilas), sem força, resistência ou rapidez, e não carrega itens.</p>"}}
     },
     "0. Wizard": {
@@ -1458,7 +1458,7 @@
     },
     "0. Bearer": {
       "name": "0. Portador",
-      "description": "<p>Um humano ou animal escolhido pelo destino ou pelo acaso para carregar a arma, seu coadjuvante. Você tem força, resistência e rapidez; a arma pensa por você. Invista xp em você como na arma.</p><p><span style=\"text-decoration:underline\">Sem carisma, aura ou inteligência: a arma tem tudo isso.</span></p>",
+      "description": "<p>Um humano ou animal escolhido pelo destino ou pelo acaso para carregar a arma, seu coadjuvante. Você tem força, resistência e rapidez; a arma pensa por você. Invista xp em você como na arma.</p><p><span style=\"text-decoration:underline\">Sem carisma, aura ou inteligência: a arma tem tudo isso.</span></p><p><em>Para vincular: solte o portador na ficha da arma.</em></p>",
       "effects": {
         "Bearer mind": {
           "name": "Mente da arma",
