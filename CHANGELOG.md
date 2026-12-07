@@ -1,5 +1,19 @@
 # CHANGELOG
 
+## v0.8.0
+
+Para o beta 1.12 do sistema WTF (v1.11.90-beta).
+
+### Novidades
+
+- Compêndio: pasta UVG com as criaturas, equipamentos, traços e efeitos traduzidos
+- Arma e Portador: a ficha da arma instrui a soltar o portador nela para formar o vínculo
+- Tabela de Carousing traduzida
+
+### Correções
+
+- Damage Upgrade é Melhoria de Dano, separado de Damage Boost
+
 ## v0.7.0
 
 Para o beta 1.12 do sistema WTF (v1.11.90-beta). No sistema v1.11.0 os itens novos são ignorados, mas alguns textos já descrevem a automação do 1.12 (Luva de Campo, Sangrocha, Tático).
