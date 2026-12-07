@@ -103,6 +103,18 @@
       },
       "system": "sdm",
       "flags": {}
+    },
+    {
+      "name": "carousing_tables",
+      "label": "Tabelas de Farra",
+      "path": "packs/carousing_tables",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "sdm",
+      "flags": {}
     }
   ],
   "packFolders": [
@@ -114,7 +126,8 @@
         "equipamentos-1",
         "tracos",
         "efeitos",
-        "criaturas"
+        "criaturas",
+        "carousing_tables"
       ],
       "folders": []
     }

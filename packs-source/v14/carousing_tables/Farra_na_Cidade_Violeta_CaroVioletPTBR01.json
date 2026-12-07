@@ -1,0 +1,365 @@
+{
+  "name": "Farra na Cidade Violeta—Diversão, Diversão, Diversão",
+  "description": "<p>Role d20 + Carisma. Use dados heroicos e carisma para rolar 20+.</p>",
+  "formula": "1d20",
+  "img": "icons/consumables/drinks/alcohol-jug-spirits-brown.webp",
+  "results": [
+    {
+      "range": [
+        1,
+        1
+      ],
+      "description": "Expulso da cidade como um cachorro sujo. Nenhum xp ganho e uma “reputação”. Também, um caso de cooties caninas ou licantropia.",
+      "_id": "9jYg7SjjPvttfbfM",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "lastModifiedBy": null
+      },
+      "_key": "!tables.results!CaroVioletPTBR01.9jYg7SjjPvttfbfM"
+    },
+    {
+      "range": [
+        2,
+        2
+      ],
+      "description": "As frutas estranhas estavam mais estranhas que o normal. Role d6: cresça uma (1) orelha, (2) nariz, (3) caracol, (4) pérola, (5) tentáculo, (6) gato extra.",
+      "_id": "LZuPjII4OoaQmzBi",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "lastModifiedBy": null
+      },
+      "_key": "!tables.results!CaroVioletPTBR01.LZuPjII4OoaQmzBi"
+    },
+    {
+      "range": [
+        3,
+        3
+      ],
+      "description": "Viciado em cat snip (€50/semana). Ficar sem deixa a pessoa desagradável e pouco atraente. A cura leva 1d6 semanas (€100/semana).",
+      "_id": "nnpy3MPNZEPFqzi0",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "lastModifiedBy": null
+      },
+      "_key": "!tables.results!CaroVioletPTBR01.nnpy3MPNZEPFqzi0"
+    },
+    {
+      "range": [
+        4,
+        4
+      ],
+      "description": "Aquele lótus de luz negra barato? Agora você fosforesce na luz ultravioleta. Criaturas UV têm vantagem contra você.",
+      "_id": "OZUrNsPqPdQ1Og7Y",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "lastModifiedBy": null
+      },
+      "_key": "!tables.results!CaroVioletPTBR01.OZUrNsPqPdQ1Og7Y"
+    },
+    {
+      "range": [
+        5,
+        5
+      ],
+      "description": "Ingeriu um espírito de gato mágico e se tornou um bichano de estimação. Seu herói é escravizado pelo seu novo personagem: um gato com chifres chamado Twinklestar (N1, felino). O ambicioso gato de dezesseis anos busca o Bastão de Rato da Imor[t]alidade. Poderes: Ronronar de Poder. Feitiços: Segurar Portal. Fraquezas: cães, bolas de lã, trovão.",
+      "_id": "N8gKkgboxhQGTa3V",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "lastModifiedBy": null
+      },
+      "_key": "!tables.results!CaroVioletPTBR01.N8gKkgboxhQGTa3V"
+    },
+    {
+      "range": [
+        6,
+        6
+      ],
+      "description": "Entrou numa disputa de encarar com um Eyebiter. Perdeu um olho.",
+      "_id": "yR208OzQek3f3W20",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "lastModifiedBy": null
+      },
+      "_key": "!tables.results!CaroVioletPTBR01.yR208OzQek3f3W20"
+    },
+    {
+      "range": [
+        7,
+        7
+      ],
+      "description": "Encontrou as fossas de luta antrópicas. Reduzido a ½ Vida. Passe num teste de Força para ganhar €1d4 x 100.",
+      "_id": "GSQYFQPPlauFuy31",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "lastModifiedBy": null
+      },
+      "_key": "!tables.results!CaroVioletPTBR01.GSQYFQPPlauFuy31"
+    },
+    {
+      "range": [
+        8,
+        8
+      ],
+      "description": "Conheceu Herrie Tree (N3, aspirante a médico), um cafajeste local, necroambulante e proxeneta de cadáveres de trabalho de qualidade para a construtora CAT. Agiota do cadáver-a-ser. Interessado em um trabalho de roubo de corpos?",
+      "_id": "Njf72dLqLJ3pKO5R",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "lastModifiedBy": null
+      },
+      "_key": "!tables.results!CaroVioletPTBR01.Njf72dLqLJ3pKO5R"
+    },
+    {
+      "range": [
+        9,
+        10
+      ],
+      "description": "A festa foi como deveria ser. Acorde fraco com ressaca.",
+      "_id": "vZYXfjY81tQeUzsY",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "lastModifiedBy": null
+      },
+      "_key": "!tables.results!CaroVioletPTBR01.vZYXfjY81tQeUzsY"
+    },
+    {
+      "range": [
+        11,
+        12
+      ],
+      "description": "Sua rotina de dança de mesa é o assunto das Townships.",
+      "_id": "iiN1yhEcDNSl2u3J",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "lastModifiedBy": null
+      },
+      "_key": "!tables.results!CaroVioletPTBR01.iiN1yhEcDNSl2u3J"
+    },
+    {
+      "range": [
+        13,
+        13
+      ],
+      "description": "Acorde com um saco de gatos estrangulados drenados de sangue, cem peças sinistras de prata (€100) e um pressentimento. Horas depois (role d6) uma (1) estalagem, (2) casa de gatos, (3) barracão de ópera, (4) armazém geral, (5) café político, ou (6) mansão desmorona num sussurro de decadência necrótica.",
+      "_id": "JjVcPPljSIdTPziM",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "lastModifiedBy": null
+      },
+      "_key": "!tables.results!CaroVioletPTBR01.JjVcPPljSIdTPziM"
+    },
+    {
+      "range": [
+        14,
+        19
+      ],
+      "description": "Você é conhecido como uma boa pessoa nos lupanares da Township.",
+      "_id": "kn8JrH6vQKUwbNrV",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "lastModifiedBy": null
+      },
+      "_key": "!tables.results!CaroVioletPTBR01.kn8JrH6vQKUwbNrV"
+    },
+    {
+      "range": [
+        20,
+        24
+      ],
+      "description": "Adquiriu um carrinho inteiro de bananas (8 sacos a €50/saco). E um macaco surpreendentemente inteligente chamado Ananas (N1, contador).",
+      "_id": "5x5AYUYjPyCLSdU0",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "lastModifiedBy": null
+      },
+      "_key": "!tables.results!CaroVioletPTBR01.5x5AYUYjPyCLSdU0"
+    },
+    {
+      "range": [
+        25,
+        999
+      ],
+      "description": "Acorde com uma dor de cabeça lancinante. Tocando sua testa, você descobre um novo terceiro olho invisível. Sua aura é permanentemente amplificada. Talvez você até tenha encontrado alguma sabedoria.",
+      "_id": "c6vlcOhpRsIXH6qE",
+      "type": "text",
+      "name": "",
+      "img": null,
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "lastModifiedBy": null
+      },
+      "_key": "!tables.results!CaroVioletPTBR01.c6vlcOhpRsIXH6qE"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.371",
+    "systemId": "sdm",
+    "systemVersion": "1.12.0",
+    "createdTime": 1796680000000,
+    "modifiedTime": 1796680000000,
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "CaroVioletPTBR01",
+  "sort": 100000,
+  "_key": "!tables!CaroVioletPTBR01"
+}
