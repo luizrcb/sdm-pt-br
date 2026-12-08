@@ -563,6 +563,34 @@
       "name": "Olhos Noturnos",
       "description": "<p>Olhos feitos para o escuro: vê sem luz.</p><p><em>Visão no escuro, 12 espaços.</em></p>"
     },
+    "Echolocation": {
+      "name": "Ecolocalização",
+      "description": "<p>Ouve a forma do que está perto: um som enviado em todas as direções, de volta das paredes e dos corpos. A escuridão não é nada para ele, e um corpo escondido ainda faz eco.</p><p><em>Ecolocalização, 9 espaços. Uma criatura surda não pode usar.</em></p>"
+    },
+    "Thermal Vision": {
+      "name": "Visão Termal",
+      "description": "<p>Vê o calor dos corpos: carne viva morna, os mortos frios, e nada de uma máquina.</p><p><em>Visão termal, 9 espaços.</em></p>"
+    },
+    "Thermal: Boiling": {
+      "name": "Termal: Fervendo",
+      "description": "<p>Corre mais quente que qualquer carne: fervendo em brasa na visão termal.</p>"
+    },
+    "Thermal: Warm": {
+      "name": "Termal: Morno",
+      "description": "<p>Calor de carne viva: morno na visão termal.</p>"
+    },
+    "Thermal: Cool": {
+      "name": "Termal: Frio",
+      "description": "<p>Mais frio que um corpo vivo: frio na visão termal.</p>"
+    },
+    "Thermal: Gelid": {
+      "name": "Termal: Gélido",
+      "description": "<p>O frio dos mortos: gélido na visão termal.</p>"
+    },
+    "Thermal: None": {
+      "name": "Termal: Sem calor",
+      "description": "<p>Nenhum calor de corpo: a visão termal não o vê — máquinas, estátuas, o oco.</p>"
+    },
     "Tremor Sense": {
       "name": "Sentido de Tremores",
       "description": "<p>Sente o que se move no chão, mesmo no escuro ou através de uma parede.</p><p><em>Sentido de tremores, 9 espaços.</em></p>"
