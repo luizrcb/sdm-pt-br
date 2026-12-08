@@ -780,6 +780,69 @@
     "Wiretap Kit": {
       "name": "Kit de Escuta",
       "description": "<p>Fio fino, um copo de escuta e um pouco de cera. Para ouvir o que contaram a uma parede.</p>"
+    },
+    "Extra Arm Graft": {
+      "name": "Enxerto de Braço Extra",
+      "description": "<p>Um braço cultivado em cuba, encaixado no ombro. Mexe quando você manda.</p><p><em>+1 mão.</em></p>",
+      "effects": {
+        "Extra Arm Graft": {
+          "name": "Enxerto de Braço Extra"
+        }
+      }
+    },
+    "Second Pair of Arms": {
+      "name": "Segundo Par de Braços",
+      "description": "<p>Um segundo par de braços plantado nas costelas: mais duas mãos para o trabalho.</p><p><em>+2 mãos.</em></p>",
+      "effects": {
+        "Second Pair of Arms": {
+          "name": "Segundo Par de Braços"
+        }
+      }
+    },
+    "Grafted Tail": {
+      "name": "Cauda Enxertada",
+      "description": "<p>Uma cauda preênsil ligada à espinha, com garra na ponta.</p><p><em>+1 mão.</em></p>",
+      "effects": {
+        "Grafted Tail": {
+          "name": "Cauda Enxertada"
+        }
+      }
+    },
+    "Tentacle Harness": {
+      "name": "Arnês de Tentáculos",
+      "description": "<p>Um arnês de três tentáculos enxertados, cada um com uma garra.</p><p><em>+3 mãos.</em></p>",
+      "effects": {
+        "Tentacle Harness": {
+          "name": "Arnês de Tentáculos"
+        }
+      }
+    },
+    "Servo Arm": {
+      "name": "Braço Servo",
+      "description": "<p>Um braço de aço num encaixe de ombro, terminado em garra.</p><p><em>+1 mão.</em></p>",
+      "effects": {
+        "Servo Arm": {
+          "name": "Braço Servo"
+        }
+      }
+    },
+    "Grafted Wings": {
+      "name": "Asas Enxertadas",
+      "description": "<p>Asas de morcego costuradas às costas, com ossos ocos à altura.</p><p><em>Você voa (condição Voando).</em></p>",
+      "effects": {
+        "Flying": {
+          "name": "Voando"
+        }
+      }
+    },
+    "Strider Legs": {
+      "name": "Pernas Andarilhas",
+      "description": "<p>Pernas longas de aço num arnês: mais rápidas que botas, e sem pés cansados.</p><p><em>Velocidade +1 (Rápido).</em></p>",
+      "effects": {
+        "Strider Legs": {
+          "name": "Pernas Andarilhas"
+        }
+      }
     }
   }
 }

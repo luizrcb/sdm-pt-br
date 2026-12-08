@@ -1480,6 +1480,78 @@
           "description": "<p>Sem força, resistência ou rapidez (emprestadas de quem carrega sua âncora), sem peso, sem itens, mais um espaço de companheiro.</p>"
         }
       }
+    },
+    "Extra Arm": {
+      "name": "Braço Extra",
+      "description": "<p>Um terceiro braço, crescido ou enxertado. Segura arma, escudo ou ferramenta como os outros dois.</p><p><em>+1 mão.</em></p>",
+      "effects": {
+        "Extra Arm": {
+          "name": "Braço Extra"
+        }
+      }
+    },
+    "Second Pair of Arms": {
+      "name": "Segundo Par de Braços",
+      "description": "<p>Mais dois braços sob o primeiro par. Um monte de mãos para um monte de ferramentas.</p><p><em>+2 mãos.</em></p>",
+      "effects": {
+        "Second Pair of Arms": {
+          "name": "Segundo Par de Braços"
+        }
+      }
+    },
+    "Prehensile Tail": {
+      "name": "Cauda Preênsil",
+      "description": "<p>Uma cauda com uma garra na ponta: segura uma tocha, uma lâmina ou uma corda enquanto as mãos trabalham.</p><p><em>+1 mão.</em></p>",
+      "effects": {
+        "Prehensile Tail": {
+          "name": "Cauda Preênsil"
+        }
+      }
+    },
+    "Grasping Feet": {
+      "name": "Pés Preensores",
+      "description": "<p>Pés que agarram como mãos, feitos para pendurar-se num galho ou numa parede enquanto as mãos trabalham.</p><p><em>+1 mão.</em></p>",
+      "effects": {
+        "Grasping Feet": {
+          "name": "Pés Preensores"
+        }
+      }
+    },
+    "Tentacle Mass": {
+      "name": "Massa de Tentáculos",
+      "description": "<p>Um emaranhado de tentáculos onde deviam estar os braços, ou em volta deles, cada um com sua própria garra.</p><p><em>+3 mãos.</em></p>",
+      "effects": {
+        "Tentacle Mass": {
+          "name": "Massa de Tentáculos"
+        }
+      }
+    },
+    "Handless": {
+      "name": "Sem Mãos",
+      "description": "<p>Sem mãos, ou nada que consiga segurar: não carrega nem empunha nada.</p><p><em>0 mãos (não usa equipamento que exija mão).</em></p>",
+      "effects": {
+        "Handless": {
+          "name": "Sem Mãos"
+        }
+      }
+    },
+    "Extra Legs": {
+      "name": "Pernas Extras",
+      "description": "<p>Mais pernas que as duas de costume, e firme nelas.</p><p><em>Velocidade +1 (Rápido).</em></p>",
+      "effects": {
+        "Extra Legs": {
+          "name": "Pernas Extras"
+        }
+      }
+    },
+    "Wings": {
+      "name": "Asas",
+      "description": "<p>Asas que o carregam: voa sobre obstáculos e fora de alcance.</p><p><em>Condição Voando.</em></p>",
+      "effects": {
+        "Flying": {
+          "name": "Voando"
+        }
+      }
     }
   }
 }

@@ -1,6 +1,7 @@
 {
   "label": "Efeitos",
   "folders": {
+    "Extra": "Extras",
     "Any Gear Mods": "Mods de Qualquer Equipamento",
     "Armor and Ward Mods": "Mods de Armadura e Égide",
     "Common Upgrades": "Melhorias Comuns",
@@ -525,6 +526,78 @@
     "60 - Xenon Drive": {
       "name": "60 - Motor Xenon",
       "description": "<p>Cabos de ur-metal da velhatec dão uma leve antigravidade e rastros no ar em alta velocidade. Ocupa 1 mochila.</p><p><strong>Custo do Mod</strong>: €40/cap</p>"
+    },
+    "Extra Arm": {
+      "name": "Braço Extra",
+      "description": "<p>Mais um braço para segurar e usar equipamento.</p><p><em>+1 mão.</em></p>"
+    },
+    "Second Pair of Arms": {
+      "name": "Segundo Par de Braços",
+      "description": "<p>Mais dois braços sob o primeiro par.</p><p><em>+2 mãos.</em></p>"
+    },
+    "Prehensile Tail": {
+      "name": "Cauda Preênsil",
+      "description": "<p>Uma cauda com garra na ponta.</p><p><em>+1 mão.</em></p>"
+    },
+    "Grasping Feet": {
+      "name": "Pés Preensores",
+      "description": "<p>Pés que agarram como mãos.</p><p><em>+1 mão.</em></p>"
+    },
+    "Tentacle Mass": {
+      "name": "Massa de Tentáculos",
+      "description": "<p>Um emaranhado de tentáculos, cada um com sua própria garra.</p><p><em>+3 mãos.</em></p>"
+    },
+    "Handless": {
+      "name": "Sem Mãos",
+      "description": "<p>Sem mãos, ou nada que consiga segurar: não carrega nem empunha nada.</p><p><em>0 mãos.</em></p>"
+    },
+    "Extra Legs": {
+      "name": "Pernas Extras",
+      "description": "<p>Mais pernas que as duas de costume, e firme nelas.</p><p><em>Velocidade +1 (Rápido).</em></p>"
+    },
+    "Wings": {
+      "name": "Asas",
+      "description": "<p>Asas que o carregam: voa sobre obstáculos e fora de alcance.</p><p><em>Condição Voando.</em></p>"
+    },
+    "Night Eyes": {
+      "name": "Olhos Noturnos",
+      "description": "<p>Olhos feitos para o escuro: vê sem luz.</p><p><em>Visão no escuro, 12 espaços.</em></p>"
+    },
+    "Tremor Sense": {
+      "name": "Sentido de Tremores",
+      "description": "<p>Sente o que se move no chão, mesmo no escuro ou através de uma parede.</p><p><em>Sentido de tremores, 9 espaços.</em></p>"
+    },
+    "See the Unseen": {
+      "name": "Ver o Invisível",
+      "description": "<p>Vê o que se esconde: o invisível e o oculto.</p><p><em>Vê o invisível, 9 espaços.</em></p>"
+    },
+    "All-Around Sight": {
+      "name": "Visão ao Redor",
+      "description": "<p>Olhos por todos os lados: nada vem pelas costas.</p><p><em>Vê em todas as direções, 12 espaços.</em></p>"
+    },
+    "Tough Hide": {
+      "name": "Pele Resistente",
+      "description": "<p>Pele grossa o bastante para deter uma lâmina.</p><p><em>Defesa +1.</em></p>"
+    },
+    "Bony Plates": {
+      "name": "Placas Ósseas",
+      "description": "<p>Placas de osso ou quitina sob a pele.</p><p><em>Defesa +2.</em></p>"
+    },
+    "Fireproof": {
+      "name": "Ignífugo",
+      "description": "<p>Chama e calor fazem metade do trabalho nele.</p><p><em>Resiste a fogo (metade do dano).</em></p>"
+    },
+    "Plague-Proof": {
+      "name": "Imune a Veneno",
+      "description": "<p>Veneno, podridão e ar ruim o deixam em paz.</p><p><em>Imune a veneno.</em></p>"
+    },
+    "Regeneration": {
+      "name": "Regeneração",
+      "description": "<p>Feridas fecham sozinhas, a menos que fogo ou ácido as impeçam.</p><p><em>Recupera 1d6 de vida no início de cada um de seus turnos.</em></p>"
+    },
+    "Lingering Venom": {
+      "name": "Veneno Persistente",
+      "description": "<p>O que ele acerta continua ardendo com seu veneno.</p><p><em>O último alvo atacado sofre 1d4 de veneno no início de cada rodada.</em></p>"
     }
   }
 }
