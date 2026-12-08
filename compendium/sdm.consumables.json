@@ -47,6 +47,11 @@
       "description": "<p>Remédio genérico para venenos, toxinas, insetos, parasitas, doenças, fungos, mofo, erupções, bolhas e ressaca. Beba toda segunda-feira para obter uma salvaguarda bônus gratuita por semana.</p>"
     },
 
+    "Dose Base": {
+      "name": "Base de Dose",
+      "description": "<p>Uma base para uma dose: reabastece as cargas de um veneno, droga ou filtro. Não é remédio.</p>"
+    },
+
     "Eggplant Elixir": {
       "name": "Elixir de Berinjela",
       "description": "<p>Concede pele emborrachada e resistência contra dano físico e elétrico.</p>",
