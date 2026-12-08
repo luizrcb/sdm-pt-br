@@ -28,6 +28,10 @@
           "Medium Actor": {
             "name": "Ator Médio",
             "description": "<p>Efeito ativo para atores que pesam a metade (5 mochilas) de um humano padrão (1 saca ou 10 mochilas).</p>"
+          },
+          "Thermal Vision": {
+            "name": "Visão Termal",
+            "description": "<p>Vê o calor dos corpos: carne viva morna, os mortos frios, e nada de uma máquina.</p><p><em>Visão termal, 9 espaços.</em></p>"
           }
         }
     },
@@ -393,6 +397,12 @@
     "Post-Mortal Dieseler": {
       "name": "Pós-Mortal a Diesel",
       "tokenName": "Pós-Mortal a Diesel",
+      "effects": {
+        "Thermal: Gelid": {
+          "name": "Termal: Gélido",
+          "description": "<p>O frio dos mortos: gélido na visão termal.</p>"
+        }
+      },
       "biography": "<p>Combustão interna para ter força. Explosivo. Sempre há alguém tentando enganar a morte. A casca em decomposição de uma criatura outrora viva, animada por magias estranhas. Rangendo, gemendo, arrastando-se; desajeitado e descuidado. Quer: impulsos do cérebro réptil ou as ordens de seu criador. Ética: nenhuma agora. Tesouro: 1 em 6 tem implantes que valem €50.</p>",
       "items": {
         "Deathless": {
@@ -1005,6 +1015,12 @@
     "Wire-Ghoul": {
       "name": "Carniçal-de-Fio",
       "tokenName": "Carniçal-de-Fio",
+      "effects": {
+        "Thermal: Gelid": {
+          "name": "Termal: Gélido",
+          "description": "<p>O frio dos mortos: gélido na visão termal.</p>"
+        }
+      },
       "biography": "<p>Animado por máquinas, tem garras eletrificadas. Sempre há alguém tentando enganar a morte. A casca em decomposição de uma criatura outrora viva, animada por magias estranhas. Rangendo, gemendo, arrastando-se; desajeitado e descuidado. Quer: impulsos do cérebro réptil ou as ordens de seu criador. Ética: nenhuma agora. Tesouro: 1 em 6 tem implantes que valem €50.</p>",
       "items": {
         "Deathless": {
@@ -1210,6 +1226,12 @@
       "name": "Servidor de Ossos",
       "biography": "Um servo fabricado que nunca deixou de ser educado. Este espera uma ordem há seiscentos anos e aceitará a sua.",
       "tokenName": "Servidor de Ossos",
+      "effects": {
+        "Thermal: Gelid": {
+          "name": "Termal: Gélido",
+          "description": "<p>O frio dos mortos: gélido na visão termal.</p>"
+        }
+      },
       "items": {
         "Undying Orders": {
           "name": "Ordens Imortais",
@@ -1404,6 +1426,12 @@
       "name": "Morcego-Porco",
       "biography": "Um porco gordo e voador com asas de morcego e apetite de mercador. Empoleira-se nos beirais de arcologias mortas.",
       "tokenName": "Morcego-Porco",
+      "effects": {
+        "Echolocation": {
+          "name": "Ecolocalização",
+          "description": "<p>Ouve a forma do que está perto: um som enviado em todas as direções, de volta das paredes e dos corpos. A escuridão não é nada para ele, e um corpo escondido ainda faz eco.</p><p><em>Ecolocalização, 9 espaços. Uma criatura surda não pode usar.</em></p>"
+        }
+      },
       "items": {
         "Flight": {
           "name": "Voo",

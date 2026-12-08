@@ -198,7 +198,8 @@
     },
     "Eyes of Akaula": {
       "name": "Olhos de Akaula",
-      "triggers": {"Sees invisible (1 day)": "Vê o invisível (1 dia)"},
+      "effects": {"Eyes of Akaula": {"name": "Olhos de Akaula"}},
+      "triggers": {"Sees the invisible, hidden, departed and dead (1 day)": "Vê o invisível, o oculto, o ausente e o morto (1 dia)"},
       "description": "<p><em>Visões dos Queridos Partidos</em></p><p>Os olhos do buscador brilham em verde-limão pálido e enxergam coisas invisíveis, ocultas, ausentes e mortas.</p>",
       "range": "médio, ~50 m",
       "target": "si mesmo",

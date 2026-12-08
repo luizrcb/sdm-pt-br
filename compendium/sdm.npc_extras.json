@@ -137,6 +137,7 @@
     },
     "Many Eyes": {
       "name": "Muitos Olhos",
+      "effects": {"Dark-Vision": {"name": "Visão no Escuro"}},
       "description": "<p>Enxerga em todas as direções e no escuro: não pode ser surpreendido.</p>"
     },
     "Hidden Bioweapon": {
