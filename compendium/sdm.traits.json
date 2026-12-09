@@ -194,7 +194,7 @@
     "0. Weapon": {
       "name": "0. Arma",
       "description": "<p>Coisa mais preciosa, presente para a humanidade! Empunhe retórica, persuasão, manipulação e verdadeiros poderes psíquicos. Use humanos e ferramentas como você. Além disso, gaste um dado heroico para parecer sem valor.</p><p><span style=\"text-decoration:underline\">Um objeto: 1 mochila, sem força, resistência ou rapidez, e sem itens — seu portador tem tudo isso. Mais um espaço de companheiro, para o seu portador.</span></p><p><em>Para vincular: solte o portador na ficha da arma.</em></p>",
-      "effects": {"Weapon body": {"name": "Corpo de arma", "description": "<p>Um objeto: 1 mochila (Dente do Verme-Raiz e O Anel Duro: 1 carteira; Arma Grande: 3 mochilas), sem força, resistência ou rapidez, e não carrega itens.</p>"}}
+      "effects": {"Weapon body": {"name": "Corpo de arma", "description": "<p>Um objeto: 1 mochila (Dente do Verme-Raiz e O Anel Duro: 1 carteira; Arma Grande: 3 mochilas), sem força, resistência ou rapidez, e não carrega itens.</p>"}, "Thermal: None": {"name": "Termal: Sem calor", "description": "<p>Nenhum calor de corpo: a visão termal não o vê — máquinas, estátuas, o oco.</p>"}}
     },
     "0. Wizard": {
       "name": "0. Mago",

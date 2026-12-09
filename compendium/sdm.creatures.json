@@ -398,9 +398,9 @@
       "name": "Pós-Mortal a Diesel",
       "tokenName": "Pós-Mortal a Diesel",
       "effects": {
-        "Thermal: Gelid": {
-          "name": "Termal: Gélido",
-          "description": "<p>O frio dos mortos: gélido na visão termal.</p>"
+        "Thermal: Boiling": {
+          "name": "Termal: Fervendo",
+          "description": "<p>Corre mais quente que qualquer carne: fervendo em brasa na visão termal.</p>"
         }
       },
       "biography": "<p>Combustão interna para ter força. Explosivo. Sempre há alguém tentando enganar a morte. A casca em decomposição de uma criatura outrora viva, animada por magias estranhas. Rangendo, gemendo, arrastando-se; desajeitado e descuidado. Quer: impulsos do cérebro réptil ou as ordens de seu criador. Ética: nenhuma agora. Tesouro: 1 em 6 tem implantes que valem €50.</p>",
