@@ -336,10 +336,6 @@
       "name": "Fardo de Seda Pendle",
       "description": "<p>Seda de aranha, limpa e forte. A aranha não está incluída.</p>"
     },
-    "Bandolier": {
-      "name": "Cartucheira",
-      "description": "<p>Alças e bolsinhos; mantém três coisas pequenas onde a mão já sabe ir.</p>"
-    },
     "Barbed Pit": {
       "name": "Fosso de Farpas",
       "description": "<p>Um fosso raso, e as farpas são o ponto. Coloque-o: quem entrar faz uma salvaguarda de Rapidez (fácil) ou sofre 1d6 e fica caído.</p>"
@@ -347,10 +343,6 @@
     "Barrel of Corpsolene": {
       "name": "Barril de Corpsoleno",
       "description": "<p>Combustível padrão, cheiro padrão. O rótulo é uma prece.</p>"
-    },
-    "Belt Pouch": {
-      "name": "Bolsa de Cinto",
-      "description": "<p>Uma bolsa no cinto, para o que você quer ao alcance da mão e fora do bolso.</p>"
     },
     "Bone Weave": {
       "name": "Trama Óssea",
@@ -578,10 +570,6 @@
           "name": "Esporão de Memória"
         }
       }
-    },
-    "Mesh Sack": {
-      "name": "Saco de Tela",
-      "description": "<p>Tela de arame trançada: tudo lá dentro visível, nada lá dentro seco.</p>"
     },
     "Mood Lamp": {
       "name": "Lâmpada de Humor",
