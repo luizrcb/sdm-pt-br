@@ -739,7 +739,7 @@
     },
     "Blessed": {
       "name": "Abençoado",
-      "description": "<p>Os deuses estão olhando, aparentemente com aprovação.</p><p><em>+1 em todas as salvaguardas; +1 no alvo de salvaguarda dos seus efeitos.</em></p>"
+      "description": "<p>Os deuses estão olhando, aparentemente com aprovação.</p><p><em>+1 em todas as salvaguardas.</em></p>"
     },
     "Light Load": {
       "name": "Carga Leve",
@@ -1049,14 +1049,6 @@
       "name": "Alcance",
       "description": "<p>Longo o bastante para discutir com a primeira fila.</p><p><em>Alcança uma zona a mais.</em></p>"
     },
-    "Burst Fire": {
-      "name": "Rajada",
-      "description": "<p>O gatilho tem mais de uma função.</p><p><em>Rajada.</em></p>"
-    },
-    "Concealable": {
-      "name": "Discreto",
-      "description": "<p>Cabe sob o casaco e fica lá.</p><p><em>Discreto.</em></p>"
-    },
     "One-Handed": {
       "name": "Uma Mão",
       "description": "<p>Empunhada como se não pesasse nada.</p><p><em>Ocupa uma mão.</em></p>"
@@ -1204,6 +1196,14 @@
     "Market Day": {
       "name": "Dia de Feira",
       "description": "<p>Todo mundo está aqui, e todo mundo está comprando.</p><p><em>+1 de Prestígio; +1 de Carisma.</em></p>"
+    },
+    "Environmental Seal": {
+      "name": "Vedação Ambiental",
+      "description": "<p>Juntas de borracha, filtros e costuras em que alguém confia.</p><p><em>Enquanto equipado: ½ ácido e veneno.</em></p>"
+    },
+    "Compact": {
+      "name": "Compacto",
+      "description": "<p>Dobra em espaços que não deveriam existir.</p><p><em>Um espaço de inventário a menos.</em></p>"
     }
   }
 }
