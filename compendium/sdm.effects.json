@@ -9,7 +9,22 @@
     "Weapon Mods": "Mods de Arma",
     "Standard Upgrades": "Melhorias Padrão",
     "Postreality Customizations": "Customizações Pós-Realidade",
-    "Ride Mods": "Mods de Montaria e Veículo"
+    "Ride Mods": "Mods de Montaria e Veículo",
+    "Body": "Corpo",
+    "Senses": "Sentidos",
+    "Hide & Vigor": "Pele e Vigor",
+    "Size": "Tamanho",
+    "Marks": "Marcas",
+    "Profiles": "Perfis de Resistência",
+    "Boons": "Bônus",
+    "Banes": "Penalidades",
+    "Battle": "Combate",
+    "Environment": "Ambiente",
+    "NPC": "NPC",
+    "Gear": "Equipamento",
+    "Auras": "Auras",
+    "Travel": "Viagem",
+    "Scenes": "Cenas"
   },
   "mapping": {
     "triggers": {"path": "system.triggers", "converter": "triggerTexts"},
@@ -159,7 +174,7 @@
     "12 - Automaton": {
       "name": "12 - Autômato",
       "description": "<p>Segue instruções simples, mas não tem mente própria. Use o mod de senciência para dar-lhe um cérebro. Pode 'carregar' o portador, tornando alguns desafios de resistência triviais.</p><p>Modo de autocombate: ganha +1d4 de força, rapidez e resistência. Vida: 10 × nível. Defesa: 7 + armadura + nível. Ataque: bônus = nível. Dano: 1d6 + armadura + nível.</p><p><strong>Custo do Mod</strong>: €1500, <strong>Repetível</strong></p>",
-       "changes": {
+      "changes": {
         "system.description": "<p>Segue instruções simples, mas não tem mente própria. Use o mod de senciência para dar-lhe um cérebro. Pode 'carregar' o portador, tornando alguns desafios de resistência triviais.</p><p>Modo de autocombate: ganha +1d4 de força, rapidez e resistência. Vida: 10 × nível. Defesa: 7 + armadura + nível. Ataque: bônus = nível. Dano: 1d6 + armadura + nível.</p>"
       }
     },
@@ -215,7 +230,10 @@
     },
     "(3) - Crippling": {
       "name": "(3) - Incapacitante",
-      "triggers": {"Slowed (save)": "Lento (salvaguarda)", "Second strike: immobilized for 1d6 rounds (save)": "Segundo golpe: imobilizado por 1d6 rodadas (salvaguarda)"},
+      "triggers": {
+        "Slowed (save)": "Lento (salvaguarda)",
+        "Second strike: immobilized for 1d6 rounds (save)": "Segundo golpe: imobilizado por 1d6 rodadas (salvaguarda)"
+      },
       "description": "<p>O alvo fica lento (salvaguarda). O segundo golpe imobiliza por 1d6 rodadas (salvaguarda).</p><p><strong>Custo do Mod</strong>: €200</p>",
       "changes": {
         "system.description": "<p>O alvo fica lento (salvaguarda). O segundo golpe imobiliza por 1d6 rodadas (salvaguarda).</p>"
@@ -626,6 +644,566 @@
     "Lingering Venom": {
       "name": "Veneno Persistente",
       "description": "<p>O que ele acerta continua ardendo com seu veneno.</p><p><em>O último alvo atacado sofre 1d4 de veneno no início de cada rodada.</em></p>"
+    },
+    "Bony Frame": {
+      "name": "Estrutura Óssea",
+      "description": "<p>Ossos amarrados com arame e teimosia; uma lâmina escorrega entre as costelas.</p><p><em>½ cortante e perfurante; ×2 contundente.</em></p>"
+    },
+    "Rotten Flesh": {
+      "name": "Carne Pútrida",
+      "description": "<p>Deveria ter continuado morto. Não continuou.</p><p><em>Imune a veneno; ×2 fogo e radiante.</em></p>"
+    },
+    "Undead Body": {
+      "name": "Corpo Morto-Vivo",
+      "description": "<p>Sem hálito, sem sangue, sem pulso para encontrar.</p><p><em>Imune a veneno e necrótico; ×2 radiante.</em></p>"
+    },
+    "Regenerating Flesh": {
+      "name": "Carne Regenerativa",
+      "description": "<p>Feridas fecham enquanto você olha — a menos que ainda estejam queimando.</p><p><em>½ físico; ×2 fogo e ácido. Recupera 1d6 no início do seu turno, a menos que esteja em chamas ou corroído.</em></p>"
+    },
+    "Hard Shell": {
+      "name": "Carapaça Dura",
+      "description": "<p>Placa, quitina ou ferro puro: nada passa com facilidade.</p><p><em>Só sofre o mínimo de uma rolagem de dano físico.</em></p>"
+    },
+    "Stone Body": {
+      "name": "Corpo de Pedra",
+      "description": "<p>Talhado na pedreira e nunca bem terminado.</p><p><em>½ físico; imune a veneno.</em></p>"
+    },
+    "Swarm Body": {
+      "name": "Corpo de Enxame",
+      "description": "<p>Mil corpos pequenos com uma única ideia.</p><p><em>½ físico; ×2 fogo.</em></p>"
+    },
+    "Elemental: Fire": {
+      "name": "Elemental: Fogo",
+      "description": "<p>Um corpo de chama que se lembra de uma forma.</p><p><em>Imune a fogo; ×2 frio.</em></p>"
+    },
+    "Elemental: Cold": {
+      "name": "Elemental: Frio",
+      "description": "<p>Traz o próprio inverno.</p><p><em>Imune a frio; ×2 fogo.</em></p>"
+    },
+    "Elemental: Storm": {
+      "name": "Elemental: Tempestade",
+      "description": "<p>Trovão com corpo emprestado por um tempo.</p><p><em>Imune a elétrico e sônico.</em></p>"
+    },
+    "Machine Body": {
+      "name": "Corpo de Máquina",
+      "description": "<p>Parafusos, óleo e uma vontade que funciona com os dois.</p><p><em>Imune a veneno e psíquico; ×2 elétrico.</em></p>"
+    },
+    "Plant & Fungus": {
+      "name": "Planta e Fungo",
+      "description": "<p>Raízes, esporos e uma paciência muito lenta.</p><p><em>½ veneno; ×2 fogo.</em></p>"
+    },
+    "Ooze Body": {
+      "name": "Corpo de Gosma",
+      "description": "<p>Sem ossos para quebrar e sem mente para alcançar.</p><p><em>½ cortante e perfurante; imune a psíquico.</em></p>"
+    },
+    "Incorporeal": {
+      "name": "Incorpóreo",
+      "description": "<p>A maior parte dele está em outro lugar.</p><p><em>½ físico; imune a veneno; ×2 radiante.</em></p>"
+    },
+    "Vampire's Flesh": {
+      "name": "Carne de Vampiro",
+      "description": "<p>Antigo, elegante e muito difícil de terminar.</p><p><em>½ físico; imune a necrótico; ×2 radiante.</em></p>"
+    },
+    "Fragile": {
+      "name": "Frágil",
+      "description": "<p>Vidro, papel ou refém: um bom golpe resolve.</p><p><em>×2 físico.</em></p>"
+    },
+    "Thermal Hide": {
+      "name": "Pele Térmica",
+      "description": "<p>Gordura grossa sob pelo mais grosso.</p><p><em>½ fogo e frio.</em></p>"
+    },
+    "Unfeeling": {
+      "name": "Insensível",
+      "description": "<p>Era mobília até decidir o contrário.</p><p><em>Só sofre o mínimo de rolagens de dano físico e de energia.</em></p>"
+    },
+    "Well Fed": {
+      "name": "Bem Alimentado",
+      "description": "<p>Uma refeição quente, barriga cheia e nenhuma pressa.</p><p><em>+1 de vida máxima.</em></p>"
+    },
+    "In Cover": {
+      "name": "Em Cobertura",
+      "description": "<p>Algo sólido entre ele e o tiro.</p><p><em>+2 de Defesa.</em></p>"
+    },
+    "High Ground": {
+      "name": "Terreno Elevado",
+      "description": "<p>O terreno elevado vale a subida.</p><p><em>+1 de Defesa; +1 nos ataques.</em></p>"
+    },
+    "Aimed": {
+      "name": "Mirando",
+      "description": "<p>Solte o ar, depois aperte.</p><p><em>+2 nos ataques à distância.</em></p>"
+    },
+    "Inspired": {
+      "name": "Inspirado",
+      "description": "<p>Alguém disse a coisa certa na hora certa.</p><p><em>+1 nos ataques; +1 em todas as salvaguardas.</em></p>"
+    },
+    "Blessed": {
+      "name": "Abençoado",
+      "description": "<p>Os deuses estão olhando, aparentemente com aprovação.</p><p><em>+1 em todas as salvaguardas; +1 no alvo de salvaguarda dos seus efeitos.</em></p>"
+    },
+    "Light Load": {
+      "name": "Carga Leve",
+      "description": "<p>Só o que cabe em duas mãos.</p><p><em>Ignora 1 ponto de penalidade por Fardos.</em></p>"
+    },
+    "Fleet-Footed": {
+      "name": "Pé Ligeiro",
+      "description": "<p>Sempre um passo à frente.</p><p><em>+1 de Velocidade; +1 nas reações.</em></p>"
+    },
+    "Rested": {
+      "name": "Descansado",
+      "description": "<p>Uma noite inteira, por uma vez.</p><p><em>+1 de Iniciativa; +1 nas reações.</em></p>"
+    },
+    "Strong": {
+      "name": "Forte",
+      "description": "<p>Músculo que aparece.</p><p><em>+1 de Força.</em></p>"
+    },
+    "Agile": {
+      "name": "Ágil",
+      "description": "<p>Solto, rápido, difícil de encurralar.</p><p><em>+1 de Rapidez.</em></p>"
+    },
+    "Hardy": {
+      "name": "Robusto",
+      "description": "<p>Acostumado a mau tempo e a água pior.</p><p><em>+1 de Resistência.</em></p>"
+    },
+    "Charismatic": {
+      "name": "Carismático",
+      "description": "<p>As pessoas escutam, mesmo quando não deviam.</p><p><em>+1 de Carisma.</em></p>"
+    },
+    "Sharp-Eyed": {
+      "name": "Olhar Afiado",
+      "description": "<p>Nada na poeira escapa.</p><p><em>+1 de Aura (percepção).</em></p>"
+    },
+    "Clear-Headed": {
+      "name": "Mente Clara",
+      "description": "<p>Pensa em linha reta.</p><p><em>+1 de Inteligência.</em></p>"
+    },
+    "Silver Tongue": {
+      "name": "Língua de Prata",
+      "description": "<p>Fala de um jeito que soa verdadeiro.</p><p><em>+2 de Prestígio (defesa social).</em></p>"
+    },
+    "Steady Hands": {
+      "name": "Mãos Firmes",
+      "description": "<p>Bom com maquinário delicado e perigoso.</p><p><em>+1 nos ataques de tecnologia antiga e fantaciência.</em></p>"
+    },
+    "Favored": {
+      "name": "Favorecido",
+      "description": "<p>A sorte guarda um lugar para ele.</p><p><em>+1 dado heroico (máximo e atual).</em></p>"
+    },
+    "Pack Mule": {
+      "name": "Burro de Carga",
+      "description": "<p>Carrega o que os outros deixam para trás.</p><p><em>+2 espaços de itens; +2 espaços de itens guardados.</em></p>"
+    },
+    "Self-Taught": {
+      "name": "Autodidata",
+      "description": "<p>Aprende com livros e com erros.</p><p><em>+1 espaço de traço.</em></p>"
+    },
+    "Blooded": {
+      "name": "Sanguinário",
+      "description": "<p>Cada ferida que sofre alimenta o próximo golpe.</p><p><em>Ganha um dado de sangue ao sofrer dano; +1 no máximo de dados de sangue.</em></p>"
+    },
+    "Exhausted": {
+      "name": "Exausto",
+      "description": "<p>Funcionando no vazio.</p><p><em>-1 de Velocidade; -1 em todas as salvaguardas.</em></p>"
+    },
+    "Dazed": {
+      "name": "Atordoado",
+      "description": "<p>O mundo chega um instante atrasado.</p><p><em>-2 de Defesa.</em></p>"
+    },
+    "Shaken": {
+      "name": "Abalado",
+      "description": "<p>As mãos sabem antes da mente.</p><p><em>-1 em todas as salvaguardas.</em></p>"
+    },
+    "Panicked": {
+      "name": "Em Pânico",
+      "description": "<p>O pensamento parou há alguns segundos.</p><p><em>Desvantagem em rolagens de Força, Resistência e Rapidez.</em></p>"
+    },
+    "Off Balance": {
+      "name": "Desequilibrado",
+      "description": "<p>Um pé na pedra errada.</p><p><em>-2 de Defesa; -1 nas reações.</em></p>"
+    },
+    "Heavy Load": {
+      "name": "Carga Pesada",
+      "description": "<p>A mochila decide a velocidade do passo.</p><p><em>+2 de penalidade por Fardos.</em></p>"
+    },
+    "Sluggish": {
+      "name": "Lento",
+      "description": "<p>Reage depois do fato.</p><p><em>-2 de Iniciativa; -1 nas reações.</em></p>"
+    },
+    "Starving": {
+      "name": "Faminto",
+      "description": "<p>Nada mais para queimar.</p><p><em>-1 de vida máxima; -1 em todas as salvaguardas.</em></p>"
+    },
+    "Feverish": {
+      "name": "Febril",
+      "description": "<p>Quente, fraco e teimoso.</p><p><em>-1 de Resistência; -1 em todas as salvaguardas.</em></p>"
+    },
+    "Drunk": {
+      "name": "Bêbado",
+      "description": "<p>Confiante, charmoso e lento.</p><p><em>Desvantagem em rolagens de Rapidez; +1 de Carisma; -1 de Defesa.</em></p>"
+    },
+    "Concussed": {
+      "name": "Concussionado",
+      "description": "<p>O golpe soou como um sino.</p><p><em>Desvantagem em rolagens de Inteligência; -2 de defesa mental.</em></p>"
+    },
+    "Marked": {
+      "name": "Marcado",
+      "description": "<p>Alguém foi pago para encontrá-lo.</p><p><em>-2 de Defesa.</em></p>"
+    },
+    "Hunted": {
+      "name": "Caçado",
+      "description": "<p>Sempre há algo atrás.</p><p><em>-2 nas reações; -1 de Iniciativa.</em></p>"
+    },
+    "Cursed": {
+      "name": "Amaldiçoado",
+      "description": "<p>Uma pequena malícia paciente o segue.</p><p><em>-1 em todas as salvaguardas; -1 de Defesa.</em></p>"
+    },
+    "Doomed": {
+      "name": "Condenado",
+      "description": "<p>O fim já está escrito.</p><p><em>-2 nas rolagens de derrota.</em></p>"
+    },
+    "Tainted": {
+      "name": "Contaminado",
+      "description": "<p>Algo no sangue que o sangue não gosta.</p><p><em>-1 nas rolagens de corrupção.</em></p>"
+    },
+    "Winded": {
+      "name": "Sem Fôlego",
+      "description": "<p>Cada feitiço custa um pouco mais.</p><p><em>+1 no custo de poderes.</em></p>"
+    },
+    "Clumsy": {
+      "name": "Desajeitado",
+      "description": "<p>Uma mão está ocupada ficando fora do caminho.</p><p><em>-1 mão.</em></p>"
+    },
+    "Overburdened": {
+      "name": "Sobrecarregado",
+      "description": "<p>Todo bolso tem alguma coisa dentro.</p><p><em>-1 espaço de item pequeno; -1 espaço de item equipado.</em></p>"
+    },
+    "Aiming": {
+      "name": "Mirando",
+      "description": "<p>Uma respiração, um tiro.</p><p><em>+2 nos ataques à distância; -1 de Defesa.</em></p>"
+    },
+    "All-Out Attack": {
+      "name": "Ataque Total",
+      "description": "<p>Tudo para frente, nada guardado.</p><p><em>+2 nos ataques; -2 de Defesa.</em></p>"
+    },
+    "All-Out Defense": {
+      "name": "Defesa Total",
+      "description": "<p>Nada passa nesta rodada.</p><p><em>+2 de Defesa; -2 nos ataques.</em></p>"
+    },
+    "Flanked": {
+      "name": "Cercado",
+      "description": "<p>Alguém está atrás dele, e ele sabe.</p><p><em>-2 de Defesa.</em></p>"
+    },
+    "Pinned": {
+      "name": "Imobilizado",
+      "description": "<p>Pressionado no chão e sem saída.</p><p><em>Agarrado; -2 de Defesa.</em></p>"
+    },
+    "Adrenaline": {
+      "name": "Adrenalina",
+      "description": "<p>O corpo decide antes da mente concordar.</p><p><em>+2 de Iniciativa; +1 de dano; -1 de Defesa.</em></p>"
+    },
+    "Broken Arm": {
+      "name": "Braço Quebrado",
+      "description": "<p>Ainda segura a arma. Mal.</p><p><em>-1 mão; desvantagem em rolagens de Força.</em></p>"
+    },
+    "Wounded Leg": {
+      "name": "Perna Ferida",
+      "description": "<p>Cada passo é uma decisão.</p><p><em>-1 de Velocidade; -2 em perseguições.</em></p>"
+    },
+    "Rage": {
+      "name": "Fúria",
+      "description": "<p>Luta melhor quando está quase acabado.</p><p><em>Enquanto estiver abaixo da metade da vida: +2 de dano; -2 de Defesa.</em></p>"
+    },
+    "Last Stand": {
+      "name": "Última Resistência",
+      "description": "<p>Nada a perder, então nada a temer.</p><p><em>Enquanto estiver abaixo da metade da vida: +2 de Defesa; +1 nos ataques.</em></p>"
+    },
+    "Bloodied": {
+      "name": "Sangrando",
+      "description": "<p>Ainda está de pé. Esse é o problema.</p><p><em>Enquanto ferido: -1 em todas as salvaguardas.</em></p>"
+    },
+    "Guarded Retreat": {
+      "name": "Retirada Cautelosa",
+      "description": "<p>Recuando com cuidado, ainda de frente para o inimigo.</p><p><em>+1 de Defesa; +1 de Velocidade; -1 nos ataques.</em></p>"
+    },
+    "Mud": {
+      "name": "Lama",
+      "description": "<p>Na altura do tornozelo e honesta sobre isso.</p><p><em>-1 de Velocidade; desvantagem em rolagens de Rapidez.</em></p>"
+    },
+    "Downpour": {
+      "name": "Tempestade de Chuva",
+      "description": "<p>Chuva nos olhos e água no mecanismo.</p><p><em>-2 nos ataques à distância; -1 nos ataques de tecnologia antiga.</em></p>"
+    },
+    "Heat": {
+      "name": "Calor",
+      "description": "<p>O ar tem gosto de porta de forno.</p><p><em>-1 em todas as salvaguardas; desvantagem em rolagens de Resistência.</em></p>"
+    },
+    "Cold": {
+      "name": "Frio",
+      "description": "<p>Os dedos param de responder.</p><p><em>-1 de Velocidade; desvantagem em rolagens de Resistência.</em></p>"
+    },
+    "Sealed Suit": {
+      "name": "Traje Selado",
+      "description": "<p>Borracha, filtros e uma janela bem pequena.</p><p><em>½ ácido e veneno apenas contra perigos.</em></p>"
+    },
+    "Slippery Ground": {
+      "name": "Chão Escorregadio",
+      "description": "<p>Óleo, gelo ou algo pior.</p><p><em>-2 nas salvaguardas de Rapidez.</em></p>"
+    },
+    "High Altitude": {
+      "name": "Altitude Elevada",
+      "description": "<p>Ar rarefeito e um longo caminho até o chão.</p><p><em>-1 de Iniciativa; -1 de Velocidade.</em></p>"
+    },
+    "Underwater": {
+      "name": "Submerso",
+      "description": "<p>Tudo é mais lento, menos o pânico.</p><p><em>-1 de Velocidade; -2 nos ataques à distância.</em></p>"
+    },
+    "Low Gravity": {
+      "name": "Gravidade Baixa",
+      "description": "<p>Cada passo é uma pequena negociação com o chão.</p><p><em>+1 de Velocidade; +1 em perseguições; ignora 2 pontos de penalidade por Fardos.</em></p>"
+    },
+    "Poor Light": {
+      "name": "Pouca Luz",
+      "description": "<p>Formas, e suposições sobre formas.</p><p><em>Vê apenas 2 espaços.</em></p>"
+    },
+    "Noosphere Dweller": {
+      "name": "Morador da Noosfera",
+      "description": "<p>Mais em casa do outro lado do mundo.</p><p><em>Apenas na Noosfera: +1 de Inteligência.</em></p>"
+    },
+    "Elite": {
+      "name": "Elite",
+      "description": "<p>Aquele de quem os outros recebem ordens.</p><p><em>+1 de Defesa; vida máxima +@level.</em></p>"
+    },
+    "Mook": {
+      "name": "Capanga",
+      "description": "<p>Está aqui para perder.</p><p><em>Vida máxima 1; vida limitada a 1.</em></p>"
+    },
+    "Tough": {
+      "name": "Duro",
+      "description": "<p>Os golpes chegam e quase param ali.</p><p><em>+1 de Defesa.</em></p>"
+    },
+    "Brute": {
+      "name": "Brutamontes",
+      "description": "<p>Simples, direto e pesado.</p><p><em>+1 nos ataques; +2 de dano.</em></p>"
+    },
+    "Furious": {
+      "name": "Furioso",
+      "description": "<p>Parou de contar os golpes que recebia.</p><p><em>+2 nos ataques; -2 de Defesa.</em></p>"
+    },
+    "Frail": {
+      "name": "Frágil",
+      "description": "<p>Não foi feito para isso.</p><p><em>-1 de Defesa; -1 de moral.</em></p>"
+    },
+    "Craven": {
+      "name": "Covarde",
+      "description": "<p>Vai correr, e vai contar para todo mundo.</p><p><em>-2 de moral.</em></p>"
+    },
+    "Poisonous": {
+      "name": "Venenoso",
+      "description": "<p>A mordida deixa algo para trás.</p><p><em>Seu dano natural é veneno.</em></p>"
+    },
+    "Burning Touch": {
+      "name": "Toque Flamejante",
+      "description": "<p>Não precisa de arma para isso.</p><p><em>Seu dano natural é fogo, +1d4.</em></p>"
+    },
+    "Feeble": {
+      "name": "Débil",
+      "description": "<p>Seus golpes chegam como um pedido de desculpas.</p><p><em>-1 de dano.</em></p>"
+    },
+    "Swift": {
+      "name": "Veloz",
+      "description": "<p>Some antes de a poeira baixar.</p><p><em>+1 de Velocidade.</em></p>"
+    },
+    "Wounded": {
+      "name": "Ferido",
+      "description": "<p>Já passou por isso antes, recentemente.</p><p><em>Enquanto ferido: -1 de Defesa; -1 de moral.</em></p>"
+    },
+    "Masterwork": {
+      "name": "Obra-Prima",
+      "description": "<p>Alguém tomou seu tempo com esta peça.</p><p><em>Dado de dano um passo acima; +1 nos ataques feitos com ela.</em></p>"
+    },
+    "Dented": {
+      "name": "Amassado",
+      "description": "<p>Encontrou algo mais duro.</p><p><em>Dado de dano um passo abaixo.</em></p>"
+    },
+    "Flaming": {
+      "name": "Em Chamas",
+      "description": "<p>Algo queima ao longo do fio.</p><p><em>Seu dano é fogo.</em></p>"
+    },
+    "Broken": {
+      "name": "Quebrado",
+      "description": "<p>Ainda parece uma arma.</p><p><em>Quebrado.</em></p>"
+    },
+    "Sharpened": {
+      "name": "Afiado",
+      "description": "<p>Uma pedra de amolar e dez minutos.</p><p><em>Dado de dano um passo acima.</em></p>"
+    },
+    "Rusted": {
+      "name": "Enferrujado",
+      "description": "<p>Funciona, à queima-roupa, mal.</p><p><em>Alcance perto; dado de dano um passo abaixo.</em></p>"
+    },
+    "Poisoned": {
+      "name": "Envenenado",
+      "description": "<p>O fio está escuro e cheira mal.</p><p><em>Seu dano é veneno.</em></p>"
+    },
+    "Reach": {
+      "name": "Alcance",
+      "description": "<p>Longo o bastante para discutir com a primeira fila.</p><p><em>Alcança uma zona a mais.</em></p>"
+    },
+    "Burst Fire": {
+      "name": "Rajada",
+      "description": "<p>O gatilho tem mais de uma função.</p><p><em>Rajada.</em></p>"
+    },
+    "Concealable": {
+      "name": "Discreto",
+      "description": "<p>Cabe sob o casaco e fica lá.</p><p><em>Discreto.</em></p>"
+    },
+    "One-Handed": {
+      "name": "Uma Mão",
+      "description": "<p>Empunhada como se não pesasse nada.</p><p><em>Ocupa uma mão.</em></p>"
+    },
+    "Two-Handed Grip": {
+      "name": "Empunhadura Dupla",
+      "description": "<p>Duas mãos, ou nada.</p><p><em>Ocupa duas mãos.</em></p>"
+    },
+    "Improvised Shield": {
+      "name": "Escudo Improvisado",
+      "description": "<p>Uma porta, um prato, uma ideia muito ruim que funciona.</p><p><em>Conta como armadura; +1 de armadura.</em></p>"
+    },
+    "Heavy Armor": {
+      "name": "Armadura Pesada",
+      "description": "<p>Mais ferro do que alguém pediu.</p><p><em>+2 de armadura.</em></p>"
+    },
+    "Out of Charges": {
+      "name": "Sem Cargas",
+      "description": "<p>Faz clique e nada acontece.</p><p><em>Cargas 0 enquanto isto durar.</em></p>"
+    },
+    "Weightless": {
+      "name": "Leve",
+      "description": "<p>Mais leve do que deveria ser.</p><p><em>Um passo de tamanho mais leve.</em></p>"
+    },
+    "Bulky": {
+      "name": "Volumoso",
+      "description": "<p>Ocupa mais espaço do que deveria.</p><p><em>Mais um espaço de inventário.</em></p>"
+    },
+    "Fireproof Armor": {
+      "name": "Armadura à Prova de Fogo",
+      "description": "<p>Chamuscada, não derretida.</p><p><em>Enquanto equipada: imune a fogo.</em></p>"
+    },
+    "Cursed Blade": {
+      "name": "Lâmina Amaldiçoada",
+      "description": "<p>Corta o que é apontado, e um pouco de quem a segura.</p><p><em>Seu dano é necrótico; -1 nos ataques feitos com ela.</em></p>"
+    },
+    "Rallying Presence": {
+      "name": "Presença Inspiradora",
+      "description": "<p>Enquanto ele está de pé, os outros também estão.</p><p><em>Aliados a alcance perto: +1 de Defesa.</em></p>"
+    },
+    "Aura of Dread": {
+      "name": "Aura de Pavor",
+      "description": "<p>Algo nele deixa o ar mais pesado.</p><p><em>Inimigos a alcance perto: -1 em todas as salvaguardas.</em></p>"
+    },
+    "Medbay": {
+      "name": "Enfermaria",
+      "description": "<p>Água limpa, ataduras limpas e alguém que sabe usá-las.</p><p><em>Aliados a alcance perto recuperam 1d6 no início dos seus turnos.</em></p>"
+    },
+    "Burning Ground": {
+      "name": "Chão em Chamas",
+      "description": "<p>O chão não é mais uma opção.</p><p><em>Todos a alcance perto sofrem 1d6 de fogo no início de cada rodada.</em></p>"
+    },
+    "Holy Light": {
+      "name": "Luz Sagrada",
+      "description": "<p>É muito brilhante, e os mortos não gostam.</p><p><em>Mortos-vivos a alcance perto sofrem 1d6 radiante no início de cada rodada. Emite luz.</em></p>"
+    },
+    "Obscuring Fog": {
+      "name": "Névoa Escura",
+      "description": "<p>A névoa vem de lugar nenhum e fica.</p><p><em>Todos a alcance médio: -2 nos ataques à distância.</em></p>"
+    },
+    "Sanctuary": {
+      "name": "Santuário",
+      "description": "<p>Um lugar delimitado onde as regras são mais gentis.</p><p><em>Aliados a alcance perto: +1 em todas as salvaguardas. Emite luz de vela.</em></p>"
+    },
+    "Sickly Air": {
+      "name": "Ar Doentio",
+      "description": "<p>Cheira doce, o que é o pior sinal.</p><p><em>Todos a alcance perto sofrem 1d4 de veneno no início de cada rodada.</em></p>"
+    },
+    "Frost Aura": {
+      "name": "Aura Gélida",
+      "description": "<p>O chão embranquece por onde passa.</p><p><em>Inimigos a alcance perto: -1 de Velocidade.</em></p>"
+    },
+    "Beacon": {
+      "name": "Farol",
+      "description": "<p>Uma luz que diz estou aqui, e fala sério.</p><p><em>O token emite luz.</em></p>"
+    },
+    "Good Roads": {
+      "name": "Estradas Boas",
+      "description": "<p>Pavimentadas, sinalizadas e patrulhadas.</p><p><em>Caravana: +1 de Velocidade.</em></p>"
+    },
+    "Overloaded": {
+      "name": "Sobrecarregada",
+      "description": "<p>Tudo cabe. Nada se move.</p><p><em>Caravana: -1 de Velocidade.</em></p>"
+    },
+    "Storm": {
+      "name": "Tempestade",
+      "description": "<p>A estrada vira uma sugestão.</p><p><em>Caravana: -1 de Velocidade; -1 de Iniciativa.</em></p>"
+    },
+    "Forced March": {
+      "name": "Marcha Forçada",
+      "description": "<p>Dormir é para lugares com telhado.</p><p><em>+1 de penalidade por Fardos; -1 em todas as salvaguardas.</em></p>"
+    },
+    "Traveling Light": {
+      "name": "Viajando Leve",
+      "description": "<p>Só o que a estrada realmente exige.</p><p><em>Ignora 1 ponto de penalidade por Fardos.</em></p>"
+    },
+    "Worn-Out Mount": {
+      "name": "Montaria Gasta",
+      "description": "<p>Já fez esta estrada vezes demais.</p><p><em>Montaria: -1 de Velocidade; +1 de suprimento.</em></p>"
+    },
+    "Reinforced Chassis": {
+      "name": "Chassi Reforçado",
+      "description": "<p>Mais pesado, mais lento e muito mais difícil de quebrar.</p><p><em>Veículo: +1 de capacidade; -1 de Velocidade.</em></p>"
+    },
+    "Spacious Hold": {
+      "name": "Porão Espaçoso",
+      "description": "<p>Espaço para mais uma coisa que ninguém precisa.</p><p><em>Montaria ou veículo: +2 de capacidade.</em></p>"
+    },
+    "Ambush!": {
+      "name": "Emboscada!",
+      "description": "<p>Estava quieto, e então não estava.</p><p><em>-2 de Defesa; -2 de Iniciativa; -1 nos ataques.</em></p>"
+    },
+    "Night Raid": {
+      "name": "Incursão Noturna",
+      "description": "<p>Escolheram a hora de propósito.</p><p><em>+2 nos ataques; +1 de Iniciativa.</em></p>"
+    },
+    "Sandstorm": {
+      "name": "Tempestade de Areia",
+      "description": "<p>O mundo fica da cor de papel velho.</p><p><em>-2 nos ataques à distância; -1 de Velocidade; vê apenas 2 espaços.</em></p>"
+    },
+    "Feast": {
+      "name": "Banquete",
+      "description": "<p>Comida suficiente, bebida suficiente, barulho suficiente.</p><p><em>+1 em todas as salvaguardas; +1 de Prestígio.</em></p>"
+    },
+    "Plague Ward": {
+      "name": "Barreira contra a Peste",
+      "description": "<p>Fumaça, ervas e uma linha que ninguém cruza.</p><p><em>½ veneno e ácido apenas contra perigos.</em></p>"
+    },
+    "The Long March": {
+      "name": "A Longa Marcha",
+      "description": "<p>Dia após dia da mesma estrada.</p><p><em>+1 de penalidade por Fardos; -1 de Velocidade; -1 em todas as salvaguardas.</em></p>"
+    },
+    "Duel": {
+      "name": "Duelo",
+      "description": "<p>Dois deles, e um círculo de curiosos.</p><p><em>+1 nos ataques; +1 de Prestígio; -1 de Defesa.</em></p>"
+    },
+    "Interrogation": {
+      "name": "Interrogatório",
+      "description": "<p>Uma cadeira, um lampião e nenhuma pressa.</p><p><em>-2 de defesa mental; desvantagem em rolagens de Inteligência.</em></p>"
+    },
+    "Hangover": {
+      "name": "Ressaca",
+      "description": "<p>O banquete foi ontem. A competência também.</p><p><em>-1 em todas as salvaguardas; desvantagem em rolagens de Rapidez; -1 de Resistência.</em></p>"
+    },
+    "Market Day": {
+      "name": "Dia de Feira",
+      "description": "<p>Todo mundo está aqui, e todo mundo está comprando.</p><p><em>+1 de Prestígio; +1 de Carisma.</em></p>"
     }
   }
 }
