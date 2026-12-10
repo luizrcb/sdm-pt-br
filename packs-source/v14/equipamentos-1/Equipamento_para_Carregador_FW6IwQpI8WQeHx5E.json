@@ -106,7 +106,54 @@
     },
     "pet": ""
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Suporte para mais uma saca",
+      "origin": "Compendium.sdm-pt-br.equipamentos-1.Item.FW6IwQpI8WQeHx5E",
+      "img": "icons/svg/aura.svg",
+      "_id": "F7XBDVLlxDfJMOW8",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.capacity",
+            "value": 1,
+            "priority": null,
+            "type": "add",
+            "phase": "initial"
+          }
+        ]
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>Capacidade +1 saca (10 mochilas).</p>",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "sdm",
+        "systemVersion": "1.12.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "showIcon": 1,
+      "folder": null,
+      "start": null,
+      "_key": "!items.effects!FW6IwQpI8WQeHx5E.F7XBDVLlxDfJMOW8"
+    }
+  ],
   "sort": 0,
   "ownership": {
     "default": 0,
