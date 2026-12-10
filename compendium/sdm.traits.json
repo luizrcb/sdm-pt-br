@@ -1380,7 +1380,8 @@
     },
     "2. Beastie": {
       "name": "2. Fera",
-      "description": "<p>Sua pele e estrutura valem couro mesmo quando você não veste nada.</p>"
+      "description": "<p>Sua pele e estrutura valem couro mesmo quando você não veste nada.</p>",
+      "effects": {"Beastie": {"name": "Fera"}}
     },
     "1. Recycling": {
       "name": "1. Reciclagem",

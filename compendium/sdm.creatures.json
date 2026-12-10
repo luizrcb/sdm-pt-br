@@ -1554,6 +1554,12 @@
           "name": "Morto-Vivo",
           "description": "Não precisa respirar nem comer; não tem vida a perder além da própria não-vida."
         }
+      },
+      "effects": {
+        "Blood Sense": {
+          "name": "Sentir Sangue",
+          "description": "<p>Cheira sangue: uma ferida ainda molhada, ou um corpo encharcado nele. Os sem-sangue não deixam nada para encontrar.</p><p><em>Sentir sangue, 9 espaços.</em></p>"
+        }
       }
     },
     "Waste Hound": {

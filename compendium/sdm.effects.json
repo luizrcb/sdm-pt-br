@@ -609,6 +609,34 @@
       "name": "Termal: Sem calor",
       "description": "<p>Nenhum calor de corpo: a visão termal não o vê — máquinas, estátuas, o oco.</p>"
     },
+    "Blood: Fresh": {
+      "name": "Sangue: Fresco",
+      "description": "<p>Sangra: o sentir sangue cheira suas feridas, seja qual for o corpo (uma máquina que corre vermelha, uma planta com sangue).</p>"
+    },
+    "Blood: Dried": {
+      "name": "Sangue: Seco",
+      "description": "<p>O sangue secou: o sentir sangue não tem mais nada para cheirar (um cadáver antigo, uma múmia).</p>"
+    },
+    "Blood: Covered": {
+      "name": "Sangue: Alheio",
+      "description": "<p>Não é o próprio sangue — respingado, borrado, encharcado com o de outra pessoa — mas é sangue no corpo de qualquer jeito: o sentir sangue o cheira, seja qual for o corpo e por mais inteiro que esteja.</p>"
+    },
+    "Blood: None": {
+      "name": "Sangue: Ausente",
+      "description": "<p>Nenhum sangue — pedra, metal, o oco: o sentir sangue nunca o cheira (uma máquina, uma estátua, os mortos sem carne).</p>"
+    },
+    "EM: Active": {
+      "name": "EM: Ativo",
+      "description": "<p>O corpo funciona com corrente: a visão eletromagnética o desenha como um brilho verde-ciano intenso — uma máquina, um construto, um corpo marcado como elétrico, um corpo biomecânico em atividade.</p>"
+    },
+    "EM: Faint": {
+      "name": "EM: Tênue",
+      "description": "<p>Nenhuma corrente ativa, mas um retorno fraco: metal nu — ferro, latão, bronze, ouro, prata, chumbo — ou uma máquina adormecida que ainda guarda carga. A visão eletromagnética desenha um contorno fino, não um brilho.</p>"
+    },
+    "EM: None": {
+      "name": "EM: Ausente",
+      "description": "<p>Nenhuma corrente: a visão eletromagnética não o vê — uma máquina desligada, uma célula descarregada, um autômato morto.</p>"
+    },
     "Tremor Sense": {
       "name": "Sentido de Tremores",
       "description": "<p>Sente o que se move no chão, mesmo no escuro ou através de uma parede.</p><p><em>Sentido de tremores, 9 espaços.</em></p>"
@@ -620,6 +648,18 @@
     "All-Around Sight": {
       "name": "Visão ao Redor",
       "description": "<p>Olhos por todos os lados: nada vem pelas costas.</p><p><em>Vê em todas as direções, 12 espaços.</em></p>"
+    },
+    "Blindsight": {
+      "name": "Percepção às Cegas",
+      "description": "<p>Não precisa de olhos: o mundo vem até ele de todas as direções, e a escuridão não esconde nada. Uma parede ainda o detém.</p><p><em>Percepção às cegas, 9 espaços.</em></p>"
+    },
+    "Blood Sense": {
+      "name": "Sentir Sangue",
+      "description": "<p>Sente o cheiro de sangue: uma ferida ainda fresca, ou um corpo encharcado do sangue de outro. Paredes não barram um cheiro, e os sem-sangue não deixam nada para encontrar.</p><p><em>Sentir sangue, 9 espaços.</em></p>"
+    },
+    "EM Vision": {
+      "name": "Visão Eletromagnética",
+      "description": "<p>Lê o que está perto pela corrente elétrica: uma máquina em funcionamento, uma célula ainda com carga, um corpo ligado a ela — todos brilham. Metal nu devolve só um eco fraco, um contorno fino. Carne não tem sinal nenhum.</p><p><em>Visão eletromagnética, 9 espaços.</em></p>"
     },
     "Tough Hide": {
       "name": "Pele Resistente",

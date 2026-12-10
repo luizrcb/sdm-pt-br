@@ -102,6 +102,11 @@
       "name": "Ouvido Eletrônico",
       "description": "<p>Escuta à distância.</p>"
     },
+    "EM Scanner Goggles": {
+      "name": "Óculos de Scanner EM",
+      "effects": {"EM Scanner": {"name": "Visão Eletromagnética"}},
+      "description": "<p>Lentes verde-azuladas que redesenham a sala em linhas: uma corrente ativa brilha, metal nu é só um contorno fino, e carne não deixa nada.</p>"
+    },
     "Emergency Flare": {
       "name": "Sinalizador de Emergência",
       "description": "<p>Brilha intensamente e solta fumaça por cerca de 10 minutos. Diz: “Estou aqui!”.</p>"
