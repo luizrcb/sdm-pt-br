@@ -9,10 +9,22 @@ Para o beta 1.12 do sistema WTF (v1.11.90-beta).
 - Compêndio: pasta UVG com as criaturas, equipamentos, traços e efeitos traduzidos
 - Arma e Portador: a ficha da arma instrui a soltar o portador nela para formar o vínculo
 - Tabela de Carousing traduzida
+- Traços e enxertos de braços, mãos, visão, defesa e regeneração (pastas **Extras**) e seus efeitos: Braço Extra, Segundo Par de Braços, Cauda Preênsil, Pés Preensores, Massa de Tentáculos, Sem Mãos, Pernas Extras, Asas, Olhos Noturnos, Sentido de Tremores, Ver o Invisível, Visão ao Redor, Pele Resistente, Placas Ósseas, Ignífugo, Imune a Veneno, Regeneração e Veneno Persistente; enxertos de Braço Extra, Segundo Par de Braços, Cauda Enxertada, Arnês de Tentáculos, Braço Servo, Asas Enxertadas e Pernas Andarilhas
+- **Base de Dose** (Dose Base) traduzida
+- **Ecolocalização**, **Visão Termal** e as assinaturas térmicas (*Termal: Fervendo*, *Morno*, *Frio*, *Gélido* e *Sem calor*); o Pós-Mortal a Diesel ferve na visão termal e a Arma não tem calor
+- As novas senses no equipamento, no poder dos olhos e nas criaturas (Óculos de Visão no Escuro, Olhos de Akaula…)
+- **Percepção às Cegas**, **Sentir Sangue** (*Sangue: Fresco*, *Seco*, *Alheio* e *Ausente*) e **Visão Eletromagnética** (*EM: Ativo*, *Tênue* e *Ausente*) nas pastas **Extras**, com os Óculos de Scanner EM
+- Descrições de 140 efeitos traduzidas: perfis de monstro, bônus, penalidades, combate, ambiente, NPC, equipamento, auras, viagem e cenas
+- Contêineres: preço por slot extra em curva crescente (Ba de Caravana $460, Bolsa de Corrente $25, Cesto de Vime $60, Kit do Fazendeiro Aventureiro $110, Mochila de Carga $255)
+- Equipamento para Carregador: *Suporte para mais uma saca* (capacidade +1 saca, para PdM)
 
 ### Correções
 
 - Damage Upgrade é Melhoria de Dano, separado de Damage Boost
+- Descrições corrigidas nos efeitos (Abençoado); fora as entradas Rajada e Discreto, que não existem mais no sistema, e incluídos Vedação Ambiental e Compacto
+- Compêndio: o efeito Corroído sem a nota interna (quem o recebe a lê)
+- Dispositivos: fora as entradas órfãs das bolsas antigas (Cartucheira, Bolsa de Cinto e Saco de Tela)
+- Vinho de Vampiro agora **Vinho Vampiresco**
 
 ## v0.7.0
 
