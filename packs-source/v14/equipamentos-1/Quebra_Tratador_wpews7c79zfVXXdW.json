@@ -235,7 +235,12 @@
     "default": 0,
     "9thwXNVwSJ5wVnur": 3
   },
-  "flags": {},
+  "flags": {
+    "sdm": {
+      "visualSound": "psfx.weapon-swooshes.heavy.v1.group01",
+      "visualAnimation": "jb2a.hammer.melee.01.white.0"
+    }
+  },
   "_stats": {
     "coreVersion": "14.371",
     "systemId": "sdm",

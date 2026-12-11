@@ -234,7 +234,12 @@
     "default": 0,
     "9thwXNVwSJ5wVnur": 3
   },
-  "flags": {},
+  "flags": {
+    "sdm": {
+      "visualSound": "psfx.ranged-weapons.guns.single-fire.revolver",
+      "visualAnimation": "jb2a.bullet.01.orange.30ft"
+    }
+  },
   "_stats": {
     "coreVersion": "14.371",
     "systemId": "sdm",

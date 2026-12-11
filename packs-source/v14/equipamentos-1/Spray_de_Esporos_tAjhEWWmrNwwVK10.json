@@ -39,7 +39,7 @@
       "round_condition": "",
       "round_condition_rounds": 1,
       "light": "none",
-      "animation": ""
+      "animation": "jb2a.fumes.04.loop.grey.0"
     },
     "flare": {
       "value": 0
@@ -234,7 +234,11 @@
     "default": 0,
     "9thwXNVwSJ5wVnur": 3
   },
-  "flags": {},
+  "flags": {
+    "sdm": {
+      "visualSound": "psfx.cantrips.poison-spray.v1"
+    }
+  },
   "_stats": {
     "coreVersion": "14.371",
     "systemId": "sdm",

@@ -234,7 +234,11 @@
     "default": 0,
     "9thwXNVwSJ5wVnur": 3
   },
-  "flags": {},
+  "flags": {
+    "sdm": {
+      "visualSound": "psfx.cantrips.thunderclap.v1"
+    }
+  },
   "_stats": {
     "coreVersion": "14.371",
     "systemId": "sdm",
