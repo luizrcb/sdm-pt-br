@@ -1553,6 +1553,15 @@
           "name": "Voando"
         }
       }
+    },
+    "Mighty Grip": {
+      "name": "Pegada Poderosa",
+      "description": "<p>Uma mão como um torno. Uma arma de duas mãos ou versátil de alcance perto repousa nela como se fosse de uma mão.</p><p><em>Armas de duas mãos e versáteis de alcance perto ocupam uma mão; uma versátil mantém o dano de duas mãos.</em></p>",
+      "effects": {
+        "Mighty Grip": {
+          "name": "Pegada Poderosa"
+        }
+      }
     }
   }
 }
