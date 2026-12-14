@@ -20,6 +20,7 @@ Para o beta 1.12 do sistema WTF (v1.11.90-beta).
 
 ### Correções
 
+- Zonas: distâncias e destaque de tokens maiores que 1×1 medidos entre os espaços ocupados (borda a borda), com o anel de perto em volta do espaço todo (cantos incluídos com diagonais 5–10–5) e o tamanho real de cada retângulo
 - Damage Upgrade é Melhoria de Dano, separado de Damage Boost
 - Descrições corrigidas nos efeitos (Abençoado); fora as entradas Rajada e Discreto, que não existem mais no sistema, e incluídos Vedação Ambiental e Compacto
 - Compêndio: o efeito Corroído sem a nota interna (quem o recebe a lê)
