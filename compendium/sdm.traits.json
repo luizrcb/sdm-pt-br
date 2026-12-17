@@ -315,7 +315,7 @@
     },
     "1. Dreamwalker": {
       "name": "1. Andarilho dos Sonhos",
-      "description": "<p>Quando você entra na noösfera, leva seu corpo junto, deixando nada além de um aroma de amêndoas na hiloesfera. Ganhe +1 de resistência.</p>",
+      "description": "<p>Quando você entra na noösfera, leva seu corpo junto, deixando nada além de um aroma de amêndoas na Hilosfera. Ganhe +1 de resistência.</p>",
       "effects": {
         "+1 Endurance": {
           "name": "+1 Resistência"
